@@ -1,0 +1,241 @@
+{
+  "door": 1,
+  "id": "elisee-reclus",
+  "name": "Élisée Reclus",
+  "dates": "1830–1905",
+  "layer": "Racines",
+  "layerNote": "géographes anarchistes",
+  "layerColor": "humus",
+  "qid": "Q20951",
+  "hookMeta": "4 avril 1871 · plateau de Châtillon",
+  "hookTitle": "Prisonnier, le fusil à la main",
+  "book": {
+    "author": "Élisée Reclus",
+    "titleLines": [
+      "L’Homme",
+      "et la Terre"
+    ],
+    "volume": "Tome premier",
+    "imprint": "Paris · Librairie universelle · 1905",
+    "words": [
+      "fleuves",
+      "sols",
+      "côtes"
+    ],
+    "before": {
+      "meta": "1876–1894 · 19 volumes",
+      "title": "Nouvelle Géographie universelle"
+    },
+    "it": {
+      "meta": "1905–1908 · 6 tomes",
+      "title": "L’Homme et la Terre"
+    }
+  },
+  "quote": {
+    "lines": [
+      "« L’homme est",
+      "la nature",
+      "prenant",
+      "conscience",
+      "d’elle-même. »"
+    ],
+    "inline": "« L’homme <em>est la nature</em> prenant conscience d’elle-même. »",
+    "cite": [
+      "Reclus, L’Homme et la Terre (1905)",
+      "tome I, frontispice"
+    ]
+  },
+  "links": [
+    {
+      "id": "peter-kropotkin",
+      "name": "Pierre Kropotkine",
+      "type": "en dialogue · 1885",
+      "layer": "Racines",
+      "color": "humus",
+      "kind": "dialogue"
+    },
+    {
+      "id": "paul-robbins",
+      "name": "Paul Robbins",
+      "type": "influencé · 2004",
+      "layer": "Political ecology",
+      "color": "slate",
+      "kind": "influenced"
+    }
+  ],
+  "evidence": {
+    "s2": [
+      "Pétition de savants britanniques, 1871",
+      "Darwin Online, F3458"
+    ],
+    "s3": [
+      "L’Homme et la Terre, 6 tomes",
+      "Librairie universelle, 1905–1908"
+    ],
+    "s7": [
+      "mathisdreher.github.io/Ecosophia",
+      "Wikidata Q20951"
+    ]
+  },
+  "endLine": "Sa fiche et ses sources sont sur Ecosophia",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "say": "Avril 1871.",
+          "tts": "Avril mille huit cent soixante et onze.",
+          "cap": [
+            "Avril 1871."
+          ],
+          "extra": 0.9
+        },
+        {
+          "say": "L’armée de Versailles arrête un garde national de la Commune.",
+          "cap": [
+            "L’armée de Versailles arrête",
+            "un garde national de la Commune."
+          ]
+        },
+        {
+          "say": "Il est géographe.",
+          "cap": [
+            "Il est géographe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "say": "Il s’appelle Élisée Reclus.",
+          "cap": [
+            "Il s’appelle Élisée Reclus."
+          ]
+        },
+        {
+          "say": "On le condamne à la déportation.",
+          "cap": [
+            "On le condamne à la déportation."
+          ]
+        },
+        {
+          "say": "Des savants protestent, Darwin signe.",
+          "cap": [
+            "Des savants protestent, Darwin signe."
+          ]
+        },
+        {
+          "say": "Ce sera dix ans de bannissement.",
+          "cap": [
+            "Ce sera dix ans de bannissement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "say": "En exil, il écrit dix-neuf volumes de géographie.",
+          "cap": [
+            "En exil, il écrit dix-neuf volumes de géographie."
+          ]
+        },
+        {
+          "say": "Puis un dernier livre : L’Homme et la Terre.",
+          "cap": [
+            "Puis un dernier livre : L’Homme et la Terre."
+          ]
+        },
+        {
+          "say": "L’histoire des sociétés, lue dans leurs fleuves, leurs sols et leurs côtes.",
+          "cap": [
+            "L’histoire des sociétés,",
+            "lue dans leurs fleuves, leurs sols et leurs côtes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "say": "En tête du livre, une seule phrase.",
+          "cap": [
+            "En tête du livre, une seule phrase."
+          ],
+          "after": 0.7
+        },
+        {
+          "say": "L’homme est la nature prenant conscience d’elle-même.",
+          "cap": [],
+          "rate": 11.5,
+          "after": 1.0,
+          "beat": true,
+          "breath": 0.6,
+          "hold": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "say": "Reclus ne pense pas seul.",
+          "cap": [
+            "Reclus ne pense pas seul."
+          ]
+        },
+        {
+          "say": "Il préface le premier livre de son ami Kropotkine.",
+          "cap": [
+            "Il préface le premier livre de son ami Kropotkine."
+          ]
+        },
+        {
+          "say": "Un siècle plus tard, le géographe Paul Robbins en fait un ancêtre de l’écologie politique.",
+          "cap": [
+            "Un siècle plus tard, le géographe Paul Robbins",
+            "en fait un ancêtre de l’écologie politique."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "say": "Relisez la phrase.",
+          "cap": [
+            "Relisez la phrase."
+          ]
+        },
+        {
+          "say": "L’homme n’y est ni le maître de la nature, ni son gardien.",
+          "cap": [
+            "L’homme n’y est ni le maître de la nature, ni son gardien."
+          ]
+        },
+        {
+          "say": "Il en fait partie.",
+          "cap": [
+            "Il en fait partie."
+          ],
+          "after": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "lines": [
+        {
+          "say": "Sa fiche et ses sources sont sur Ecosophia.",
+          "cap": [],
+          "after": 1.8
+        }
+      ]
+    }
+  ]
+}

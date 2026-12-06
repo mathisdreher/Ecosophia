@@ -1,0 +1,9 @@
+{
+  "file": "bed-seed-a.wav",
+  "source": "MusicGen small (facebook/musicgen-small), generated locally, seed 1830",
+  "prompt": "slow intimate felt piano with a soft plucked double bass pulse on every beat, warm sustained strings underneath, nocturnal, contemplative, literary documentary underscore, 72 bpm, steady tempo, no drums, no vocals",
+  "beat": 0.8257,
+  "first_downbeat": 2.485,
+  "loop": [2.485, 28.907],
+  "under": -33.0
+}

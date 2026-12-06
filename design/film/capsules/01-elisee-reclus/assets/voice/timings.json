@@ -1,0 +1,103 @@
+{
+ "voice": "kokoro",
+ "beat": 0.8257,
+ "first_downbeat": 2.485,
+ "D": 61.94,
+ "lines": [
+  {
+   "start": 0.834,
+   "end": 2.816,
+   "scene": "s1"
+  },
+  {
+   "start": 3.311,
+   "end": 6.712,
+   "scene": "s1"
+  },
+  {
+   "start": 7.026,
+   "end": 8.074,
+   "scene": "s1"
+  },
+  {
+   "start": 9.091,
+   "end": 10.518,
+   "scene": "s2"
+  },
+  {
+   "start": 10.742,
+   "end": 12.417,
+   "scene": "s2"
+  },
+  {
+   "start": 12.806,
+   "end": 14.612,
+   "scene": "s2"
+  },
+  {
+   "start": 14.87,
+   "end": 16.497,
+   "scene": "s2"
+  },
+  {
+   "start": 17.348,
+   "end": 20.31,
+   "scene": "s3"
+  },
+  {
+   "start": 20.65,
+   "end": 22.772,
+   "scene": "s3"
+  },
+  {
+   "start": 23.127,
+   "end": 26.776,
+   "scene": "s3"
+  },
+  {
+   "start": 28.082,
+   "end": 30.134,
+   "scene": "s4"
+  },
+  {
+   "start": 31.384,
+   "end": 33.614,
+   "scene": "s4"
+  },
+  {
+   "start": 35.513,
+   "end": 36.971,
+   "scene": "s5"
+  },
+  {
+   "start": 37.577,
+   "end": 40.679,
+   "scene": "s5"
+  },
+  {
+   "start": 41.293,
+   "end": 46.392,
+   "scene": "s5"
+  },
+  {
+   "start": 47.898,
+   "end": 49.045,
+   "scene": "s6"
+  },
+  {
+   "start": 49.55,
+   "end": 52.318,
+   "scene": "s6"
+  },
+  {
+   "start": 52.853,
+   "end": 53.943,
+   "scene": "s6"
+  },
+  {
+   "start": 55.33,
+   "end": 57.493,
+   "scene": "s7"
+  }
+ ]
+}

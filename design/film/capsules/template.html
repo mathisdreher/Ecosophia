@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Fraunces"; font-style: normal; font-weight: 100 900; src: url("assets/fonts/fraunces-latin-opsz-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Fraunces"; font-style: italic; font-weight: 100 900; src: url("assets/fonts/fraunces-latin-opsz-italic.woff2") format("woff2"); }
+      @font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400 700; src: url("assets/fonts/instrument-sans-latin-wght-normal.woff2") format("woff2"); }
+      @font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; src: url("assets/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+
+      /* Night forest, the brand's video theme. Flat grounds, hairlines, no glow. */
+      :root {
+        --paper: #11150f;
+        --line: #3a4433;
+        --ink: #ece6d8;
+        --muted: #aca391;
+        --moss: #9cc47a;
+        --humus: #cf9a6e;
+        --humus-soft: #2b2016;
+        --mycelium: #d8cba9;
+        --sheet: #f3eee3;
+        --bark: #2a2219;
+        --bark-muted: #6a5e4f;
+        --serif: "Fraunces", Georgia, serif;
+        --sans: "Instrument Sans", Arial, sans-serif;
+        --mono: "IBM Plex Mono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--paper); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; color: var(--ink); font-family: var(--sans); }
+      .clip { position: absolute; }
+      .h { opacity: 0; filter: blur(8px); }
+      .mono { font-family: var(--mono); font-size: 30px; line-height: 40px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+      /* The plate: one 3D shot rendered by Blender (ground, sheet, roots, camera moves) */
+      #plate { left: 0; top: 0; width: 1080px; height: 1920px; object-fit: contain; z-index: 0; }
+
+      /* Everything in #world is laid out in "home pixels" and follows the plate's camera */
+      #world { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; z-index: 2; }
+
+      /* Title block under the sheet */
+      .blk { left: 120px; top: 892px; width: 768px; height: 136px; z-index: 3; }
+      .blk > div { position: absolute; inset: 0; }
+      #hook-title { font: 500 46px/56px var(--serif); margin-top: 6px; width: 660px; }
+      #name-in { font: 500 80px/88px var(--serif); letter-spacing: -0.015em; }
+      #name-meta { position: absolute; left: 0; top: 94px; }
+      .bk { position: absolute; left: 0; top: 4px; width: 660px; }
+      .bk b { display: block; font: 500 44px/56px var(--serif); margin-top: 2px; color: var(--ink); }
+      #bk-words { position: absolute; left: 0; top: 0; white-space: nowrap; color: var(--ink); }
+      #bk-words span { opacity: 0; }
+      #relire-in p { font: italic 400 42px/54px var(--serif); width: 660px; }
+      #relire-in em { font-style: inherit; color: var(--ink); }
+      #endblk { left: @@EX_BLK@@px; top: 372px; width: 768px; height: 520px; z-index: 3; }
+      #endblk-in { position: absolute; inset: 0; }
+      #end-thumb { width: 264px; height: 176px; border-radius: 0 20px 0 20px; background-size: cover; }
+      #end-line { font: 500 60px/70px var(--serif); letter-spacing: -0.01em; width: 768px; margin-top: 40px; text-wrap: balance; }
+      #end-meta { margin-top: 28px; font-size: 30px; line-height: 40px; white-space: nowrap; }
+
+      /* The sentence */
+      #quoteblk { left: @@QX_BLK@@px; top: 380px; width: 768px; height: 770px; z-index: 3; }
+      #quoteblk-in { position: absolute; inset: 0; }
+      #qlabel { font: 600 28px/36px var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--moss); }
+      #quote { margin-top: 24px; font: italic 400 120px/130px var(--serif); letter-spacing: -0.01em; }
+      .ql { display: block; white-space: nowrap; }
+      .qw { display: inline-block; opacity: 0; filter: blur(6px); }
+
+      /* Below ground: the source of what is on screen, the names of the mycelium, the rooted wordmark */
+      .ev { top: 1170px; width: 672px; font-size: 28px; line-height: 36px; opacity: 0; }
+      #net { left: 0; top: 0; width: 1080px; height: 1920px; }
+      #net-in { position: absolute; inset: 0; }
+      .lab { position: absolute; }
+      .nname { font: 500 40px/50px var(--serif); white-space: nowrap; }
+      .nname.big { font-size: 56px; line-height: 64px; }
+      .nmeta { font-size: 28px; line-height: 38px; white-space: nowrap; }
+      #logo { left: @@EX_LOGO@@px; top: 972px; width: 720px; height: 397px; }
+      #logo-in { position: absolute; inset: 0; }
+      #logo-in img { width: 720px; height: 397px; display: block; }
+
+      /* Subtitles: the spoken text, always in the same place */
+      .cap { left: 120px; top: 1040px; width: 660px; font: 500 42px/52px var(--sans); color: var(--ink); z-index: 5; text-wrap: balance; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="@@D@@" data-width="1080" data-height="1920">
+      <video id="plate" class="clip" src="assets/plate/plate.mp4" muted playsinline data-start="0" data-duration="@@D@@" data-track-index="0"></video>
+
+      <div id="world">
+        @@EVIDENCE@@
+        <div id="net" class="clip" data-start="@@S5@@" data-duration="@@S5D@@" data-track-index="2">
+          <div id="net-in">
+            @@LABELS@@
+          </div>
+        </div>
+        <div id="logo" class="clip" data-start="@@S7@@" data-duration="@@S7D@@" data-track-index="2">
+          <div id="logo-in"><img src="assets/brand/ecosophia-logo-night.svg" alt="Ecosophia" /></div>
+        </div>
+
+        <div id="hook" class="clip blk" data-start="0" data-duration="@@S2@@" data-track-index="5">
+          <div id="hook-in"><p class="mono">@@HOOK@@</p><p id="hook-title">@@HOOK_TITLE@@</p></div>
+        </div>
+        <div id="nameblk" class="clip blk" data-start="@@S2@@" data-duration="@@S2D@@" data-track-index="5">
+          <div id="nameblk-in">
+            <h1 id="name-in" class="h">@@NAME@@</h1>
+            <p id="name-meta" class="mono h">@@NAME_META@@</p>
+          </div>
+        </div>
+        <div id="bookblk" class="clip blk" data-start="@@S3@@" data-duration="@@S3D@@" data-track-index="5">
+          <div id="bookblk-in">
+            <p id="bk-before" class="mono bk h">@@BK_BEFORE_META@@<b>@@BK_BEFORE@@</b></p>
+            <p id="bk-it" class="mono bk h"><span id="bk-it-meta">@@BK_IT_META@@</span><span id="bk-words">@@BK_WORDS@@</span><b>@@BK_IT@@</b></p>
+          </div>
+        </div>
+        <div id="quoteblk" class="clip" data-start="@@S4@@" data-duration="@@S4D@@" data-track-index="5">
+          <div id="quoteblk-in">
+            <p id="qlabel" class="h">Sourcé</p>
+            <p id="quote">
+            @@QUOTE@@
+            </p>
+          </div>
+        </div>
+        <div id="relire" class="clip blk" data-start="@@S6@@" data-duration="@@S6D@@" data-track-index="5">
+          <div id="relire-in" class="h"><p>@@QUOTE_INLINE@@</p></div>
+        </div>
+        <div id="endblk" class="clip" data-start="@@S7@@" data-duration="@@S7D@@" data-track-index="5">
+          <div id="endblk-in">
+            <div id="end-thumb" class="h" style="background-image: url(assets/portraits/@@ID@@.webp)"></div>
+            <p id="end-line" class="h">@@END_LINE@@</p>
+            <p id="end-meta" class="mono h">@@END_META@@</p>
+          </div>
+        </div>
+      </div>
+
+@@CAPS@@
+      @@AUDIO@@
+    </div>
+    <script>
+      const T = @@T@@;
+      const CAM = @@CAM@@;
+      const s = T.s, l = T.l, m = T.m;
+      const tl = gsap.timeline({ paused: true });
+      const inB = (sel, t, d = 0.28) => tl.to(sel, { opacity: 1, filter: "blur(0px)", duration: d, ease: "power3.out" }, t);
+      const outB = (sel, t, d = 0.18) => tl.to(sel, { opacity: 0, filter: "blur(6px)", duration: d, ease: "power2.in" }, t);
+
+      // The camera of the plate, frame by frame, applied to the text layer.
+      // Each ease returns the value itself, so the tween only reads the table.
+      const LEN = (CAM.length / 3 - 1) / T.fps;
+      const track = (c) => (p) => {
+        const f = Math.min(p * LEN * T.fps, CAM.length / 3 - 1.001), i = Math.floor(f), u = f - i;
+        return CAM[i * 3 + c] * (1 - u) + CAM[i * 3 + 3 + c] * u;
+      };
+      tl.fromTo("#world", { x: 0 }, { x: 1, duration: LEN, ease: track(0) }, 0);
+      tl.fromTo("#world", { y: 0 }, { y: 1, duration: LEN, ease: track(1) }, 0);
+      tl.fromTo("#world", { scale: 0 }, { scale: 1, duration: LEN, ease: track(2) }, 0);
+
+      ["ev2", "ev3", "ev4", "ev6"].forEach((id) => {
+        const el = document.getElementById(id);
+        tl.to(el, { opacity: 1, duration: 0.3, ease: "power2.out" }, +el.dataset.start + 0.05);
+        tl.to(el, { opacity: 0, duration: 0.15, ease: "power2.in" }, +el.dataset.start + +el.dataset.duration - 0.16);
+      });
+
+      // 1 Accroche → 2 Le nom
+      outB("#hook-in", s.s2[0] - 0.2);
+      inB("#name-in", s.s2[0] + 0.1, 0.32);
+      inB("#name-meta", s.s2[0] + 0.6);
+      outB("#nameblk-in", s.s3[0] - 0.2);
+
+      // 3 Le livre: in the plate the sheet turns over and shows the title page
+      inB("#bk-before", l.s3[0][0] + 0.1);
+      outB("#bk-before", l.s3[1][0] - 0.2);
+      inB("#bk-it", l.s3[1][0] + 0.05);
+      tl.to("#bk-it-meta", { opacity: 0, duration: 0.2, ease: "power2.in" }, T.bw[0] - 0.3);
+      T.bw.forEach((t, i) => tl.to("#bw" + i, { opacity: 1, duration: 0.25, ease: "power2.out" }, t));
+      outB("#bookblk-in", m.s4[0] - 0.2);
+
+      // 4 La phrase: the camera has moved to empty ground; word by word with the voice
+      inB("#qlabel", l.s4[0][0]);
+      document.querySelectorAll(".qw").forEach((el) => {
+        tl.to(el, { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power3.out" }, T.q[+el.dataset.w]);
+      });
+      outB("#quoteblk-in", m.s5[0] - 0.22, 0.2);
+
+      // 5 Le fil: the camera goes under the ground; the names land after the sheets
+      inB("#lab0", m.s5[1] + 0.05);
+      inB("#lab1", l.s5[1][0] + 0.85);
+      inB("#lab2", l.s5[2][0] + 1.6);
+      outB("#net-in", m.s6[0] - 0.22, 0.2);
+
+      // 6 Relire
+      inB("#relire-in", l.s6[0][0] + 0.2, 0.3);
+      tl.to("#relire-in em", { color: "#9cc47a", duration: 0.35, ease: "power2.inOut" }, l.s6[2][0]);
+      outB("#relire-in", m.s7[0] - 0.2);
+
+      // 7 La fiche: the wordmark grows from the ground line, which stays last
+      inB("#end-thumb", m.s7[1] - 0.05);
+      inB("#end-line", l.s7[0][0] + 0.1);
+      inB("#end-meta", l.s7[0][0] + 0.7);
+      tl.fromTo("#logo-in", { clipPath: "inset(47.4% 0% 52.6% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.9, ease: "power3.out" }, m.s7[1] + 0.3);
+      tl.to("#endblk-in", { opacity: 0, duration: 0.4, ease: "power2.in" }, T.D - 0.9);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
