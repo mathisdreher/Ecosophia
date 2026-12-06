@@ -25,7 +25,7 @@ cd design/film/capsules
 python3 voice.py episodes/01-elisee-reclus.json --kokoro      # voix provisoire, une phrase par fichier
 python3 mix.py   episodes/01-elisee-reclus.json               # pose la voix sur les temps de la musique
 python3 build.py episodes/01-elisee-reclus.json               # écrit le projet et le plan de tournage 3D
-blender -b -P plate.py -- 01-elisee-reclus --frames 1 1858    # rend le décor 3D, environ 1 h 40 sur 8 cœurs
+blender -b -P plate.py -- 01-elisee-reclus --frames 1 1858    # rend le décor 3D, environ 1 h sur 8 cœurs
 python3 plate_encode.py 01-elisee-reclus
 npx hyperframes check  01-elisee-reclus
 npx hyperframes render 01-elisee-reclus -o 01-elisee-reclus.mp4

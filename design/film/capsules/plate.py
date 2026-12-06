@@ -2,8 +2,12 @@
 
     blender -b -P plate.py -- <project dir> --still 12.5 out.png      one frame, at 12.5 s
     blender -b -P plate.py -- <project dir> --frames 1 600            frames 1..600 → plate/frames/
-    options: --samples 12 --min 4 --noise 0.05   sampling (adaptive)
+    options: --samples 6  [--noise 0.05 --min 4]   sampling (fixed, or adaptive with --noise)
              --scale 100  --threads 0  --step 1  --out frames  --no-dof
+
+About 2 s per frame on 8 cores without a graphics card, so about one hour for a one-minute
+film. The frames are independent: several Blender processes can share the range, e.g.
+four of them with --threads 2 on frames 1-465, 466-930, 931-1395 and 1396-1858.
 
 Reads <project>/plate/timeline.json, written by build.py. One Blender unit is 100 "home
 pixels"; x to the right, z up, the ground line at z = 0, the camera looking along +y.
@@ -38,12 +42,13 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.engine = "CYCLES"
 sc.cycles.device = "CPU"
-sc.cycles.samples = opt("--samples", 32)
-# Most of the picture is flat colour: adaptive sampling stops there after a few samples
-# and spends the rest on edges, motion blur and the out-of-focus dust.
-sc.cycles.use_adaptive_sampling = True
-sc.cycles.adaptive_threshold = opt("--noise", 0.02)
-sc.cycles.adaptive_min_samples = opt("--min", 6)
+# Flat emission needs few samples: 6 give clean edges and a clean drawing. Ask for more
+# (--samples 24) if the motion blur of a fast move looks grainy; --noise turns on adaptive
+# sampling, which only pays above about 16 samples.
+sc.cycles.samples = opt("--samples", 6)
+sc.cycles.use_adaptive_sampling = "--noise" in argv
+sc.cycles.adaptive_threshold = opt("--noise", 0.05)
+sc.cycles.adaptive_min_samples = opt("--min", 4)
 sc.cycles.use_denoising = False
 sc.cycles.max_bounces = 0
 sc.cycles.transparent_max_bounces = 4
@@ -62,7 +67,7 @@ sc.render.use_motion_blur = True
 sc.render.motion_blur_shutter = 0.5
 sc.render.image_settings.file_format = "PNG"
 sc.render.image_settings.color_mode = "RGB"
-sc.render.image_settings.compression = 20
+sc.render.image_settings.compression = 5
 sc.render.use_persistent_data = True
 world = bpy.data.worlds.new("void")
 world.use_nodes = True

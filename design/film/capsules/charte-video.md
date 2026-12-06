@@ -139,7 +139,7 @@ template.html             le gabarit commun du texte posé sur l'image
 python3 voice.py episodes/01-elisee-reclus.json --kokoro        # ou --voice <id ElevenLabs> --tag <nom>
 python3 mix.py   episodes/01-elisee-reclus.json                 # ou --voice <nom>
 python3 build.py episodes/01-elisee-reclus.json
-blender -b -P plate.py -- 01-elisee-reclus --frames 1 1858      # environ 1 h 40 sur 8 cœurs, sans carte graphique
+blender -b -P plate.py -- 01-elisee-reclus --frames 1 1858      # environ 1 h sur 8 cœurs, sans carte graphique
 python3 plate_encode.py 01-elisee-reclus
 npx hyperframes render 01-elisee-reclus -o 01-elisee-reclus.mp4
 ```
