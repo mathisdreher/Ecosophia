@@ -26,8 +26,13 @@ const cite = (sourceId) => {
   return i + 1;
 };
 
+// A longer life, the book to read and the film come first in reading order.
+const srcList = (x) => (x.sources ?? (x.source ? [x.source] : [])).map((sid) => cite(sid));
+const life = (a.life ?? []).map((p) => ({ ...p, ns: srcList(p) }));
 const seeds = a.seeds.map((s) => ({ ...s, n: cite(s.source) }));
 const quote = a.quote ? { ...a.quote, n: cite(a.quote.source) } : null;
+const read = a.read ? { ...a.read, work: c.sources.get(a.read.work), ns: srcList({ sources: [a.read.work, ...(a.read.sources ?? [])] }) } : null;
+const film = a.film ?? null;
 
 const received = a.inLinks.filter((l) => l.type === 'influenced');
 const answers = [
@@ -91,6 +96,42 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
       <p class="t-lede">{description}</p>
 
       {
+        film && (
+          <figure class="film">
+            <div class="film-frame">
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${film.youtube}?rel=0`}
+                title={t('author.filmTitle', { name: a.name })}
+                loading="lazy"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              />
+            </div>
+            <figcaption class="eco-meta">{t('author.filmNote')}</figcaption>
+          </figure>
+        )
+      }
+
+      {
+        life.length > 0 && (
+          <section class="life">
+            <h2 class="t-heading">{t('author.life')}</h2>
+            {life.map((p) => (
+              <p>
+                {L(p.text, lang)}{' '}
+                {p.ns.map((n) => (
+                  <a class="eco-meta" href={`#source-${n}`}>
+                    {t('common.source')} {n}
+                  </a>
+                ))}
+              </p>
+            ))}
+          </section>
+        )
+      }
+
+      {
         seeds.length > 0 && (
           <>
             <h2 class="t-heading">{seedsTitle}</h2>
@@ -126,6 +167,23 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
               </p>
             )}
           </figure>
+        )
+      }
+
+      {
+        read && read.work && (
+          <section class="read">
+            <h2 class="t-heading">{t('author.read')}</h2>
+            <p class="read-title"><Fragment set:html={titleHtml(read.work, lang)} /> <span class="eco-meta">{yearLabel(read.work)}</span></p>
+            <p>
+              {L(read.text, lang)}{' '}
+              {read.ns.map((n) => (
+                <a class="eco-meta" href={`#source-${n}`}>
+                  {t('common.source')} {n}
+                </a>
+              ))}
+            </p>
+          </section>
         )
       }
     </div>
@@ -289,6 +347,43 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
   }
   .main h2 {
     margin-top: 28px;
+  }
+  .life,
+  .read {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .life p,
+  .read p {
+    max-width: 68ch;
+  }
+  .life .eco-meta,
+  .read .eco-meta {
+    white-space: nowrap;
+  }
+  .read-title {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+  }
+  .film {
+    margin: 12px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .film-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: var(--paper-raised, #fbf8f1);
+    border: 1px solid var(--line, #c9bda8);
+  }
+  .film-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
   }
   .meta-row {
     display: flex;

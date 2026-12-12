@@ -108,7 +108,7 @@
 - from: rachel-carson
   to: arne-naess
   type: influenced
-  status: to-verify
+  source: oap-naess
   note:
     en: "Silent Spring turns him toward the ecology movement."
     fr: "Printemps silencieux le tourne vers le mouvement écologiste."

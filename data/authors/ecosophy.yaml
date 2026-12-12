@@ -14,6 +14,33 @@
   lede:
     en: "Norwegian philosopher and mountaineer. In 1973 he separated a shallow ecology, which fights pollution and resource depletion, from a deep ecology that asks why industrial societies live as they do. He called his own answer Ecosophy T, after Tvergastein, his hut on the Hallingskarvet mountain."
     fr: "Philosophe et alpiniste norvégien. En 1973, il distingue une écologie superficielle, qui combat la pollution et l'épuisement des ressources, d'une écologie profonde qui demande pourquoi les sociétés industrielles vivent comme elles vivent. Il nomme sa propre réponse Écosophie T, d'après Tvergastein, sa cabane sur le mont Hallingskarvet."
+  life:
+    - text:
+        en: "Born in Oslo in 1912, he attended university lectures at sixteen, studied in Paris, Vienna, where he worked with the Vienna Circle, and Berkeley, and in 1939, aged twenty-seven, became the youngest professor at the University of Oslo, then the only professor of philosophy in Norway."
+        fr: "Né à Oslo en 1912, il suit des cours à l'université dès seize ans, étudie à Paris, à Vienne, où il travaille avec le Cercle de Vienne, puis à Berkeley, et devient en 1939, à vingt-sept ans, le plus jeune professeur de l'université d'Oslo, alors seul professeur de philosophie du pays."
+      source: oap-naess
+    - text:
+        en: "A climber from boyhood, he finished building Tvergastein in 1938, a wooden hut high on the slopes of Hallingskarvet, and spent close to fourteen years of his life there in all. In 1950 he led the Norwegian expedition that reached the summit of Tirich Mir, 7,705 metres, in Pakistan."
+        fr: "Alpiniste depuis l'enfance, il achève en 1938 Tvergastein, une cabane de bois haut perchée sur les pentes du Hallingskarvet, où il passe au total près de quatorze ans de sa vie. En 1950, il conduit l'expédition norvégienne qui atteint le sommet du Tirich Mir, 7 705 mètres, au Pakistan."
+      source: oap-naess
+    - text:
+        en: "His first reputation came from empirical semantics, with Interpretation and Preciseness (1951). Gandhi's non-violent campaigns had marked him since 1930; he helped found the Institute for Social Research in Oslo in 1950 and the journal Inquiry in 1958."
+        fr: "Sa première réputation vient de la sémantique empirique, avec Interpretation and Preciseness (1951). Les campagnes non violentes de Gandhi l'ont marqué dès 1930 ; il participe à la fondation de l'Institut de recherche sociale d'Oslo en 1950 et de la revue Inquiry en 1958."
+      source: oap-naess
+    - text:
+        en: "He took early retirement in 1969 to give his time to the environmental cause. In the summer of 1970 he joined the Mardøla action: with other protesters he chained himself to the rocks below the Mardalsfossen waterfall to stop a hydroelectric dam. The police carried them away and the dam was built, but the action opened a more activist period in Norwegian environmentalism."
+        fr: "Il prend une retraite anticipée en 1969 pour se consacrer à la cause environnementale. À l'été 1970, il rejoint l'action de Mardøla : avec d'autres manifestants, il s'enchaîne aux rochers au pied de la chute de Mardalsfossen pour empêcher un barrage hydroélectrique. La police les emporte et le barrage est construit, mais l'action ouvre une période plus militante de l'écologie norvégienne."
+      source: oap-naess
+    - text:
+        en: "In 1984, camping with George Sessions in Death Valley, he drafted the eight-point platform of the deep ecology movement. He was the first chair of Greenpeace Norway in 1988, stood as a candidate for the Greens, and died in Oslo on 12 January 2009."
+        fr: "En 1984, en camping avec George Sessions dans la vallée de la Mort, il rédige la plateforme en huit points du mouvement de l'écologie profonde. Premier président de Greenpeace Norvège en 1988, candidat pour les Verts, il meurt à Oslo le 12 janvier 2009."
+      source: oap-naess
+  read:
+    work: naess-1989
+    text:
+      en: "Næss first wrote the book in Norwegian, as Økologi, samfunn og livsstil, in successive editions through the 1970s, then reworked it with his translator David Rothenberg for the English edition of 1989. It starts from the 1973 distinction between a shallow and a deep ecology and turns it into a method: each person states the ultimate norms they hold, derives from them a way of living, and expects others to reach different ones. Ecosophy T appears in it as one worked example, not as a doctrine."
+      fr: "Næss écrit d'abord le livre en norvégien, sous le titre Økologi, samfunn og livsstil, en éditions successives au fil des années 1970, puis le remanie avec son traducteur David Rothenberg pour l'édition anglaise de 1989. Il part de la distinction de 1973 entre écologie superficielle et écologie profonde et en fait une méthode : chacun énonce les normes ultimes qu'il tient, en tire une manière de vivre, et s'attend à ce que d'autres arrivent ailleurs. L'Écosophie T y figure comme un exemple travaillé, non comme une doctrine."
+    sources: [oap-naess]
   seeds:
     - seed: deep-ecology
       text:

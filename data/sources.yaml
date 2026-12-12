@@ -25,3 +25,12 @@
   short: Sachs
   year: 1992
   title: "The Development Dictionary: A Guide to Knowledge as Power"
+
+- id: oap-naess
+  by: {en: Open Air Philosophy, fr: Open Air Philosophy}
+  short: Open Air Philosophy
+  year: 2019
+  kind: article
+  title: "Biography of Arne Naess"
+  in: openairphilosophy.org
+  url: https://openairphilosophy.org/arne-naess/

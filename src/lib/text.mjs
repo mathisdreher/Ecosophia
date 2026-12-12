@@ -62,6 +62,7 @@ export function citeHtml(w, lang = 'en', { withAuthor = true, locator } = {}) {
     if (by) parts.push(escapeHtml(by));
   }
   let main = titleHtml(w, lang);
+  if (w.url) main = `<a href="${escapeHtml(w.url)}" rel="noopener">${main}</a>`;
   if (w.in) {
     const container = `<i>${escapeHtml(typo(w.in, lang))}</i>`;
     const issue = w.issue ? ` ${escapeHtml(w.issue)}` : '';

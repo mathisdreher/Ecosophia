@@ -78,6 +78,15 @@ for (const a of c.authors) {
     if (wordCount(a.quote.text) > 25) err(`${at}: quotes stay under 25 words (${wordCount(a.quote.text)})`);
     if (!['en', 'fr'].includes(a.quote.lang)) err(`${at}: quote.lang must be en or fr`);
   }
+  for (const [i, para] of (a.life ?? []).entries()) {
+    bilingual(para.text, `${at}.life[${i}].text`);
+    if (!para.source && !(para.sources ?? []).length) err(`${at}: life paragraph ${i + 1} has no source`);
+  }
+  if (a.read) {
+    if (!a.works.some((w) => w.id === a.read.work)) err(`${at}: read.work "${a.read.work}" is not one of the author's works`);
+    bilingual(a.read.text, `${at}.read.text`);
+  }
+  if (a.film && !/^[\w-]{11}$/.test(a.film.youtube ?? '')) err(`${at}: film.youtube must be an 11-character YouTube id`);
   if (!a.wikidata) warn(`${a.name}: no Wikidata QID yet`);
   if (a.born == null) warn(`${a.name}: no dates yet (left off the Rings view)`);
   if (a.place?.lat == null) warn(`${a.name}: no coordinates yet (left off the Terrain view)`);
@@ -90,6 +99,8 @@ const need = (id, where) => {
 for (const a of c.authors) {
   for (const s of a.seeds) need(s.source, `author ${a.id} seed ${s.seed}`);
   if (a.quote) need(a.quote.source, `author ${a.id} quote`);
+  for (const para of a.life ?? []) for (const sid of para.sources ?? [para.source]) need(sid, `author ${a.id} life`);
+  for (const sid of a.read?.sources ?? []) need(sid, `author ${a.id} read`);
 }
 for (const s of c.sources.values()) {
   if (s.secondary) {
