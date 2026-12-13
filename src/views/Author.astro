@@ -120,10 +120,13 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
             {life.map((p) => (
               <p>
                 {L(p.text, lang)}{' '}
-                {p.ns.map((n) => (
-                  <a class="eco-meta" href={`#source-${n}`}>
-                    {t('common.source')} {n}
-                  </a>
+                {p.ns.map((n, i) => (
+                  <>
+                    {i > 0 && ' · '}
+                    <a class="eco-meta" href={`#source-${n}`}>
+                      {t('common.source')} {n}
+                    </a>
+                  </>
                 ))}
               </p>
             ))}
@@ -177,10 +180,13 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
             <p class="read-title"><Fragment set:html={titleHtml(read.work, lang)} /> <span class="eco-meta">{yearLabel(read.work)}</span></p>
             <p>
               {L(read.text, lang)}{' '}
-              {read.ns.map((n) => (
-                <a class="eco-meta" href={`#source-${n}`}>
-                  {t('common.source')} {n}
-                </a>
+              {read.ns.map((n, i) => (
+                <>
+                  {i > 0 && ' · '}
+                  <a class="eco-meta" href={`#source-${n}`}>
+                    {t('common.source')} {n}
+                  </a>
+                </>
               ))}
             </p>
           </section>
