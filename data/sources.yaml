@@ -34,3 +34,225 @@
   title: "Biography of Arne Naess"
   in: openairphilosophy.org
   url: https://openairphilosophy.org/arne-naess/
+
+# Rachel Carson
+- id: brit-carson
+  by: {en: Britannica Editors, fr: Britannica Editors}
+  short: Britannica
+  year: 2026
+  kind: article
+  title: "Rachel Carson"
+  in: Encyclopaedia Britannica
+  url: https://www.britannica.com/biography/Rachel-Carson
+
+- id: shi-carson
+  by: {en: Science History Institute, fr: Science History Institute}
+  short: Science History Institute
+  year: 2026
+  kind: article
+  title: "Rachel Carson"
+  in: Scientific Biographies
+  url: https://www.sciencehistory.org/education/scientific-biographies/rachel-carson
+
+- id: fws-carson
+  by: {en: U.S. Fish and Wildlife Service, fr: U.S. Fish and Wildlife Service}
+  short: U.S. Fish and Wildlife Service
+  year: 2026
+  kind: article
+  title: "Rachel Carson (1907-1964) Author of the Modern Environmental Movement"
+  in: fws.gov
+  url: https://www.fws.gov/staff-profile/rachel-carson-1907-1964-author-modern-environmental-movement
+
+- id: acs-2012
+  by: {en: American Chemical Society, fr: American Chemical Society}
+  short: American Chemical Society
+  year: 2012
+  kind: article
+  title: "Legacy of Rachel Carson's Silent Spring"
+  in: National Historic Chemical Landmarks
+  url: https://www.acs.org/education/whatischemistry/landmarks/rachel-carson-silent-spring.html
+
+- id: globe-2012
+  by: {en: Robert Knox, fr: Robert Knox}
+  short: Knox
+  year: 2012
+  kind: article
+  title: "Duxbury celebrates Rachel Carson's Silent Spring"
+  in: The Boston Globe
+  url: https://www.bostonglobe.com/metro/regionals/south/2012/05/23/duxbury-celebrates-local-nature-lover-voice-rachel-carson-silent-spring/uhxGAO38m3kHbDMlYQfPqO/story.html
+
+- id: nyt-1964
+  by: {en: The New York Times, fr: The New York Times}
+  short: The New York Times
+  year: 1964
+  kind: article
+  title: {en: "Obituary of Rachel Carson", fr: "Nécrologie de Rachel Carson"}
+  in: The New York Times
+  url: https://www.rachelcarson.org/obituary
+
+- id: stoll-esp
+  by: {en: Mark Stoll, fr: Mark Stoll}
+  short: Stoll
+  year: 2012
+  kind: article
+  title: "Rachel Carson's Silent Spring, a Book that Changed the World"
+  in: Environment & Society Portal, Virtual Exhibitions
+  url: https://www.environmentandsociety.org/exhibitions/rachel-carsons-silent-spring
+
+- id: epa-1972
+  by: {en: U.S. Environmental Protection Agency, fr: U.S. Environmental Protection Agency}
+  short: EPA
+  year: 1972
+  kind: article
+  title: "DDT Ban Takes Effect"
+  in: EPA press release
+  url: https://www.epa.gov/archive/epa/aboutepa/ddt-ban-takes-effect.html
+
+# Ivan Illich
+- id: guardian-2002-illich
+  by: {en: Andrew Todd and Franco La Cecla, fr: Andrew Todd et Franco La Cecla}
+  short: Todd and La Cecla
+  year: 2002
+  kind: article
+  title: "Ivan Illich"
+  in: The Guardian
+  url: https://www.theguardian.com/news/2002/dec/09/guardianobituaries.highereducation
+
+- id: nyt-2002-illich
+  by: {en: Douglas Martin, fr: Douglas Martin}
+  short: Martin
+  year: 2002
+  kind: article
+  title: "Ivan Illich, 76, Philosopher Who Challenged Status Quo, Is Dead"
+  in: The New York Times
+
+- id: time-1969
+  by: {en: TIME, fr: TIME}
+  short: TIME
+  year: 1969
+  kind: article
+  title: "Roman Catholics: Get Going, and Don't Come Back"
+  in: TIME
+  url: https://time.com/archive/6636717/roman-catholics-get-going-and-dont-come-back/
+
+# Françoise d'Eaubonne
+- id: bnf-eaubonne
+  by: {en: Bibliothèque nationale de France, fr: Bibliothèque nationale de France}
+  short: BnF
+  year: 2026
+  kind: article
+  title: "Françoise d'Eaubonne (1920-2005)"
+  in: data.bnf.fr
+  url: https://data.bnf.fr/en/11901511/francoise_d__eaubonne/
+
+- id: simon-2005
+  by: {en: Catherine Simon, fr: Catherine Simon}
+  short: Simon
+  year: 2005
+  kind: article
+  title: "Françoise d'Eaubonne, une figure du féminisme français"
+  in: Le Monde
+  url: https://www.lemonde.fr/disparitions/article/2005/08/05/francoise-d-eaubonne-une-figure-du-feminisme-francais_677960_3382.html
+
+- id: goldblum-2022
+  by: {en: Caroline Goldblum, fr: Caroline Goldblum}
+  short: Goldblum
+  year: 2022
+  kind: article
+  title: "Meet the French feminist behind the theory of ecofeminism"
+  in: Verso blog
+  url: https://www.versobooks.com/blogs/news/5289-meet-the-french-feminist-behind-the-theory-of-ecofeminism
+
+- id: derzelle-2020
+  by: {en: Iris Derzelle, fr: Iris Derzelle}
+  short: Derzelle
+  year: 2020
+  kind: article
+  title: "L'écoféminisme de Françoise d'Eaubonne"
+  in: La Vie des idées
+  url: https://laviedesidees.fr/L-ecofeminisme-de-Francoise-d-Eaubonne
+
+- id: ranc-2022
+  by: {en: Agathe Ranc, fr: Agathe Ranc}
+  short: Ranc
+  year: 2022
+  kind: article
+  title: "Françoise d'Eaubonne and the Imperfect Foundation of Ecofeminist Thought"
+  in: Green European Journal
+  url: https://www.greeneuropeanjournal.eu/francoise-deaubonne-and-the-imperfect-foundation-of-ecofeminist-thought/
+
+- id: franceculture-2025
+  by: {en: Nicolas Herbeaux with David Dufresne, fr: Nicolas Herbeaux avec David Dufresne}
+  short: France Culture
+  year: 2025
+  kind: talk
+  title: "Françoise d'Eaubonne, sa sorcière bien-aimée"
+  in: France Culture
+  url: https://www.radiofrance.fr/franceculture/podcasts/l-invite-e-des-matins-du-samedi/francoise-d-eaubonne-sa-sorciere-bien-aimee-5580246
+
+- id: lezongar-2022
+  by: {en: Alain Lezongar, fr: Alain Lezongar}
+  short: Lezongar
+  year: 2022
+  kind: article
+  title: "Quand protester ne suffit plus"
+  in: francoise-d-eaubonne.org
+  url: https://www.francoise-d-eaubonne.org/quand-protester-ne-suffit-plus/
+
+- id: bahaffou-gorecki-2022
+  by: {en: Myriam Bahaffou and Julie Gorecki, fr: Myriam Bahaffou et Julie Gorecki}
+  short: Bahaffou and Gorecki
+  year: 2022
+  kind: chapter
+  title: {en: Introduction, fr: Introduction}
+  in: "Feminism or Death: How the Women's Movement Can Save the Planet"
+  url: https://www.versobooks.com/products/2829-feminism-or-death
+
+# André Gorz
+- id: bowring-2008
+  by: {en: Finn Bowring, fr: Finn Bowring}
+  short: Bowring
+  year: 2008
+  kind: article
+  title: "André Gorz, 1923-2007"
+  in: Radical Philosophy
+  issue: "148"
+  url: https://www.radicalphilosophy.com/?p=1825
+
+- id: fourel-gollain-2014
+  by: {en: Christophe Fourel and Françoise Gollain, fr: Christophe Fourel et Françoise Gollain}
+  short: Fourel and Gollain
+  year: 2014
+  kind: article
+  title: "André Gorz: Thinker of Emancipation"
+  in: Books & Ideas
+  url: https://laviedesidees.fr/Andre-Gorz-Thinker-of-Emancipation
+
+- id: duverger-2016
+  by: {en: Timothée Duverger, fr: Timothée Duverger}
+  short: Duverger
+  year: 2016
+  kind: article
+  title: "André Gorz, une vie dédiée à la liberté"
+  in: Reporterre
+  url: https://reporterre.net/Andre-Gorz-une-vie-dediee-a-la-liberte
+
+# Nicholas Georgescu-Roegen
+- id: posada-1999
+  by: {en: Luis Guillermo Posada L., fr: Luis Guillermo Posada L.}
+  short: Posada
+  year: 1999
+  kind: article
+  title: "Nicholas Georgescu-Roegen"
+  in: Ensayos de Economía
+  issue: "10 (16)"
+  url: https://revistas.unal.edu.co/index.php/ede/article/view/23894
+
+- id: victor-2022
+  by: {en: Peter Victor, fr: Peter Victor}
+  short: Victor
+  year: 2022
+  kind: article
+  title: "Herman Daly obituary"
+  in: The Guardian
+  url: https://www.theguardian.com/books/2022/nov/11/herman-daly-obituary

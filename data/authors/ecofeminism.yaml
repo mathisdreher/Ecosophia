@@ -13,6 +13,33 @@
   lede:
     en: "French writer and activist, co-founder of the Mouvement de libération des femmes and of the Front homosexuel d'action révolutionnaire. Le Féminisme ou la mort coins the word écoféminisme: one patriarchal power has taken hold of women's fertility and of the fertility of the earth."
     fr: "Écrivaine et militante française, cofondatrice du Mouvement de libération des femmes et du Front homosexuel d'action révolutionnaire. Le Féminisme ou la mort forge le mot écoféminisme : un même pouvoir patriarcal s'est emparé de la fécondité des femmes et de la fertilité de la terre."
+  life:
+    - text:
+        en: "Born in Paris on 12 March 1920, she grew up in Toulouse. At thirteen she won a writing competition for young authors, and in 1947 her novel Comme un vol de gerfauts won a readers' prize. She went on to publish more than a hundred books: novels, biographies, poems, science fiction and essays."
+        fr: "Née à Paris le 12 mars 1920, elle grandit à Toulouse. À treize ans, elle remporte un concours d'écriture pour jeunes auteurs et, en 1947, son roman Comme un vol de gerfauts reçoit le prix des lecteurs. Elle publiera plus d'une centaine de livres : romans, biographies, poèmes, science-fiction et essais."
+      sources: [bnf-eaubonne, ranc-2022, goldblum-2022]
+    - text:
+        en: "During the war she was in the Resistance in the south-west; after the Liberation she joined the Communist Party, which she later left over its line on Algeria. Reading Simone de Beauvoir's The Second Sex, published in 1949, made her a feminist essayist, and the two women became friends. In 1960 she signed the Manifesto of the 121 against the war in Algeria."
+        fr: "Pendant la guerre, elle participe à la Résistance dans le Sud-Ouest ; à la Libération, elle adhère au Parti communiste, qu'elle quittera à cause de sa position sur l'Algérie. La lecture du Deuxième Sexe de Simone de Beauvoir, paru en 1949, fait d'elle une essayiste féministe, et les deux femmes deviennent amies. En 1960, elle signe le Manifeste des 121 contre la guerre d'Algérie."
+      sources: [simon-2005, derzelle-2020, goldblum-2022]
+    - text:
+        en: "She was active in the Women's Liberation Movement from its beginnings, signed the Manifesto of the 343 in 1971 and that year co-founded the Homosexual Front for Revolutionary Action with Guy Hocquenghem. In 1974 she supported René Dumont, the first ecology candidate in a French presidential election, and published Le Féminisme ou la mort. In 1978 she founded the group Écologie-Féminisme."
+        fr: "Elle milite au Mouvement de libération des femmes dès ses débuts, signe en 1971 le Manifeste des 343 et cofonde la même année, avec Guy Hocquenghem, le Front homosexuel d'action révolutionnaire. En 1974, elle soutient René Dumont, premier candidat écologiste à une élection présidentielle française, et publie Le Féminisme ou la mort. En 1978, elle fonde le groupe Écologie-Féminisme."
+      sources: [simon-2005, ranc-2022, goldblum-2022, derzelle-2020]
+    - text:
+        en: "On 3 May 1975, at fifty-five, she and her companion Gérard Hof set off two explosive charges on the building site of the Fessenheim nuclear plant in Alsace; no one was hurt and the works were delayed by several months. Her part in it, long kept secret, has been known only in recent years, from research in her archives. She called such acts counter-violence."
+        fr: "Le 3 mai 1975, à cinquante-cinq ans, elle fait exploser avec son compagnon Gérard Hof deux charges sur le chantier de la centrale nucléaire de Fessenheim, en Alsace ; personne n'est blessé et les travaux prennent plusieurs mois de retard. Son rôle, longtemps resté secret, n'est connu que depuis quelques années, grâce aux recherches menées dans ses archives. Elle appelait ce type d'action « contre-violence »."
+      sources: [franceculture-2025, derzelle-2020, lezongar-2022, ranc-2022]
+    - text:
+        en: "She died in Paris on 3 August 2005. Le Féminisme ou la mort was reissued in French in 2020 and published in English, as Feminism or Death, in 2022."
+        fr: "Elle meurt à Paris le 3 août 2005. Le Féminisme ou la mort est réédité en français en 2020 et paraît en anglais en 2022, sous le titre Feminism or Death."
+      sources: [bnf-eaubonne, derzelle-2020, bahaffou-gorecki-2022]
+  read:
+    work: eaubonne-1974
+    text:
+      en: "D'Eaubonne surveys the condition of women across the world and, in the final section, coins the word that names her argument: écoféminisme. For her the two gravest threats of the age, overpopulation and the destruction of natural resources, have one cause: some fifty centuries ago men took control both of the soil and of women's wombs. The way out is therefore one: women taking back control of births, and a “mutation” that ends not only male power but power itself. Myriam Bahaffou and Julie Gorecki, who introduce the 2020 French reissue and the 2022 English edition, admire the book and still question its call for a birth strike, given the colonial history of the birth control pill. In English the book ends: “And the planet placed in the feminine will flourish for all.”"
+      fr: "D'Eaubonne dresse un état de la condition des femmes dans le monde et, dans la dernière partie du livre, forge le mot qui nomme son argument : écoféminisme. Pour elle, les deux menaces les plus graves de l'époque, la surpopulation et la destruction des ressources naturelles, ont une même cause : il y a une cinquantaine de siècles, les hommes ont pris le contrôle à la fois du sol et du ventre des femmes. L'issue est donc une : que les femmes reprennent la maîtrise des naissances, et une « mutation » qui mette fin non seulement au pouvoir mâle mais au pouvoir lui-même. Myriam Bahaffou et Julie Gorecki, qui présentent la réédition française de 2020 et l'édition anglaise de 2022, admirent le livre tout en interrogeant son appel à la grève des ventres, au regard de l'histoire coloniale de la pilule contraceptive. Le livre se clôt sur l'image d'une planète « mise au féminin » qui reverdirait pour tous."
+    sources: [goldblum-2022, bahaffou-gorecki-2022]
   seeds:
     - seed: ecofeminism
       text:
@@ -120,6 +147,7 @@
     - {id: merchant-1980, year: 1980, title: "The Death of Nature: Women, Ecology and the Scientific Revolution"}
     - {id: merchant-1989, year: 1989, title: "Ecological Revolutions: Nature, Gender, and Science in New England"}
     - {id: merchant-1996, year: 1996, title: "Earthcare: Women and the Environment"}
+    - {id: merchant-2022, year: 2022, title: {en: Foreword, fr: Préface}, kind: chapter, in: "Feminism or Death: How the Women's Movement Can Save the Planet", note: {en: "foreword to the English translation of Françoise d'Eaubonne's Le Féminisme ou la mort (Verso)", fr: "préface à la traduction anglaise du Féminisme ou la mort de Françoise d'Eaubonne (Verso)"}, key: false}
 
 - id: maria-mies
   name: Maria Mies

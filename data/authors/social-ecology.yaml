@@ -37,6 +37,7 @@
   works:
     - {id: bookchin-1962, year: 1962, title: Our Synthetic Environment, note: {en: under the name Lewis Herber, fr: sous le nom de Lewis Herber}}
     - {id: bookchin-1971, year: 1971, title: Post-Scarcity Anarchism}
+    - {id: bookchin-1980, year: 1980, title: Toward an Ecological Society, note: {en: "its appendix, “Andre Gorz Rides Again, or Politics as Environmentalism”, reviews Gorz's Ecology as Politics", fr: "son annexe, « Andre Gorz Rides Again, or Politics as Environmentalism », recense Ecology as Politics de Gorz"}, key: false}
     - {id: bookchin-1982, year: 1982, title: "The Ecology of Freedom: The Emergence and Dissolution of Hierarchy"}
     - {id: bookchin-1987, year: 1987, title: "Social Ecology versus Deep Ecology: A Challenge for the Ecology Movement", kind: article}
     - {id: bookchin-1987b, year: 1987, title: The Rise of Urbanization and the Decline of Citizenship, key: false}

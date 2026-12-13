@@ -12,6 +12,33 @@
   lede:
     en: "Romanian-born mathematician and economist, at Vanderbilt University from 1949. He showed that the economy irreversibly turns low-entropy resources into waste, so that neither growth nor a steady state can last for ever."
     fr: "Mathématicien et économiste d'origine roumaine, à l'université Vanderbilt à partir de 1949. Il montre que l'économie transforme irréversiblement des ressources de basse entropie en déchets, de sorte que ni la croissance ni l'état stationnaire ne peuvent durer toujours."
+  life:
+    - text:
+        en: "He was born in 1906 in Constanța, a Black Sea port where, in his words, Romanians, Greeks, Germans, Jews, Armenians, Turks, Tatars and a few Bulgarians lived side by side, and as a boy he played with ancient coins dug up in the town. His father, an army captain, died when he was eight, and a teacher, Gheorghe Rădulescu, set him problems that called for algebra."
+        fr: "Il naît en 1906 à Constanța, port de la mer Noire où vivaient côte à côte, selon ses mots, Roumains, Grecs, Allemands, Juifs, Arméniens, Turcs, Tatars et quelques Bulgares ; enfant, il joue avec des monnaies antiques mises au jour dans la ville. Son père, capitaine dans l'armée, meurt quand il a huit ans, et un professeur, Gheorghe Rădulescu, lui pose des problèmes qui demandent l'algèbre."
+      source: georgescu-roegen-1988
+    - text:
+        en: "In Paris he studied mathematical statistics and on 27 June 1930 defended a thesis on finding the cyclical components of a phenomenon, with the highest mention. He then went to London to work with Karl Pearson at the Galton Laboratory of University College."
+        fr: "À Paris, il étudie la statistique mathématique et soutient le 27 juin 1930 une thèse sur la recherche des composantes cycliques d'un phénomène, avec la mention très bien. Il part ensuite à Londres travailler avec Karl Pearson au laboratoire Galton de l'University College."
+      source: georgescu-roegen-1988
+    - text:
+        en: "A Rockefeller fellowship took him to Harvard in October 1934, where Joseph Schumpeter drew him into economics. Schumpeter wanted to write a book of economic analysis with him and Harvard wanted to keep him, but he sailed home in 1936, a choice he later called “that inconceivable gross blunder”."
+        fr: "Une bourse Rockefeller le conduit à Harvard en octobre 1934, où Joseph Schumpeter l'attire vers l'économie. Schumpeter veut écrire avec lui un livre d'analyse économique et Harvard veut le garder, mais il rentre en Roumanie en 1936, un choix qu'il qualifiera plus tard de bévue inconcevable."
+      source: georgescu-roegen-1988
+    - text:
+        en: "Back in Romania he spent what he called “a twelve year period of intellectual hibernation”. After anonymous warnings and a night visit of a secret police van to his gate, he and his wife hid aboard the Turkish freighter Kaplan in Constanța harbour, among kits for wooden citrus crates, for three nights and three days. On the morning of 14 February 1948, near the Bosporus, he dropped the keys to his house into the Black Sea."
+        fr: "De retour en Roumanie, il traverse ce qu'il appelle douze années d'hibernation intellectuelle. Après des avertissements anonymes et la visite nocturne d'une voiture de la police secrète devant sa grille, il se cache avec sa femme à bord du cargo turc Kaplan, dans le port de Constanța, parmi des pièces de caisses à agrumes en bois, pendant trois nuits et trois jours. Le matin du 14 février 1948, près du Bosphore, il jette dans la mer Noire les clés de sa maison."
+      source: georgescu-roegen-1993
+    - text:
+        en: "By way of Istanbul and Naples the couple reached the United States in 1948, where Schumpeter and Wassily Leontief had a post waiting for him at Harvard. He then settled at Vanderbilt University in Nashville. Herman Daly, who took his doctorate at Vanderbilt in 1967, learned the second law of thermodynamics from him. He died in Nashville on 30 October 1994."
+        fr: "Par Istanbul et Naples, le couple gagne les États-Unis en 1948, où Schumpeter et Wassily Leontief lui ont réservé un poste à Harvard. Il s'installe ensuite à l'université Vanderbilt, à Nashville. Herman Daly, qui y soutient son doctorat en 1967, découvre auprès de lui la deuxième loi de la thermodynamique. Il meurt à Nashville le 30 octobre 1994."
+      sources: [georgescu-roegen-1993, victor-2022, posada-1999]
+  read:
+    work: georgescu-roegen-1971
+    text:
+      en: "Published by Harvard University Press in 1971, the book starts from a law of physics, the Entropy Law, which describes “a continuous and irrevocable qualitative degradation of free into bound energy”. Georgescu-Roegen argues that the economy belongs to this process: materially, it turns low entropy into high entropy, that is, into waste, while its true product is an immaterial flux, “the enjoyment of life”. He draws consequences that, in his view, economists still ignored: “bigger and better” machines must lead to “bigger and better” pollution, the earth's stock of fuels and minerals is the scarce part of mankind's inheritance, and any use of it for needs that are not vital means “a smaller quantity of life in the future”. Four years later, in “Energy and Economic Myths”, he turned the argument against growth and against the steady state alike."
+      fr: "Publié par Harvard University Press en 1971, le livre part d'une loi de la physique, la loi d'entropie, qui décrit une dégradation qualitative continue et irrévocable de l'énergie libre en énergie liée. Georgescu-Roegen soutient que l'économie appartient à ce processus : matériellement, elle transforme de la basse entropie en haute entropie, c'est-à-dire en déchets, alors que son vrai produit est un flux immatériel, la joie de vivre. Il en tire des conséquences que les économistes, selon lui, ignorent encore : des machines toujours plus grandes et plus performantes entraînent une pollution toujours plus grande, le stock terrestre de combustibles et de minerais est la part rare de l'héritage humain, et tout usage de ce stock pour des besoins non vitaux signifie moins de vie pour l'avenir. Quatre ans plus tard, dans « Energy and Economic Myths », il retourne l'argument à la fois contre la croissance et contre l'état stationnaire."
+    sources: [georgescu-roegen-1975]
   seeds:
     - seed: entropy
       text:
@@ -32,6 +59,8 @@
     - {id: georgescu-roegen-1971, year: 1971, title: The Entropy Law and the Economic Process}
     - {id: georgescu-roegen-1975, year: 1975, title: Energy and Economic Myths, kind: article, in: Southern Economic Journal, issue: "41"}
     - {id: georgescu-roegen-1979, year: 1979, title: Demain la décroissance, note: {en: edited and translated by Jacques Grinevald and Ivo Rens, fr: édité et traduit par Jacques Grinevald et Ivo Rens}}
+    - {id: georgescu-roegen-1988, year: 1988, title: "An Emigrant from a Developing Country: Autobiographical Notes, I", kind: article, in: Banca Nazionale del Lavoro Quarterly Review, issue: "41 (164)", url: "https://rosa.uniroma1.it/rosa04/psl_quarterly_review/article/view/11104", key: false}
+    - {id: georgescu-roegen-1993, year: 1993, title: "An Emigrant from a Developing Country: Autobiographical Notes, II", kind: article, in: Banca Nazionale del Lavoro Quarterly Review, issue: "184", url: "https://rosa.uniroma1.it/rosa04/psl_quarterly_review/article/view/10678", key: false}
 
 - id: serge-latouche
   name: Serge Latouche

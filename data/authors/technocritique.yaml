@@ -53,6 +53,33 @@
   lede:
     en: "Vienna-born priest and historian who founded the CIDOC centre in Cuernavaca, Mexico. His pamphlets of the 1970s show institutions turning against their own ends past a certain threshold: schools that stupefy, medicine that makes ill, transport that immobilises."
     fr: "Prêtre et historien né à Vienne, fondateur du centre CIDOC à Cuernavaca, au Mexique. Ses pamphlets des années 1970 montrent des institutions qui, passé un certain seuil, se retournent contre leurs propres fins : l'école abêtit, la médecine rend malade, le transport immobilise."
+  life:
+    - text:
+        en: "Born in Vienna on 4 September 1926, to a father from a Dalmatian Catholic family and a mother of Sephardic Jewish descent, he had to leave school and Vienna as a teenager under the Nazi race laws. He studied histology and crystallography in Florence, theology and philosophy at the Gregorian University in Rome, and wrote a doctorate in history at Salzburg on Arnold Toynbee."
+        fr: "Né à Vienne le 4 septembre 1926, d'un père issu d'une famille catholique dalmate et d'une mère d'ascendance juive séfarade, il doit, adolescent, quitter l'école puis Vienne en raison des lois raciales nazies. Il étudie l'histologie et la cristallographie à Florence, la théologie et la philosophie à l'Université grégorienne de Rome, et soutient à Salzbourg un doctorat d'histoire sur Arnold Toynbee."
+      sources: [guardian-2002-illich, nyt-2002-illich]
+    - text:
+        en: "Ordained in Rome, he became a parish priest in Washington Heights, New York, where he sided with the Puerto Rican immigrants of the parish. In 1956 he was made vice-rector of the Catholic University of Puerto Rico, and in 1960 he had to leave after opposing a bishop who told Catholics not to vote for a governor who favoured birth control centres."
+        fr: "Ordonné prêtre à Rome, il est nommé dans une paroisse de Washington Heights, à New York, où il prend le parti des immigrés portoricains. En 1956, il devient vice-recteur de l'Université catholique de Porto Rico ; en 1960, il doit partir pour s'être opposé à un évêque qui interdisait aux catholiques de voter pour un gouverneur favorable aux centres de contrôle des naissances."
+      sources: [nyt-2002-illich, guardian-2002-illich, time-1969]
+    - text:
+        en: "In 1961 he founded in Cuernavaca, Mexico, a centre to prepare North American missionaries for Latin America; it became CIDOC, a language school and free university open to people of every faith. In June 1968 the Congregation for the Doctrine of the Faith summoned him to Rome; by his own account, the man across the table introduced himself with “I am your judge.” He refused to swear secrecy and would not answer the 85 questions put to him. Early in 1969 Rome forbade priests and members of religious orders to study at CIDOC. Illich had already taken lay status and gave up active ministry, while keeping a priest's celibacy."
+        fr: "En 1961, il fonde à Cuernavaca, au Mexique, un centre destiné à préparer les missionnaires nord-américains à l'Amérique latine ; il devient le CIDOC, école de langues et université libre ouverte aux personnes de toutes confessions. En juin 1968, la Congrégation pour la doctrine de la foi le convoque à Rome ; selon son propre récit, l'homme assis en face de lui se présente par ces mots : « Je suis votre juge. » Il refuse de jurer le secret et ne répond pas aux 85 questions qu'on lui soumet. Au début de 1969, Rome interdit aux prêtres et aux religieux d'étudier au CIDOC. Illich a déjà obtenu le statut de laïc et renonce au ministère actif, tout en gardant le célibat du prêtre."
+      sources: [guardian-2002-illich, time-1969]
+    - text:
+        en: "From Cuernavaca he wrote the short books that made him known: Deschooling Society (1971), Tools for Conviviality (1973), Energy and Equity (1974) and Medical Nemesis (1975). CIDOC was later wound up by its own members, who feared it would become the kind of institution it criticised."
+        fr: "Depuis Cuernavaca, il écrit les livres brefs qui le font connaître : Une société sans école (1971), La Convivialité (1973), Énergie et équité (1974) et Némésis médicale (1975). Le CIDOC est ensuite dissous par ses propres membres, qui craignaient qu'il ne devienne le genre d'institution qu'il critiquait."
+      sources: [illich-1971, illich-1973, illich-1974, illich-1975, guardian-2002-illich]
+    - text:
+        en: "He worked in ten languages and spent his last years between Cuernavaca, Bremen and Pennsylvania. For about ten years he lived with a disfiguring cancer, which he treated himself against medical advice. He died in Bremen on 2 December 2002."
+        fr: "Il travaille en dix langues et partage ses dernières années entre Cuernavaca, Brême et la Pennsylvanie. Pendant une dizaine d'années, il vit avec un cancer qui le défigure et qu'il soigne lui-même, contre l'avis des médecins. Il meurt à Brême le 2 décembre 2002."
+      sources: [guardian-2002-illich, nyt-2002-illich]
+  read:
+    work: illich-1973
+    text:
+      en: "The book grew out of a paper written in Spanish with Valentina Borremans for a meeting of Chilean socialists and other Latin Americans at CIDOC. It asks which tools leave people free to act for themselves. Illich calls a tool convivial when anyone can use it, as often or as seldom as they wish, for a purpose they choose, and he uses the word as the opposite of industrial productivity. He argues that tools such as school, medicine and transport cross thresholds beyond which they work against their own purpose, and he takes medicine as his first case. The next year, Energy and Equity applied the argument to the car: counting the hours spent driving it and working to pay for it, the American driver moved at less than five miles an hour."
+      fr: "Le livre naît d'un texte écrit en espagnol avec Valentina Borremans pour une réunion de socialistes chiliens et d'autres Latino-Américains au CIDOC. Il demande quels outils laissent aux gens la liberté d'agir par eux-mêmes. Illich appelle convivial un outil dont chacun peut se servir, aussi souvent ou aussi rarement qu'il le souhaite, à des fins qu'il choisit, et il emploie le mot comme le contraire de la productivité industrielle. Il soutient que des outils comme l'école, la médecine et les transports franchissent des seuils au-delà desquels ils se retournent contre leurs propres fins, et il prend la médecine pour premier exemple. L'année suivante, Énergie et équité applique l'argument à la voiture : si l'on compte les heures passées à la conduire et à travailler pour la payer, l'automobiliste se déplace à peine à six kilomètres à l'heure."
+    sources: [illich-1974]
   seeds:
     - seed: conviviality
       text:
@@ -90,6 +117,33 @@
   lede:
     en: "Vienna-born French philosopher and journalist, a follower of Sartre and co-founder of Le Nouvel Observateur, where he signed Michel Bosquet. He makes ecology a critique of capitalist production: the question is not only how much is produced but who decides what."
     fr: "Philosophe et journaliste français né à Vienne, disciple de Sartre et cofondateur du Nouvel Observateur, où il signe Michel Bosquet. Il fait de l'écologie une critique de la production capitaliste : la question n'est pas seulement combien l'on produit, mais qui décide de quoi."
+  life:
+    - text:
+        en: "He was born Gerhart Hirsch in Vienna on 9 February 1923, to a Jewish father and a Catholic mother; in 1930 the family name became Horst. In 1939 he was sent to a boarding school in Switzerland, and in 1945 he graduated in chemical engineering in Lausanne."
+        fr: "Il naît Gerhart Hirsch à Vienne le 9 février 1923, d'un père juif et d'une mère catholique ; en 1930, la famille prend le nom de Horst. En 1939, il est envoyé dans un pensionnat en Suisse et, en 1945, il obtient à Lausanne un diplôme d'ingénieur chimiste."
+      source: duverger-2016
+    - text:
+        en: "In 1946 he met Jean-Paul Sartre, and he remained a Sartrean all his life. In Lausanne he also met Dorine Keir, a young Englishwoman; they married in Paris in 1949. For his first book, Le Traître (1958), he took the pen name Gorz from the maker's mark on a pair of Austrian army binoculars left to him by his father."
+        fr: "En 1946, il rencontre Jean-Paul Sartre et restera sartrien toute sa vie. À Lausanne, il rencontre aussi Dorine Keir, une jeune Anglaise ; ils se marient à Paris en 1949. Pour son premier livre, Le Traître (1958), il prend le pseudonyme de Gorz, d'après la marque du fabricant inscrite sur une paire de jumelles de l'armée autrichienne héritée de son père."
+      sources: [bowring-2008, duverger-2016]
+    - text:
+        en: "As a journalist he signed Michel Bosquet. He co-founded Le Nouvel Observateur in 1964 and wrote on economics there for almost twenty years, until 1983, while sitting on the editorial board of Sartre's review Les Temps modernes."
+        fr: "Journaliste, il signe Michel Bosquet. Il cofonde Le Nouvel Observateur en 1964 et y écrit sur l'économie pendant près de vingt ans, jusqu'en 1983, tout en siégeant au comité de rédaction des Temps modernes, la revue de Sartre."
+      sources: [bowring-2008, fourel-gollain-2014]
+    - text:
+        en: "In June 1972, in a special issue of Le Nouvel Observateur, “La Dernière Chance de la Terre”, he wrote that a capitalism without growth is either a dead capitalism or a capitalism in crisis. That month, at a debate in Paris, he asked whether the earth's balance, which needs no-growth or even degrowth of material production, is compatible with the survival of capitalism; degrowth scholars date the first use of the word décroissance to this question. His later books, from Adieux au prolétariat (1980) to Métamorphoses du travail (1988), put the reduction of working time and the free time it opens at the centre of his politics."
+        fr: "En juin 1972, dans un numéro spécial du Nouvel Observateur, « La Dernière Chance de la Terre », il écrit qu'un capitalisme sans croissance est « un capitalisme mort » ou « un capitalisme en crise ». Le même mois, lors d'un débat à Paris, il demande si l'équilibre de la Terre, qui exige la non-croissance, voire la décroissance de la production matérielle, est compatible avec la survie du capitalisme ; les chercheurs de la décroissance datent de cette question le premier emploi du mot. Ses livres suivants, d'Adieux au prolétariat (1980) à Métamorphoses du travail (1988), placent la réduction du temps de travail et le temps libre qu'elle ouvre au centre de sa politique."
+      sources: [gorz-1972, kallis-2014, fourel-gollain-2014]
+    - text:
+        en: "In 2006 he published Lettre à D., a love letter to Dorine, who had lived for decades with a painful incurable illness. They died together at their home in Vosnon, in the Aube, in September 2007."
+        fr: "En 2006, il publie Lettre à D., lettre d'amour à Dorine, atteinte depuis des décennies d'une maladie douloureuse et incurable. Ils meurent ensemble dans leur maison de Vosnon, dans l'Aube, en septembre 2007."
+      source: bowring-2008
+  read:
+    work: gorz-1975
+    text:
+      en: "The book gathers essays first published in magazines in 1973 and 1974, many of them in the ecology monthly Le Sauvage; the English edition, Ecology as Politics (1980), adds the long essay Écologie et liberté (1977). It opens with a blunt question: do we want “a capitalism adapted to ecological constraints”, or a social, economic and cultural revolution? Gorz argues that the limits to growth can be met in two ways: by experts and states rationing from above, which he calls technofascism, or by communities that control their own tools and decide together what is enough. Along the way he imagines durable goods, shared laundries and neighbourhood workshops, and a 20-hour week, and he dissects the private car as a luxury that cannot be shared. His conclusion fits in one line: “The only way to live better is to produce less, to consume less, to work less, to live differently.”"
+      fr: "Le livre rassemble des essais parus dans des revues en 1973 et 1974, souvent dans le mensuel écologiste Le Sauvage ; l'édition anglaise, Ecology as Politics (1980), y ajoute le long essai Écologie et liberté (1977). Il s'ouvre sur une question directe, entre un capitalisme adapté aux contraintes écologiques et une révolution sociale, économique et culturelle : « Réforme ou révolution ? » Gorz soutient que les limites de la croissance peuvent être affrontées de deux manières : par des experts et des États qui rationnent d'en haut, ce qu'il appelle le technofascisme, ou par des communautés qui maîtrisent leurs propres outils et décident ensemble de ce qui suffit. Chemin faisant, il imagine des biens durables, des laveries et des ateliers de quartier partagés, la semaine de vingt heures, et il démonte la voiture individuelle, un luxe qui ne peut pas se partager. Sa conclusion tient en une ligne : pour vivre mieux, il faut produire moins, consommer moins, travailler moins, vivre autrement."
+    sources: [gorz-1977]
   seeds:
     - seed: political-ecology
       text:
@@ -107,6 +161,7 @@
         fr: "Du temps libre pour des activités qui sont à elles-mêmes leur fin, repris au travail salarié."
       source: gorz-1988
   works:
+    - {id: gorz-1972, year: 1972, title: Les démons de l'expansion, kind: article, in: Le Nouvel Observateur, note: {en: "signed Michel Bosquet, in the special issue “La Dernière Chance de la Terre”, June 1972", fr: "signé Michel Bosquet, dans le numéro spécial « La Dernière Chance de la Terre », juin 1972"}, url: "https://www.lesauvage.org/wp-content/uploads/2022/05/NouvelObsJuin1972.pdf", key: false}
     - {id: gorz-1975, year: 1975, title: Écologie et politique}
     - {id: gorz-1977, year: 1977, title: Écologie et liberté}
     - {id: gorz-1980, year: 1980, title: Adieux au prolétariat}

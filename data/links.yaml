@@ -237,6 +237,14 @@
     fr: "L'écologie sociale, publiée et pratiquée à Montréal."
   source: roussopoulos-1993
 
+- from: murray-bookchin
+  to: andre-gorz
+  type: critiqued
+  note:
+    en: "Reviewing Ecology as Politics in 1980, he finds that Gorz reduces ecology to environmentalism and economics."
+    fr: "Recensant Ecology as Politics en 1980, il reproche à Gorz de réduire l'écologie à l'environnementalisme et à l'économie."
+  source: bookchin-1980
+
 # --- Ecosocialism -----------------------------------------------------------
 - from: karl-marx
   to: john-bellamy-foster
@@ -496,6 +504,38 @@
     en: "Queer ecology as a field, on which Seymour builds a literary criticism."
     fr: "L'écologie queer comme champ, sur lequel Seymour bâtit une critique littéraire."
   source: seymour-2013
+
+- from: rene-dumont
+  to: francoise-deaubonne
+  type: influenced
+  note:
+    en: "She backs Dumont in 1974 and answers L'Utopie ou la mort with Le Féminisme ou la mort."
+    fr: "Elle soutient Dumont en 1974 et répond à L'Utopie ou la mort par Le Féminisme ou la mort."
+  source: goldblum-2022
+
+- from: francoise-deaubonne
+  to: paul-ehrlich
+  type: critiqued
+  note:
+    en: "She shares his alarm about population but refuses sterilisation: women themselves must take control of births."
+    fr: "Elle partage son alarme démographique mais refuse la stérilisation : aux femmes de maîtriser elles-mêmes les naissances."
+  source: goldblum-2022
+
+- from: francoise-deaubonne
+  to: carolyn-merchant
+  type: influenced
+  note:
+    en: "Merchant writes the foreword to the 2022 English edition of Le Féminisme ou la mort and traces how the word ecofeminism reached the United States."
+    fr: "Merchant préface l'édition anglaise de 2022 du Féminisme ou la mort et retrace l'arrivée du mot écoféminisme aux États-Unis."
+  source: merchant-2022
+
+- from: francoise-deaubonne
+  to: serge-latouche
+  type: influenced
+  note:
+    en: "Latouche counts her among the precursors of degrowth and republishes her."
+    fr: "Latouche la range parmi les précurseurs de la décroissance et la réédite."
+  source: derzelle-2020
 
 # --- Anthropocene, Gaia and the counterpoints -------------------------------
 - from: james-lovelock
