@@ -104,6 +104,7 @@ for (const s of loadHerbier()) {
   if (!s.a) { err(`${st}: unknown author`); continue; }
   if (!s.work) err(`${st}: the author has no book to read`);
   bilingual(s.question, `${st}.question`);
+  if (s.label?.length !== 4) err(`${st}: label needs four numbers (left, right, top, height)`);
   for (const f of [s.object, `portrait-${s.author}`, `book-${s.author}`])
     if (!fs.existsSync(`public/herbier/${f}.webp`)) err(`${st}: public/herbier/${f}.webp is missing`);
 }

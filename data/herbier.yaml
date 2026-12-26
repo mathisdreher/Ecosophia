@@ -3,21 +3,29 @@
 # author's record; the film is embedded once `film.youtube` is set there.
 #   object    a painting in public/herbier, the one the film is built around
 #   question  the question the film opens with
+#   label     where the painted book has its label, in % of the image: left,
+#             right, top, height; the title is set there
 - author: ivan-illich
   object: object-illich
+  label: [20.6, 27.9, 20, 22.3]
   question: {en: "How fast does your car really go?", fr: "À quelle vitesse va vraiment votre voiture ?"}
 - author: rachel-carson
   object: object-carson
+  label: [28.5, 13.5, 18.8, 25.4]
   question: {en: "Would you eat an egg from your neighbour's garden?", fr: "Mangeriez-vous un œuf du jardin de votre voisin ?"}
 - author: andre-gorz
   object: object-gorz
+  label: [30, 15.6, 16.3, 27.5]
   question: {en: "When a machine does half your work, who gets the time?", fr: "Quand une machine fait la moitié de votre travail, qui récupère le temps ?"}
 - author: francoise-deaubonne
   object: object-deaubonne
+  label: [21.3, 28, 19.8, 21.9]
   question: {en: "Who decides how many children to have?", fr: "Qui décide du nombre d'enfants ?"}
 - author: nicholas-georgescu-roegen
   object: object-georgescu
+  label: [20.5, 29, 19.6, 22.3]
   question: {en: "How much of an old phone comes back when it is recycled?", fr: "Que récupère-t-on d'un vieux téléphone quand on le recycle ?"}
 - author: arne-naess
   object: object-naess
+  label: [33.4, 19.9, 23.3, 21]
   question: {en: "Is an electric car good for the planet?", fr: "Une voiture électrique est-elle bonne pour la planète ?"}

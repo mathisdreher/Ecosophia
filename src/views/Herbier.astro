@@ -33,7 +33,7 @@ const sheets = loadHerbier();
             <h2>{L(s.question, lang)}</h2>
             <div class="who">
               <Specimen art={`portrait-${s.author}`} token={s.a.token} size={104} />
-              <Specimen art={`book-${s.author}`} token={s.a.token} size={104} title={s.work.title} />
+              <Specimen art={`book-${s.author}`} token={s.a.token} size={104} title={s.work.title} label={s.label} />
               <p>
                 <b>{s.a.name}</b> <span class="t-muted">{lifespan(s.a, lang)}</span>
                 <br />
@@ -99,9 +99,12 @@ const sheets = loadHerbier();
   .who :global(.specimen) {
     flex: none;
   }
-  .who :global(.object) {
-    width: 92%;
-    height: 92%;
+  .who :global(.specimen:not(.book) .object) {
+    inset: 4%;
+  }
+  .who :global(.book .object) {
+    inset: 2% auto;
+    height: 96%;
   }
   .who b {
     font: 600 19px/26px var(--font-display);

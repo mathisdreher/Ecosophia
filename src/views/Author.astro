@@ -12,7 +12,7 @@ import Thread from '../components/Thread.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
 import { L, citeHtml, titleHtml, yearLabel, typo } from '../lib/text.mjs';
-import { loadCorpus, loadClearing, lifespan, placeLabel, portraitOf } from '../lib/corpus.mjs';
+import { loadCorpus, loadClearing, loadHerbier, lifespan, placeLabel, portraitOf } from '../lib/corpus.mjs';
 import { SITE } from '../site.config.mjs';
 
 const { lang, id } = Astro.props;
@@ -73,6 +73,7 @@ const jsonLd = {
 const reportUrl = `${SITE.repoUrl}/issues/new?template=correction.yml&title=${encodeURIComponent(`${a.name}: `)}&page=${encodeURIComponent(a.name)}`;
 const seedsTitle = t(`author.seeds.${seeds.length}`);
 const portrait = portraitOf(a);
+const sheet = loadHerbier().find((s) => s.author === a.id);
 const book = read && portrait.colour ? `book-${a.id}` : null;
 // Published Clearing runs in which an agent built from this record took part.
 const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.author === a.id));
@@ -176,7 +177,7 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
           <section class="read">
             <h2 class="t-heading">{t('author.read')}</h2>
             <div class="read-body">
-            {book && <Specimen art={book} token={a.token} title={read.work.title} />}
+            {book && <Specimen art={book} token={a.token} title={read.work.title} label={sheet?.label} />}
             <div>
             <p class="read-title"><Fragment set:html={titleHtml(read.work, lang)} /> <span class="eco-meta">{yearLabel(read.work)}</span></p>
             <p>

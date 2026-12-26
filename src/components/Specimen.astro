@@ -7,7 +7,7 @@ import path from 'node:path';
 import { imageSize } from '../lib/images.mjs';
 import { withBase } from '../lib/site.mjs';
 
-const { art, token = 'mycelium', wash = 'round', alt = '', size, title, eager = false } = Astro.props;
+const { art, token = 'mycelium', wash = 'round', alt = '', size, title, label, eager = false } = Astro.props;
 const file = path.join(process.cwd(), 'public/herbier', `${art}.webp`);
 const dim = fs.existsSync(file) ? await imageSize(file) : null;
 ---
@@ -17,7 +17,7 @@ const dim = fs.existsSync(file) ? await imageSize(file) : null;
     <span class:list={['specimen', { book: title }]} style={`--tint: var(--${token}); --wash: url(${withBase(`/herbier/wash-${wash}.webp`)});${size ? ` --size: ${size}px;` : ''}${title ? ` --ratio: ${dim.width} / ${dim.height};` : ''}`}>
       <span class="object">
         <img src={withBase(`/herbier/${art}.webp`)} width={dim.width} height={dim.height} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
-        {title && <span class="on-label" aria-hidden="true">{title}</span>}
+        {title && <span class:list={['on-label', { long: title.length > 26 }]} style={label && `left: ${label[0]}%; right: ${label[1]}%; top: ${label[2]}%; height: ${label[3]}%`} aria-hidden="true">{title}</span>}
       </span>
     </span>
   )
