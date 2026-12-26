@@ -256,3 +256,48 @@
   title: "Herman Daly obituary"
   in: The Guardian
   url: https://www.theguardian.com/books/2022/nov/11/herman-daly-obituary
+
+# The question today (paragraphs added with the films)
+
+- id: rivm-2025
+  by: {en: "RIVM", fr: "RIVM"}
+  short: RIVM
+  year: 2025
+  kind: article
+  title: "RIVM advises against eating home-produced eggs"
+  in: "RIVM, 15 April 2025"
+  url: https://www.rivm.nl/en/news/rivm-advises-against-eating-home-produced-eggs
+
+- id: rivm-2026
+  by: {en: "RIVM", fr: "RIVM"}
+  short: RIVM
+  year: 2026
+  kind: article
+  title: "Worms are important source of PFAS in home-produced eggs"
+  in: "RIVM, 16 March 2026"
+  url: https://www.rivm.nl/en/news/worms-are-important-source-of-pfas-in-home-produced-eggs
+
+- id: autonomy-2023
+  by: {en: "Autonomy", fr: "Autonomy"}
+  short: Autonomy
+  year: 2023
+  kind: report
+  title: "The results are in: the UK's four-day week pilot"
+  url: https://autonomy.work/portfolio/uk4dwpilotresults/
+
+- id: unep-irp-2011
+  by: {en: "UNEP International Resource Panel", fr: "Groupe international d’experts sur les ressources, PNUE"}
+  short: UNEP
+  year: 2011
+  kind: report
+  title: "Recycling Rates of Metals: A Status Report"
+  url: https://resourcepanel.org/reports/recycling-rates-metals
+
+- id: macron-2024
+  by: {en: "Emmanuel Macron", fr: "Emmanuel Macron"}
+  short: Macron
+  year: 2024
+  kind: talk
+  title: "Conférence de presse du 16 janvier 2024"
+  in: "vie-publique.fr"
+  url: https://www.vie-publique.fr/discours/292703-emmanuel-macron-16012024-politique-gouvernementale

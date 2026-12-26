@@ -32,6 +32,7 @@ const life = (a.life ?? []).map((p) => ({ ...p, ns: srcList(p) }));
 const seeds = a.seeds.map((s) => ({ ...s, n: cite(s.source) }));
 const quote = a.quote ? { ...a.quote, n: cite(a.quote.source) } : null;
 const read = a.read ? { ...a.read, work: c.sources.get(a.read.work), ns: srcList({ sources: [a.read.work, ...(a.read.sources ?? [])] }) } : null;
+const today = a.today ? { ...a.today, ns: srcList(a.today) } : null;
 const film = a.film ?? null;
 
 const received = a.inLinks.filter((l) => l.type === 'influenced');
@@ -181,6 +182,25 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
             <p>
               {L(read.text, lang)}{' '}
               {read.ns.map((n, i) => (
+                <>
+                  {i > 0 && ' · '}
+                  <a class="eco-meta" href={`#source-${n}`}>
+                    {t('common.source')} {n}
+                  </a>
+                </>
+              ))}
+            </p>
+          </section>
+        )
+      }
+
+      {
+        today && (
+          <section class="read today">
+            <h2 class="t-heading">{t('author.today')}</h2>
+            <p>
+              {L(today.text, lang)}{' '}
+              {today.ns.map((n, i) => (
                 <>
                   {i > 0 && ' · '}
                   <a class="eco-meta" href={`#source-${n}`}>

@@ -86,6 +86,10 @@ for (const a of c.authors) {
     if (!a.works.some((w) => w.id === a.read.work)) err(`${at}: read.work "${a.read.work}" is not one of the author's works`);
     bilingual(a.read.text, `${at}.read.text`);
   }
+  if (a.today) {
+    bilingual(a.today.text, `${at}.today.text`);
+    if (!(a.today.sources ?? []).length) err(`${at}: today has no source`);
+  }
   if (a.film && !/^[\w-]{11}$/.test(a.film.youtube ?? '')) err(`${at}: film.youtube must be an 11-character YouTube id`);
   if (!a.wikidata) warn(`${a.name}: no Wikidata QID yet`);
   if (a.born == null) warn(`${a.name}: no dates yet (left off the Rings view)`);
@@ -100,6 +104,7 @@ for (const a of c.authors) {
   for (const s of a.seeds) need(s.source, `author ${a.id} seed ${s.seed}`);
   if (a.quote) need(a.quote.source, `author ${a.id} quote`);
   for (const para of a.life ?? []) for (const sid of para.sources ?? [para.source]) need(sid, `author ${a.id} life`);
+  for (const sid of a.today?.sources ?? []) need(sid, `author ${a.id} today`);
   for (const sid of a.read?.sources ?? []) need(sid, `author ${a.id} read`);
 }
 for (const s of c.sources.values()) {
