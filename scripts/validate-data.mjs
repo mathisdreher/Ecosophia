@@ -3,7 +3,7 @@
 // warnings list what is still missing.
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadCorpus, loadClearing, loadClaims, loadQuestions, loadPortraits, loadCanopy, loadHerbier, CANOPY_AXES, loadTranscript, LINK_TYPES, LAYERS, WORK_KINDS } from '../src/lib/corpus.mjs';
+import { loadCorpus, loadClearing, loadClaims, loadQuestions, loadPortraits, loadCanopy, loadHerbier, readingFor, CANOPY_AXES, loadTranscript, LINK_TYPES, LAYERS, WORK_KINDS, QUOTE_LANGS } from '../src/lib/corpus.mjs';
 import { wordCount } from '../src/lib/text.mjs';
 
 const c = loadCorpus();
@@ -77,7 +77,8 @@ for (const a of c.authors) {
   if (a.quote) {
     if (!a.quote.source) err(`${at}: a quote needs a citation (no citation, no quote)`);
     if (wordCount(a.quote.text) > 25) err(`${at}: quotes stay under 25 words (${wordCount(a.quote.text)})`);
-    if (!['en', 'fr'].includes(a.quote.lang)) err(`${at}: quote.lang must be en or fr`);
+    if (!QUOTE_LANGS.includes(a.quote.lang)) err(`${at}: quote.lang must be one of ${QUOTE_LANGS.join(', ')}`);
+    for (const l of ['en', 'fr']) if (a.quote.lang !== l && !a.quote.gloss?.[l]) err(`${at}: a quotation in "${a.quote.lang}" needs its gloss in ${l}`);
   }
   for (const [i, para] of (a.life ?? []).entries()) {
     bilingual(para.text, `${at}.life[${i}].text`);
@@ -95,6 +96,21 @@ for (const a of c.authors) {
   if (!a.wikidata) warn(`${a.name}: no Wikidata QID yet`);
   if (a.born == null) warn(`${a.name}: no dates yet (left off the Rings view)`);
   if (a.place?.lat == null) warn(`${a.name}: no coordinates yet (left off the Terrain view)`);
+}
+
+// The pictures shown when a page is shared
+for (const lang of ['en', 'fr']) for (const n of ['ecosophia', 'herbier', ...loadHerbier().map((h) => h.author)])
+  if (!fs.existsSync(path.join(process.cwd(), 'public/social', lang, `${n}.jpg`))) err(`public/social/${lang}/${n}.jpg is missing (node scripts/social-cards.mjs)`);
+
+// Where to start: works of the corpus, by authors who have a page
+for (const b of c.branches) {
+  const list = readingFor(b.id);
+  if (!list.some((r) => r.kind === 'enter')) warn(`branch ${b.id}: no way in yet (data/reading.yaml)`);
+  for (const r of list) {
+    if (!r.work?.authorId) err(`reading.yaml ${b.id}.${r.kind}: "${r.id}" is not a work by an author of the corpus`);
+    bilingual(r.why, `reading.yaml ${b.id}.${r.kind}.why`);
+    if (r.kind !== 'against' && r.work?.authorId && c.authorById[r.work.authorId].branch !== b.id && !c.authorById[r.work.authorId].also.includes(b.id)) err(`reading.yaml ${b.id}.${r.kind}: the author is not of this school`);
+  }
 }
 
 // Le Petit Herbier: each sheet has an author with a book to read, a question

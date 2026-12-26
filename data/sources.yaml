@@ -301,3 +301,114 @@
   title: "Conférence de presse du 16 janvier 2024"
   in: "vie-publique.fr"
   url: https://www.vie-publique.fr/discours/292703-emmanuel-macron-16012024-politique-gouvernementale
+
+- id: manzanera-2025
+  by: {en: "Miguel Manzanera Salavert", fr: "Miguel Manzanera Salavert"}
+  short: "Manzanera"
+  year: 2025
+  kind: article
+  title: "Manuel Sacristán, ecologista"
+  in: "El Salto"
+
+- id: tello-2025
+  by: {en: "Enric Tello", fr: "Enric Tello"}
+  short: "Tello"
+  year: 2025
+  kind: article
+  title: "Manuel Sacristán: ¿el primer marxista ecológico europeo?"
+  in: "mientras tanto"
+  issue: "245"
+
+- id: winship-2021
+  by: {en: "Michael Winship", fr: "Michael Winship"}
+  short: "Winship"
+  year: 2021
+  kind: article
+  title: "Environmental Author and Activist Bill McKibben Won't Stop Sounding the Alarm"
+  in: "Common Dreams"
+
+- id: bastos-2025
+  by: {en: "Pedro Paulo Zahluth Bastos", fr: "Pedro Paulo Zahluth Bastos"}
+  short: "Bastos"
+  year: 2025
+  kind: article
+  title: "O capitalismo segundo Nancy Fraser: um diálogo crítico"
+  in: "Crítica Marxista"
+  issue: "58"
+
+- id: kinaszewska-2024
+  by: {en: "Julia Kinaszewska", fr: "Julia Kinaszewska"}
+  short: "Kinaszewska"
+  year: 2024
+  kind: article
+  title: "Rewolucyjne siły reprodukcji?"
+  in: "Praktyka Teoretyczna"
+  issue: "1(51)"
+
+- id: timcke-2024
+  by: {en: "Scott Timcke", fr: "Scott Timcke"}
+  short: "Timcke"
+  year: 2024
+  kind: article
+  title: "Beyond the Singularity of Subordination: Césaire and Mbembe on “The Work of Man”"
+  in: "New Proposals"
+  issue: "13(1)"
+
+- id: gaille-2009
+  by: {en: "Marie Gaille", fr: "Marie Gaille"}
+  short: "Gaille"
+  year: 2009
+  kind: article
+  title: "« Inquiétudes » animale et humaine face à la différence entre les vivants"
+  in: "Critique"
+  issue: "747-748"
+
+- id: francois-2024
+  by: {en: "Stéphane François", fr: "Stéphane François"}
+  short: "François"
+  year: 2024
+  kind: article
+  title: "L'extrême droite française et l'écologie"
+  in: "Institut de recherches de la FSU"
+
+- id: moreira-2022
+  by: {en: "Adriano De Lavor Moreira", fr: "Adriano De Lavor Moreira"}
+  short: "Moreira"
+  year: 2022
+  kind: article
+  title: "“Ser índio deixou de ser sinônimo de escondido no mato”: uma conversa sobre visibilidade com Ailton Krenak"
+  in: "Revista de Antropologia"
+  issue: "65(3)"
+
+- id: bayon-2012
+  by: {en: "Denis Bayon, Fabrice Flipo and François Schneider, preface by Serge Latouche", fr: "Denis Bayon, Fabrice Flipo et François Schneider, préface de Serge Latouche"}
+  short: "Bayon, Flipo, Schneider"
+  year: 2012
+  title: "La decrescita. 10 domande per capire e discutere"
+
+- id: grelz-2025
+  by: {en: "Astrid Grelz", fr: "Astrid Grelz"}
+  short: "Grelz"
+  year: 2025
+  kind: article
+  title: "Are We Creating a \"World Without Us\"? Global Responsibility and Annihilism in the Works of Günther Anders, Karl Jaspers, and Hans Jonas"
+  in: "Existenz"
+  issue: "20(1)"
+
+- id: spash-2013
+  by: {en: "Clive L. Spash", fr: "Clive L. Spash"}
+  short: "Spash"
+  year: 2013
+  kind: article
+  title: "The Ecological Economics of Boulding's Spaceship Earth"
+  in: "SRE-Discussion Papers"
+  issue: "2013/02"
+
+- id: leonard-2022
+  by: {en: "Robert Leonard", fr: "Robert Leonard"}
+  short: "Leonard"
+  year: 2022
+  kind: article
+  title: "Between the 'Hand-Loom' and the 'Samson Stripper': Fritz Schumacher's Struggle for Intermediate Technology"
+  in: "Contemporary European History"
+  issue: "31(4)"

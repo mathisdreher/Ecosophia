@@ -59,6 +59,7 @@
   layer: leaf
   branch: democracy
   born: 1953
+  place: {city: {en: "Maids Moreton, England", fr: "Maids Moreton (Angleterre)"}, country: {en: "United Kingdom", fr: "Royaume-Uni"}, lat: 52.01, lon: -0.97}
   wikidata: Q6230210
   lede:
     en: "Political theorist working in Australia, a founder of deliberative democracy. From Rational Ecology onwards he asks which institutions can learn from ecosystems, and maps the competing discourses through which societies argue about the Earth."
@@ -72,6 +73,7 @@
   works:
     - {id: dryzek-1987, year: 1987, title: "Rational Ecology: Environment and Political Economy"}
     - {id: dryzek-1997, year: 1997, title: "The Politics of the Earth: Environmental Discourses"}
+    - {id: dryzek-2005, year: 2005, title: "Deliberative Democracy in Divided Societies: Alternatives to Agonism and Analgesia", kind: article, in: "Political Theory", issue: "33(2)", key: false}
 
 - id: andrew-dobson
   name: Andrew Dobson
@@ -90,9 +92,16 @@
         en: "The duties of a citizen extend to everyone their ecological footprint reaches, fellow national or not."
         fr: "Les devoirs du citoyen s'étendent à tous ceux qu'atteint son empreinte écologique, compatriotes ou non."
       source: dobson-2003
+  quote:
+    text: "I can see something worth protecting just about everywhere, and not only where nature is at its wildest."
+    lang: en
+    source: dobson-2010
+    gloss: {fr: "Je vois presque partout quelque chose qui mérite d'être protégé, et pas seulement là où la nature est la plus sauvage."}
   works:
     - {id: dobson-1990, year: 1990, title: Green Political Thought}
     - {id: dobson-2003, year: 2003, title: Citizenship and the Environment}
+    - {id: dobson-2006, year: 2006, title: "Political Theory and the Ecological Challenge", by: {en: "Dobson and Eckersley (eds.)", fr: "Dobson et Eckersley (dir.)"}}
+    - {id: dobson-2010, year: 2010, title: "Ecocentrism: a response to Paul Kingsnorth", kind: article, in: "openDemocracy", key: false}
 
 - id: dominique-bourg
   name: Dominique Bourg
@@ -100,7 +109,7 @@
   layer: leaf
   branch: democracy
   born: 1953
-  place: {country: {en: France, fr: France}}
+  place: {city: {en: "Tavaux", fr: "Tavaux"}, country: {en: "France", fr: "France"}, lat: 47.04, lon: 5.40}
   wikidata: Q3035015
   lede:
     en: "French philosopher, long at Lausanne. With Kerry Whiteside he argues that representative democracy, built for the short term and for individual rights, cannot handle ecological limits, and proposes institutions for the long term such as a chamber of the future."
@@ -117,3 +126,5 @@
       title: "Vers une démocratie écologique : le citoyen, le savant et le politique"
       by: {en: Bourg and Whiteside, fr: Bourg et Whiteside}
       note: {en: with Kerry Whiteside, fr: avec Kerry Whiteside}
+    - {id: bourg-2014, year: 2014, title: "For an Ecological Democracy", kind: article, in: "Green European Journal", key: false}
+    - {id: bourg-2020, year: 2020, title: "Ce virus est un avertissement de la nature, très salutaire", kind: article, in: "Le Temps", key: false}

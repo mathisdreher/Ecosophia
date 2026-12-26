@@ -55,7 +55,7 @@ export function methodPage(lang, s, { repoPublic }) {
           h: 'Les sources',
           p: [
             `Chaque graine, chaque citation et chaque lien renvoie à une œuvre publiée, parmi les ${s.sources} référencées. Pour l'instant, la référence donne l'œuvre ; le numéro de page s'ajoute quand le passage a été vérifié. Les titres restent dans leur langue d'origine.`,
-            `Un lien sans source n'est pas tracé. ${s.toVerify} liens attendent une référence : signalés « source à vérifier », ils n'apparaissent que sur les pages des auteurs et restent hors du graphe.`,
+            `Un lien sans source n'est pas tracé. ${s.toVerify ? `${s.toVerify} liens attendent une référence : signalés « source à vérifier », ils n'apparaissent que sur les pages des auteurs et restent hors du graphe.` : `Les ${s.links} liens du corpus ont aujourd'hui une référence. Deux liens signalés « à vérifier » ont été retirés en décembre 2026, faute de preuve : l'influence de Regan sur Kymlicka, et celle de Tainter sur Diamond, qui en réalité le critique.`}`,
             `Chaque auteur est rattaché à une entrée Wikidata lorsqu'elle a pu être identifiée (${s.withQid} sur ${s.authors}). Les années de naissance et de mort et les lieux de naissance ont été saisis à la main et sont comparés à Wikidata par un script du dépôt. Ce qui n'a pas pu être confirmé a été laissé de côté : ${s.undated} auteurs n'ont pas encore de dates, et ${s.unlocated} pas encore de lieu sur la carte.`,
           ],
         },
@@ -158,7 +158,7 @@ export function methodPage(lang, s, { repoPublic }) {
         h: 'Sources',
         p: [
           `Every seed, quotation and link points to a published work, among the ${s.sources} referenced. For now the citation gives the work; the page is added once the passage has been checked. Titles stay in their original language.`,
-          `A link without a source is not drawn. ${s.toVerify} links wait for a reference: flagged “source to verify”, they appear only on the author pages and stay off the graph.`,
+          `A link without a source is not drawn. ${s.toVerify ? `${s.toVerify} links wait for a reference: flagged “source to verify”, they appear only on the author pages and stay off the graph.` : `All ${s.links} links of the corpus now have a reference. Two links flagged “to verify” were removed in December 2026 for want of evidence: Regan's influence on Kymlicka, and Tainter's on Diamond, who in fact criticises him.`}`,
           `Each author is tied to a Wikidata item where one could be identified (${s.withQid} of ${s.authors}). Years of birth and death and birthplaces were entered by hand and are compared with Wikidata by a script in the repository. What could not be confirmed was left out: ${s.undated} authors have no dates yet, and ${s.unlocated} no place on the map.`,
         ],
       },

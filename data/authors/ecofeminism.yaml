@@ -88,10 +88,18 @@
         en: "To be food for another animal is to learn that humans belong to the food chain."
         fr: "Être la nourriture d'un autre animal, c'est apprendre que les humains appartiennent à la chaîne alimentaire."
       source: plumwood-1996
+  quote:
+    text: "Being food for other animals shakes our image of human mastery."
+    lang: en
+    source: plumwood-2012
+    pages: "19"
+    gloss: {fr: "Servir de nourriture à d'autres animaux ébranle l'image que nous avons de la maîtrise humaine."}
   works:
     - {id: plumwood-1993, year: 1993, title: Feminism and the Mastery of Nature}
     - {id: plumwood-1996, year: 1996, title: Being Prey, kind: article, in: Terra Nova, issue: "1"}
+    - {id: plumwood-2000, year: 2000, title: "Integrating Ethical Frameworks for Animals, Humans, and Nature: A Critical Feminist Eco-Socialist Analysis", kind: article, in: "Ethics and the Environment", issue: "5(2)", key: false}
     - {id: plumwood-2002, year: 2002, title: "Environmental Culture: The Ecological Crisis of Reason"}
+    - {id: plumwood-2012, year: 2012, title: "The Eye of the Crocodile", kind: book, key: false}
 
 - id: vandana-shiva
   name: Vandana Shiva
@@ -103,8 +111,8 @@
   place: {city: {en: Dehradun, fr: Dehradun}, country: {en: India, fr: Inde}, lat: 30.32, lon: 78.03}
   wikidata: Q235451
   lede:
-    en: "Indian physicist turned activist, founder of the seed-saving network Navdanya. Staying Alive describes development as a maldevelopment that destroys the subsistence work of rural women and the forests it depends on."
-    fr: "Physicienne indienne devenue militante, fondatrice du réseau de conservation des semences Navdanya. Staying Alive décrit le développement comme un maldéveloppement qui détruit le travail de subsistance des femmes rurales et les forêts dont il dépend."
+    en: "Indian activist and writer, trained in physics and the philosophy of science, founder of the seed-saving network Navdanya. Staying Alive describes development as a maldevelopment that destroys the subsistence work of rural women and the forests it depends on."
+    fr: "Militante et essayiste indienne, formée à la physique et à la philosophie des sciences, fondatrice du réseau de conservation des semences Navdanya. Staying Alive décrit le développement comme un maldéveloppement qui détruit le travail de subsistance des femmes rurales et les forêts dont il dépend."
   seeds:
     - seed: maldevelopment
       text:
@@ -121,9 +129,16 @@
         en: "Patents on seeds and plants turn commons tended for centuries into corporate property."
         fr: "Les brevets sur les semences et les plantes transforment en propriété d'entreprise des communs entretenus depuis des siècles."
       source: shiva-1997
+  quote:
+    text: "Dominant scientific knowledge thus breeds a monoculture of the mind by making space for local alternatives disappear"
+    lang: en
+    source: shiva-1993b
+    pages: "4"
+    gloss: {fr: "Le savoir scientifique dominant engendre ainsi une monoculture de l'esprit, en faisant disparaître la place des solutions locales"}
   works:
     - {id: shiva-1988, year: 1988, title: "Staying Alive: Women, Ecology and Development"}
     - {id: shiva-1993, year: 1993, title: Monocultures of the Mind}
+    - {id: shiva-1993b, year: 1993, title: "Monocultures of the Mind", kind: article, in: "The Trumpeter", issue: "10(4)", key: false}
     - {id: shiva-1997, year: 1997, title: "Biopiracy: The Plunder of Nature and Knowledge"}
 
 - id: carolyn-merchant
@@ -135,8 +150,8 @@
   place: {city: {en: "Rochester, New York", fr: "Rochester (New York)"}, country: {en: United States, fr: États-Unis}, lat: 43.16, lon: -77.61}
   wikidata: Q2940097
   lede:
-    en: "American historian of science at Berkeley. The Death of Nature shows how the scientific revolution replaced the image of a living, female earth with that of a machine, and how the change licensed both mining and the subordination of women."
-    fr: "Historienne des sciences américaine à Berkeley. La Mort de la nature montre comment la révolution scientifique a remplacé l'image d'une terre vivante et féminine par celle d'une machine, et comment ce changement a autorisé à la fois l'exploitation minière et la subordination des femmes."
+    en: "American historian of science, emerita at Berkeley. The Death of Nature shows how the scientific revolution replaced the image of a living, female earth with that of a machine, and how the change licensed both mining and the subordination of women."
+    fr: "Historienne des sciences américaine, professeure émérite à Berkeley. La Mort de la nature montre comment la révolution scientifique a remplacé l'image d'une terre vivante et féminine par celle d'une machine, et comment ce changement a autorisé à la fois l'exploitation minière et la subordination des femmes."
   seeds:
     - seed: death-of-nature
       text:
@@ -148,6 +163,11 @@
         en: "Humans and nature as partners, with needs on both sides, where neither dominates nor submits."
         fr: "Humains et nature en partenaires, avec des besoins de part et d'autre, sans domination ni soumission."
       source: merchant-1996
+  quote:
+    text: "The image of the earth as a living organism and nurturing mother had served as a cultural constraint restricting the actions of human beings."
+    lang: en
+    source: merchant-1980
+    gloss: {fr: "L'image de la terre comme organisme vivant et mère nourricière avait servi de frein culturel aux actions des êtres humains."}
   works:
     - {id: merchant-1980, year: 1980, title: "The Death of Nature: Women, Ecology and the Scientific Revolution"}
     - {id: merchant-1989, year: 1989, title: "Ecological Revolutions: Nature, Gender, and Science in New England"}
@@ -209,8 +229,14 @@
         en: "Planting a tree is a political act, since forests, water, women's livelihoods and democracy stand or fall together."
         fr: "Planter un arbre est un acte politique, car forêts, eau, subsistance des femmes et démocratie tiennent ou tombent ensemble."
       source: maathai-2003
+  quote:
+    text: "it soon became clear that responsible governance of the environment was impossible without democratic space."
+    lang: en
+    source: maathai-2004
+    gloss: {fr: "il est vite apparu qu'une gestion responsable de l'environnement était impossible sans espace démocratique."}
   works:
     - {id: maathai-2003, year: 2003, title: "The Green Belt Movement: Sharing the Approach and the Experience"}
+    - {id: maathai-2004, year: 2004, title: "Nobel Lecture", kind: talk, key: false}
     - {id: maathai-2006, year: 2006, title: "Unbowed: A Memoir"}
 
 - id: stefania-barca
@@ -231,8 +257,14 @@
         en: "Ecological politics rests on the labour that reproduces life, rather than on the forces of production."
         fr: "Une politique écologique se fonde sur le travail qui reproduit la vie, plutôt que sur les forces productives."
       source: barca-2020
+  quote:
+    text: "Earthcare fundamentally challenges the separation between production and reproduction – which incorporates and reflects the male/female, culture/nature and civilized/savage dualisms."
+    lang: en
+    source: barca-2022
+    gloss: {fr: "Le soin de la Terre remet en cause la séparation entre production et reproduction, qui reprend et reflète les dualismes homme/femme, culture/nature et civilisé/sauvage."}
   works:
     - {id: barca-2020, year: 2020, title: "Forces of Reproduction: Notes for a Counter-Hegemonic Anthropocene"}
+    - {id: barca-2022, year: 2022, title: "Keeping the world alive and healthy: The radical realism of the “forces of reproduction”", kind: article, in: "Undisciplined Environments", by: {en: "Barca and Ethemcan Turhan", fr: "Barca et Ethemcan Turhan"}, key: false}
     - {id: barca-2024, year: 2024, title: Workers of the Earth}
 
 - id: silvia-federici
@@ -295,4 +327,5 @@
         fr: "Dans l'économie, le soutien de la vie passe avant l'accumulation, qui en dépend sans le voir."
       source: herrero-2021
   works:
+    - {id: herrero-2015, year: 2015, title: "Apuntes introductorios sobre el Ecofeminismo", kind: article, in: "Boletín de recursos de información, Hegoa", issue: "43", key: false}
     - {id: herrero-2021, year: 2021, title: Ausencias y extravíos}

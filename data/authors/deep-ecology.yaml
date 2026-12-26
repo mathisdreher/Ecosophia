@@ -103,7 +103,7 @@
   branch: deep-ecology
   born: 1932
   died: 2025
-  place: {city: {en: "Staunton, Virginia", fr: "Staunton (Virginie)"}, country: {en: United States, fr: États-Unis}, lat: 38.15, lon: -79.07}
+  place: {city: {en: "Staunton, Virginia", fr: "Staunton (Virginie)"}, country: {en: "United States", fr: "États-Unis"}, lat: 38.15, lon: -79.07}
   wikidata: Q3139446
   lede:
     en: "American philosopher and Presbyterian minister at Colorado State University. He argued that value is present in nature before any human valuer arrives, and that duties follow from it."
@@ -143,6 +143,7 @@
       source: callicott-1989
   works:
     - {id: callicott-1989, year: 1989, title: "In Defense of the Land Ethic: Essays in Environmental Philosophy"}
+    - {id: callicott-2000, year: 2000, title: "Environmental Ethics: An Overview", kind: article, in: "Yale Forum on Religion and Ecology", key: false}
 
 - id: edward-o-wilson
   name: Edward O. Wilson

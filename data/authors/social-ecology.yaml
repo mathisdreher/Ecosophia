@@ -39,8 +39,10 @@
     - {id: bookchin-1971, year: 1971, title: Post-Scarcity Anarchism}
     - {id: bookchin-1980, year: 1980, title: Toward an Ecological Society, note: {en: "its appendix, “Andre Gorz Rides Again, or Politics as Environmentalism”, reviews Gorz's Ecology as Politics", fr: "son annexe, « Andre Gorz Rides Again, or Politics as Environmentalism », recense Ecology as Politics de Gorz"}, key: false}
     - {id: bookchin-1982, year: 1982, title: "The Ecology of Freedom: The Emergence and Dissolution of Hierarchy"}
+    - {id: bookchin-1983, year: 1983, title: "Sociobiology or Social Ecology", kind: article, in: "Harbinger", key: false}
     - {id: bookchin-1987, year: 1987, title: "Social Ecology versus Deep Ecology: A Challenge for the Ecology Movement", kind: article}
     - {id: bookchin-1987b, year: 1987, title: The Rise of Urbanization and the Decline of Citizenship, key: false}
+    - {id: bookchin-1990, year: 1990, title: "Recovering Evolution: A Reply to Eckersley and Fox"}
 
 - id: janet-biehl
   name: Janet Biehl
@@ -65,8 +67,11 @@
         fr: "La politique est ce que font les citoyens face à face ; la gestion étatique est ce que des professionnels font en leur nom."
       source: biehl-1998
   works:
+    - {id: biehl-1989, year: 1989, title: "Goddess Mythology in Ecological Politics", kind: article, in: "New Politics", key: false}
     - {id: biehl-1991, year: 1991, title: Rethinking Ecofeminist Politics}
+    - {id: biehl-1995, year: 1995, title: "Ecofascism: Lessons from the German Experience", by: {en: "Biehl and Staudenmaier", fr: "Biehl et Staudenmaier"}}
     - {id: biehl-1998, year: 1998, title: "The Politics of Social Ecology: Libertarian Municipalism"}
+    - {id: biehl-2011, year: 2011, title: "Mumford Gutkind Bookchin: The Emergence of Eco-Decentralism"}
     - {id: biehl-2015, year: 2015, title: "Ecology or Catastrophe: The Life of Murray Bookchin"}
 
 - id: dimitrios-roussopoulos

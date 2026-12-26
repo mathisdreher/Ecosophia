@@ -104,7 +104,7 @@ The logo is the rooted wordmark: "Ecosophia" in a warm serif on its ground line,
 | `ecosophia-e-mark.svg`, `-e-mark-night.svg`, `-e-mark-mono.svg` | The E mark: the E on its ground line, a sprout, three roots |
 | `ecosophia-app-icon.svg`, `-moss.svg`, `-night.svg`, `-512.png` | The E mark on a square tile with rounded corners |
 | `/favicon.svg`, `/apple-touch-icon.png` | Browser and home-screen icons (the favicon follows the system theme) |
-| `ecosophia-social.png` | 1200 × 630 card shown when a page is shared |
+| `../social/<lang>/*.jpg` | 1200 × 630 cards shown when a page is shared: the site, Le Petit Herbier, and one per sheet (`scripts/social-cards.mjs`) |
 
 - Use the wordmark from 120 px wide. Below that, use the E mark; below 24 px the roots disappear, which is accepted.
 - Clear space: one x-height on every side, roots included.

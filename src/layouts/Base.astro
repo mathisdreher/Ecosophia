@@ -15,7 +15,9 @@ import Search from '../components/Search.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { TABS, TAB_VIEW, MAPS, tabOf, pathFor, LANGS } from '../i18n/routes.mjs';
 import { href, withBase, absolute } from '../lib/site.mjs';
+import { typo } from '../lib/text.mjs';
 import { SITE } from '../site.config.mjs';
+import { loadHerbier } from '../lib/corpus.mjs';
 
 const { lang, view, id, title, description, noindex = false } = Astro.props;
 const { t } = useUi(lang);
@@ -24,6 +26,10 @@ const activeTab = tabOf(view);
 const site = Astro.site ?? new URL('http://localhost:4321');
 const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} · ${t('site.tagline')}`;
 const pageDescription = description ?? t('site.description');
+// The picture shown when the page is shared (scripts/social-cards.mjs)
+const sheet = view === 'author' && loadHerbier().find((s) => s.author === id);
+const card = sheet ? id : view === 'herbier' ? 'herbier' : 'ecosophia';
+const cardAlt = sheet ? `${sheet.a.name}. ${typo(sheet.question[lang], lang)}` : view === 'herbier' ? `Le Petit Herbier. ${t('herbier.line')}.` : `${SITE.name}. ${t('site.tagline')}.`;
 const canonical = absolute(site, pathFor(lang, view, id));
 const suggestUrl = `${SITE.repoUrl}/issues/new?template=author.yml&title=${encodeURIComponent(lang === 'fr' ? 'Proposer un auteur : ' : 'Suggest an author: ')}`;
 ---
@@ -47,10 +53,10 @@ const suggestUrl = `${SITE.repoUrl}/issues/new?template=author.yml&title=${encod
     <meta property="og:description" content={pageDescription} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === 'fr' ? 'fr_FR' : 'en_GB'} />
-    <meta property="og:image" content={absolute(site, '/brand/ecosophia-social.png')} />
+    <meta property="og:image" content={absolute(site, `/social/${lang}/${card}.jpg`)} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Ecosophia: who read whom, and what they disagreed on." />
+    <meta property="og:image:alt" content={cardAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="color-scheme" content="light dark" />
     <script is:inline>

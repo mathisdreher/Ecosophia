@@ -75,6 +75,12 @@
         en: "A system can exceed its limits for a time, because the signals that would stop it arrive late."
         fr: "Un système peut dépasser ses limites un temps, parce que les signaux qui l'arrêteraient arrivent tard."
       source: meadows-1972
+  quote:
+    text: "Every day of continued exponential growth brings the world system closer to the ultimate limits to that growth."
+    lang: en
+    source: meadows-1972
+    pages: "183"
+    gloss: {fr: "Chaque jour de croissance exponentielle de plus rapproche le système mondial des limites ultimes de cette croissance."}
   works:
     - id: meadows-1972
       year: 1972
@@ -101,6 +107,11 @@
         en: "Everything is connected to everything else, everything must go somewhere, nature knows best, there is no free lunch."
         fr: "Tout est lié à tout, tout doit aller quelque part, la nature sait mieux que nous, rien n'est gratuit."
       source: commoner-1971
+  quote:
+    text: "We have broken out of the circle of life, converting its endless cycles into man-made, linear events"
+    lang: en
+    source: commoner-1971
+    gloss: {fr: "Nous sommes sortis du cercle de la vie, en transformant ses cycles sans fin en événements linéaires de fabrication humaine"}
   works:
     - {id: commoner-1971, year: 1971, title: "The Closing Circle: Nature, Man, and Technology"}
 
@@ -121,6 +132,12 @@
         en: "On a closed ship, the less we consume to keep the crew well, the better."
         fr: "Dans un vaisseau fermé, moins l'on consomme pour maintenir l'équipage en bonne santé, mieux c'est."
       source: boulding-1966
+  quote:
+    text: "the earth has become a single spaceship, without unlimited reservoirs of anything, either for extraction or for pollution"
+    lang: en
+    source: boulding-1966
+    pages: "9"
+    gloss: {fr: "la Terre est devenue un vaisseau spatial unique, sans réserves illimitées de quoi que ce soit, ni pour l'extraction ni pour la pollution"}
   works:
     - {id: boulding-1966, year: 1966, title: "The Economics of the Coming Spaceship Earth", kind: chapter, in: Environmental Quality in a Growing Economy}
 
@@ -140,6 +157,11 @@
         en: "By setting humans apart from and above nature, Western Christianity prepared the attitude that science and technology then put to work."
         fr: "En plaçant l'humain à part de la nature et au-dessus d'elle, le christianisme occidental prépare l'attitude que la science et la technique mettront ensuite en œuvre."
       source: white-1967
+  quote:
+    text: "What people do about their ecology depends on what they think about themselves in relation to things around them."
+    lang: en
+    source: white-1967
+    gloss: {fr: "Ce que les gens font de leur écologie dépend de ce qu'ils pensent d'eux-mêmes par rapport aux choses qui les entourent."}
   works:
     - {id: white-1967, year: 1967, title: The Historical Roots of Our Ecologic Crisis, kind: article, in: Science, issue: "155"}
 
@@ -160,6 +182,11 @@
         en: "Freedom in a commons brings ruin to all, and only mutual coercion, mutually agreed upon, can save it."
         fr: "La liberté dans un bien commun mène tout le monde à la ruine, et seule une coercition mutuelle, mutuellement consentie, peut le sauver."
       source: hardin-1968
+  quote:
+    text: "Freedom in a commons brings ruin to all."
+    lang: en
+    source: hardin-1968
+    gloss: {fr: "La liberté dans un bien commun mène tout le monde à la ruine."}
   works:
     - {id: hardin-1968, year: 1968, title: The Tragedy of the Commons, kind: article, in: Science, issue: "162"}
 
@@ -180,6 +207,11 @@
         en: "The crisis comes from there being too many people, in numbers that outrun food and resources."
         fr: "La crise vient d'un trop grand nombre d'humains, dont la croissance dépasse celle des vivres et des ressources."
       source: ehrlich-1968
+  quote:
+    text: "The battle to feed all of humanity is over."
+    lang: en
+    source: ehrlich-1968
+    gloss: {fr: "La bataille pour nourrir toute l'humanité est terminée."}
   works:
     - {id: ehrlich-1968, year: 1968, title: The Population Bomb}
 
@@ -200,8 +232,15 @@
         en: "Natural objects can be given legal standing, with guardians who speak for them in court."
         fr: "Les objets naturels peuvent recevoir la qualité pour agir, avec des tuteurs qui parlent pour eux devant le juge."
       source: stone-1972
+  quote:
+    text: "I am quite seriously proposing that we give legal rights to forests, oceans, rivers and other so-called \"natural objects\" in the environment"
+    lang: en
+    source: stone-1972
+    pages: "456"
+    gloss: {fr: "Je propose très sérieusement que nous reconnaissions des droits juridiques aux forêts, aux océans, aux rivières et aux autres « objets naturels », comme on les appelle, de l'environnement"}
   works:
     - {id: stone-1972, year: 1972, title: "Should Trees Have Standing? Toward Legal Rights for Natural Objects", kind: article, in: Southern California Law Review, issue: "45"}
+    - {id: stone-1974, year: 1974, title: "Should Trees Have Standing? Toward Legal Rights for Natural Objects"}
 
 - id: ernst-friedrich-schumacher
   name: E. F. Schumacher
@@ -220,6 +259,11 @@
         en: "Between the hoe and the tractor lies a technology that is cheap, simple and within reach of the people who use it."
         fr: "Entre la houe et le tracteur, il existe une technique bon marché, simple et à la portée de celles et ceux qui s'en servent."
       source: schumacher-1973
+  quote:
+    text: "the aim should be to obtain the maximum of well-being with the minimum of consumption"
+    lang: en
+    source: schumacher-1973
+    gloss: {fr: "le but devrait être d'obtenir le maximum de bien-être avec le minimum de consommation"}
   works:
     - {id: schumacher-1973, year: 1973, title: "Small Is Beautiful: A Study of Economics as if People Mattered"}
 
@@ -240,5 +284,12 @@
         en: "The consumption of the rich countries is paid for by the hunger of the poor, and ecology begins with that inequality."
         fr: "La consommation des pays riches se paie de la faim des pays pauvres, et l'écologie commence par cette inégalité."
       source: dumont-1973
+  quote:
+    text: "Nous allons bientôt manquer de l'eau et c'est pourquoi je bois devant vous un verre d'eau précieuse"
+    lang: fr
+    source: dumont-1974
+    gloss: {en: "We will soon run short of water, and that is why I am drinking a glass of precious water in front of you"}
   works:
     - {id: dumont-1973, year: 1973, title: "L'Utopie ou la mort !"}
+    - {id: dumont-1974, year: 1974, title: "Campagne électorale officielle : élection présidentielle, 1er tour", kind: talk, key: false}
+    - {id: dumont-1991, year: 1991, title: "Démocratie pour l'Afrique"}

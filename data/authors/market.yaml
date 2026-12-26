@@ -74,8 +74,8 @@
   place: {country: {en: United States, fr: États-Unis}}
   wikidata: Q7704640
   lede:
-    en: "American economist, founder of the Property and Environment Research Center in Montana. With Donald Leal he gave a name to free-market environmentalism, the idea of protecting nature by owning it."
-    fr: "Économiste américain, fondateur du Property and Environment Research Center, dans le Montana. Avec Donald Leal, il donne son nom à l'environnementalisme de marché, l'idée de protéger la nature en la possédant."
+    en: "American economist, one of the four founders of the Property and Environment Research Center in Montana. With Donald Leal he gave a name to free-market environmentalism, the idea of protecting nature by owning it."
+    fr: "Économiste américain, l'un des quatre fondateurs du Property and Environment Research Center, dans le Montana. Avec Donald Leal, il donne son nom à l'environnementalisme de marché, l'idée de protéger la nature en la possédant."
   seeds:
     - seed: free-market-environmentalism
       text:
@@ -88,6 +88,7 @@
       title: Free Market Environmentalism
       by: {en: Anderson and Leal, fr: Anderson et Leal}
       note: {en: with Donald R. Leal, fr: avec Donald R. Leal}
+    - {id: anderson-2004, year: 2004, title: "Donning Coase-coloured glasses: a property rights view of natural resource economics", kind: article, in: "The Australian Journal of Agricultural and Resource Economics", issue: "48(3)", key: false}
 
 - id: william-nordhaus
   name: William Nordhaus
@@ -99,7 +100,7 @@
   place: {city: {en: "Albuquerque, New Mexico", fr: "Albuquerque (Nouveau-Mexique)"}, country: {en: United States, fr: États-Unis}, lat: 35.08, lon: -106.65}
   wikidata: Q562481
   lede:
-    en: "American economist at Yale, Nobel prize 2018 for putting the climate into growth models. He criticised The Limits to Growth from the start, and argues for a carbon price that rises along an optimal path, weighing damage avoided against the cost of cutting."
+    en: "American economist at Yale, Nobel prize 2018 for putting the climate into growth models. He criticised The Limits to Growth from the start, and argued for a carbon price that rises along an optimal path, weighing damage avoided against the cost of cutting."
     fr: "Économiste américain à Yale, prix Nobel 2018 pour avoir introduit le climat dans les modèles de croissance. Il critique Les Limites à la croissance dès sa parution, et défend un prix du carbone qui monte selon une trajectoire optimale, en pesant le dommage évité contre le coût de la réduction."
   seeds:
     - seed: optimal-carbon-price
@@ -171,3 +172,4 @@
       source: bruckner-2011
   works:
     - {id: bruckner-2011, year: 2011, title: "Le Fanatisme de l'apocalypse : sauver la Terre, punir l'Homme"}
+    - {id: bruckner-2012, year: 2012, title: "Apocalyptic Daze", kind: article, in: "City Journal", issue: "Spring 2012", key: false}

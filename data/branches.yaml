@@ -110,8 +110,8 @@
   name: {en: Animal ethics, fr: Éthique animale}
   full: {en: Animal ethics and antispeciesism, fr: Éthique animale et antispécisme}
   summary:
-    en: "Can they suffer? From Bentham's question to Singer's speciesism and Regan's rights, then to Zoopolis and the French animal cause, these authors treat animals as beings owed justice. Ecocentrists object that ethics must also care for species and ecosystems, and the quarrel runs through the whole field."
-    fr: "Peuvent-ils souffrir ? De la question de Bentham au spécisme de Singer et aux droits de Regan, puis à Zoopolis et à la cause animale française, ces auteurs tiennent les animaux pour des êtres à qui l'on doit justice. Les écocentristes objectent que l'éthique doit aussi prendre soin des espèces et des écosystèmes, et la querelle traverse tout le champ."
+    en: "Can they suffer? From Bentham's question to Singer's critique of speciesism and Regan's rights, then to Zoopolis and the French animal cause, these authors treat animals as beings owed justice. Ecocentrists object that ethics must also care for species and ecosystems, and the quarrel runs through the whole field."
+    fr: "Peuvent-ils souffrir ? De la question de Bentham à la critique du spécisme par Singer et aux droits de Regan, puis à Zoopolis et à la cause animale française, ces auteurs tiennent les animaux pour des êtres à qui l'on doit justice. Les écocentristes objectent que l'éthique doit aussi prendre soin des espèces et des écosystèmes, et la querelle traverse tout le champ."
 
 - id: counterpoint
   token: branch-counterpoint

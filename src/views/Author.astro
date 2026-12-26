@@ -11,7 +11,7 @@ import Specimen from '../components/Specimen.astro';
 import Thread from '../components/Thread.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
-import { L, citeHtml, titleHtml, yearLabel, typo } from '../lib/text.mjs';
+import { L, excerpt, citeHtml, titleHtml, yearLabel, typo } from '../lib/text.mjs';
 import { loadCorpus, loadClearing, loadHerbier, lifespan, placeLabel, portraitOf } from '../lib/corpus.mjs';
 import { SITE } from '../site.config.mjs';
 
@@ -34,6 +34,8 @@ const srcList = (x) => (x.sources ?? (x.source ? [x.source] : [])).map((sid) => 
 const life = (a.life ?? []).map((p) => ({ ...p, ns: srcList(p) }));
 const seeds = a.seeds.map((s) => ({ ...s, n: cite(s.source) }));
 const quote = a.quote ? { ...a.quote, n: cite(a.quote.source) } : null;
+// English and French are read by most visitors; any other language comes second, after our translation
+const aside = quote && !['en', 'fr'].includes(quote.lang);
 const read = a.read ? { ...a.read, work: c.sources.get(a.read.work), ns: srcList({ sources: [a.read.work, ...(a.read.sources ?? [])] }) } : null;
 const today = a.today ? { ...a.today, ns: srcList(a.today) } : null;
 const film = a.film ?? null;
@@ -66,7 +68,7 @@ const jsonLd = {
   '@type': 'Person',
   name: a.name,
   description,
-  ...(a.born ? { birthDate: String(a.born) } : {}),
+  ...(a.born && !a.circa ? { birthDate: String(a.born) } : {}),
   ...(a.died ? { deathDate: String(a.died) } : {}),
   ...(a.wikidata ? { sameAs: [`https://www.wikidata.org/wiki/${a.wikidata}`] } : {}),
 };
@@ -157,13 +159,17 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
         quote && (
           <figure class="eco-sourced">
             <span class="eco-mark sourced">{t('common.sourced')}</span>
-            <blockquote lang={quote.lang}>{typo(quote.text, quote.lang)}</blockquote>
+            <blockquote lang={aside ? lang : quote.lang}>{aside ? typo(excerpt(quote.gloss[lang]), lang) : typo(excerpt(quote.text), quote.lang)}</blockquote>
             <figcaption>
               {a.name}, <Fragment set:html={citeHtml(c.sources.get(quote.source), lang, { withAuthor: false, locator: quote.pages })} /><Refs ns={quote.n} lang={lang} />
             </figcaption>
             {quote.lang !== lang && quote.gloss?.[lang] && (
               <p class="gloss t-muted">
-                {t(`author.quoteOriginal.${quote.lang}`)} {t('author.gloss')} {L(quote.gloss, lang)} ({t('author.ourTranslation')})
+                {aside ? (
+                  <Fragment>{t('author.ourTranslationOf', { lang: t(`author.tongue.${quote.lang}`) })}{' '}<span lang={quote.lang}>{excerpt(quote.text)}</span></Fragment>
+                ) : (
+                  <Fragment>{t('author.gloss')}{' '}{typo(excerpt(quote.gloss[lang]), lang)} ({t('author.ourTranslation')})</Fragment>
+                )}
               </p>
             )}
           </figure>

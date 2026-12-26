@@ -35,6 +35,9 @@ export function yearLabel(w) {
   return w.to ? `${w.year}–${w.to}` : String(w.year);
 }
 
+/** A quotation that starts or stops inside a sentence says so. */
+export const excerpt = (text) => `${/^\p{Ll}/u.test(text) ? '… ' : ''}${text}${/[.!?…»]$/u.test(text) ? '' : ' …'}`;
+
 function quoteTitle(title, lang) {
   return lang === 'fr' ? `«${NBSP}${title}${NBSP}»` : `“${title}”`;
 }
@@ -76,6 +79,7 @@ export function citeHtml(w, lang = 'en', { withAuthor = true, locator } = {}) {
   if (locator) {
     const loc = String(locator);
     if (/^\d/.test(loc)) parts.push(`${/[–-]/.test(loc) ? 'pp.' : 'p.'}${NBSP}${escapeHtml(loc)}`);
+    else if (/^[IVXLC]+,/.test(loc)) parts.push(escapeHtml(loc)); // volume or part, then page or proposition
     else parts.push(quoteTitle(escapeHtml(typo(loc, lang)), lang));
   }
   return parts.join(', ').replace(/, \[/g, ' [');

@@ -9,8 +9,8 @@
   place: {city: {en: Seattle, fr: Seattle}, country: {en: United States, fr: États-Unis}, lat: 47.61, lon: -122.33}
   wikidata: Q305361
   lede:
-    en: "American sociologist at the University of Oregon and editor of Monthly Review. Marx's Ecology reconstructs an ecological materialism in Marx around the idea of a rift in the metabolism between society and the soil."
-    fr: "Sociologue américain à l'université de l'Oregon et rédacteur en chef de la Monthly Review. Marx's Ecology reconstruit chez Marx un matérialisme écologique autour de l'idée d'une rupture dans le métabolisme entre la société et le sol."
+    en: "American sociologist, emeritus at the University of Oregon and editor of Monthly Review. Marx's Ecology reconstructs an ecological materialism in Marx around the idea of a rift in the metabolism between society and the soil."
+    fr: "Sociologue américain, professeur émérite à l'université de l'Oregon et rédacteur en chef de la Monthly Review. Marx's Ecology reconstruit chez Marx un matérialisme écologique autour de l'idée d'une rupture dans le métabolisme entre la société et le sol."
   seeds:
     - seed: metabolic-rift
       text:
@@ -25,6 +25,7 @@
   works:
     - {id: foster-1999, year: 1999, title: "Marx's Theory of Metabolic Rift: Classical Foundations for Environmental Sociology", kind: article, in: American Journal of Sociology, issue: "105"}
     - {id: foster-2000, year: 2000, title: "Marx's Ecology: Materialism and Nature"}
+    - {id: foster-2001, year: 2001, title: "Environmental Politics: Analyses and Alternatives", kind: article, in: "Historical Materialism", issue: "8", key: false}
     - {id: foster-2010, year: 2010, title: "The Ecological Rift: Capitalism's War on the Earth", note: {en: with Brett Clark and Richard York, fr: avec Brett Clark et Richard York}}
 
 - id: michael-lowy
@@ -59,6 +60,7 @@
     - {id: lowy-2001, year: 2001, title: Manifeste écosocialiste international, kind: report, note: {en: with Joel Kovel, fr: avec Joel Kovel}}
     - {id: lowy-2001b, year: 2001, title: "Walter Benjamin : avertissement d'incendie"}
     - {id: lowy-2011, year: 2011, title: "Écosocialisme : l'alternative radicale à la catastrophe écologique capitaliste"}
+    - {id: lowy-2016, year: 2016, title: "Michael Löwy discusses Pope Francis's recent Encyclical Laudati Si', ecosocialism and left unity in Europe today", kind: article, in: "Links International Journal of Socialist Renewal", key: false}
     - id: lowy-2022
       year: 2022
       title: For an Ecosocialist Degrowth
@@ -106,8 +108,8 @@
   place: {city: {en: Mölndal, fr: Mölndal}, country: {en: Sweden, fr: Suède}, lat: 57.66, lon: 12.01}
   wikidata: Q5973460
   lede:
-    en: "Swedish historian at Lund University. Fossil Capital traces global warming back to the choice of steam over water power by British mill owners, a choice made to control labour rather than to save money."
-    fr: "Historien suédois à l'université de Lund. Fossil Capital fait remonter le réchauffement au choix de la vapeur plutôt que de l'énergie hydraulique par les filateurs britanniques, un choix fait pour contrôler le travail plus que pour économiser."
+    en: "Swedish scholar of human ecology at Lund University. Fossil Capital traces global warming back to the choice of steam over water power by British mill owners, a choice made to control labour rather than to save money."
+    fr: "Chercheur suédois en écologie humaine à l'université de Lund. Fossil Capital fait remonter le réchauffement au choix de la vapeur plutôt que de l'énergie hydraulique par les filateurs britanniques, un choix fait pour contrôler le travail plus que pour économiser."
   seeds:
     - seed: fossil-capital
       text:
@@ -184,6 +186,7 @@
       source: klein-2014
   works:
     - {id: klein-2014, year: 2014, title: "This Changes Everything: Capitalism vs. the Climate"}
+    - {id: klein-2015, year: 2015, title: "A Radical Vatican?", kind: article, in: "The New Yorker", key: false}
     - {id: klein-2019, year: 2019, title: "On Fire: The (Burning) Case for a Green New Deal"}
 
 - id: joel-kovel
@@ -220,7 +223,7 @@
   branch: ecosocialism
   born: 1930
   died: 2017
-  place: {country: {en: United States, fr: États-Unis}}
+  place: {city: {en: "Boston, Massachusetts", fr: "Boston (Massachusetts)"}, country: {en: "United States", fr: "États-Unis"}, lat: 42.36, lon: -71.06}
   lede:
     en: "American economist and sociologist, founder of the review Capitalism Nature Socialism in 1988. To Marx's first contradiction he added a second, by which capital degrades the natural and social conditions on which its own production depends."
     fr: "Économiste et sociologue américain, fondateur en 1988 de la revue Capitalism Nature Socialism. À la première contradiction de Marx, il en ajoute une seconde, par laquelle le capital dégrade les conditions naturelles et sociales dont dépend sa propre production."
@@ -243,8 +246,8 @@
   place: {city: {en: "Baltimore, Maryland", fr: "Baltimore (Maryland)"}, country: {en: United States, fr: États-Unis}, lat: 39.29, lon: -76.61}
   wikidata: Q267536
   lede:
-    en: "American philosopher at the New School, known for her work on justice and recognition. Cannibal Capitalism describes a system that feeds on what it does not pay for: nature, care work, public power and the wealth of the colonised."
-    fr: "Philosophe américaine de la New School, connue pour ses travaux sur la justice et la reconnaissance. Le Capitalisme est un cannibalisme décrit un système qui se nourrit de ce qu'il ne paie pas : la nature, le travail du soin, la puissance publique et les richesses des colonisés."
+    en: "American philosopher, emerita at the New School, known for her work on justice and recognition. Cannibal Capitalism describes a system that feeds on what it does not pay for: nature, care work, public power and the wealth of the colonised."
+    fr: "Philosophe américaine, professeure émérite à la New School, connue pour ses travaux sur la justice et la reconnaissance. Le Capitalisme est un cannibalisme décrit un système qui se nourrit de ce qu'il ne paie pas : la nature, le travail du soin, la puissance publique et les richesses des colonisés."
   seeds:
     - seed: cannibal-capitalism
       text:
@@ -295,3 +298,5 @@
       source: riechmann-2004
   works:
     - {id: riechmann-2004, year: 2004, title: "Gente que no quiere viajar a Marte: ensayos sobre ecología, ética y autolimitación"}
+    - {id: riechmann-2006, year: 2006, title: "La escritura en espiral: entrevista con Jorge Riechmann", kind: article, in: "Minerva", issue: "3", by: {en: "Riechmann and César Rendueles", fr: "Riechmann et César Rendueles"}, key: false}
+    - {id: riechmann-2012, year: 2012, title: "Qué hacemos frente a la crisis ecológica", by: {en: "Riechmann, González Reyes, Herrero and Madorrán", fr: "Riechmann, González Reyes, Herrero et Madorrán"}}

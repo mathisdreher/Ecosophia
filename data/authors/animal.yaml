@@ -10,15 +10,21 @@
   place: {city: {en: Melbourne, fr: Melbourne}, country: {en: Australia, fr: Australie}, lat: -37.81, lon: 144.96}
   wikidata: Q211539
   lede:
-    en: "Australian philosopher. Animal Liberation applies utilitarian equality to every being that can suffer and names speciesism, the prejudice that discounts the interests of other species. Ecocentrists object that he cares for individuals and forgets ecosystems."
-    fr: "Philosophe australien. La Libération animale applique l'égalité utilitariste à tout être capable de souffrir et nomme le spécisme, le préjugé qui néglige les intérêts des autres espèces. Les écocentristes lui reprochent de se soucier des individus et d'oublier les écosystèmes."
+    en: "Australian philosopher. Animal Liberation applies utilitarian equality to every being that can suffer and takes up Richard Ryder's word speciesism for the prejudice that discounts the interests of other species. Ecocentrists object that he cares for individuals and forgets ecosystems."
+    fr: "Philosophe australien. La Libération animale applique l'égalité utilitariste à tout être capable de souffrir et reprend à Richard Ryder le mot spécisme pour désigner le préjugé qui néglige les intérêts des autres espèces. Les écocentristes lui reprochent de se soucier des individus et d'oublier les écosystèmes."
   seeds:
     - seed: speciesism
       text:
         en: "Discounting the suffering of a being because of its species is a prejudice of the same kind as racism or sexism."
         fr: "Négliger la souffrance d'un être en raison de son espèce est un préjugé de même nature que le racisme ou le sexisme."
       source: singer-1975
+  quote:
+    text: "If a being suffers, there can be no moral justification for refusing to take that suffering into consideration."
+    lang: en
+    source: singer-1974
+    gloss: {fr: "Si un être souffre, rien ne peut justifier moralement que l'on refuse de tenir compte de cette souffrance."}
   works:
+    - {id: singer-1974, year: 1974, title: "All Animals Are Equal", kind: article, in: "Philosophic Exchange", issue: "5(1)", key: false}
     - {id: singer-1975, year: 1975, title: Animal Liberation}
 
 - id: tom-regan
@@ -39,8 +45,14 @@
         en: "A being with beliefs, desires and a welfare of its own has inherent value, and rights that cannot be traded away."
         fr: "Un être doté de croyances, de désirs et d'un bien-être propre a une valeur inhérente, et des droits qu'on ne peut pas monnayer."
       source: regan-1983
+  quote:
+    text: "The fundamental wrong is the system that allows us to view animals as our resources, here for us"
+    lang: en
+    source: regan-1985
+    gloss: {fr: "Le mal fondamental est le système qui nous permet de voir les animaux comme nos ressources, là pour nous"}
   works:
     - {id: regan-1983, year: 1983, title: The Case for Animal Rights}
+    - {id: regan-1985, year: 1985, title: "The Case for Animal Rights", kind: chapter, in: "In Defense of Animals, ed. Peter Singer", key: false}
 
 - id: carol-j-adams
   name: Carol J. Adams
@@ -62,6 +74,7 @@
       source: adams-1990
   works:
     - {id: adams-1990, year: 1990, title: "The Sexual Politics of Meat: A Feminist-Vegetarian Critical Theory"}
+    - {id: adams-2014, year: 2014, title: "Postfazione", kind: chapter, in: "Donne, ambiente e animali non-umani: Riflessioni bioetiche al femminile", key: false}
 
 - id: will-kymlicka
   name: Will Kymlicka
@@ -93,7 +106,7 @@
   layer: leaf
   branch: animal
   born: 1967
-  place: {country: {en: France, fr: France}}
+  place: {city: {en: "Barbezieux-Saint-Hilaire", fr: "Barbezieux-Saint-Hilaire"}, country: {en: "France", fr: "France"}, lat: 45.47, lon: -0.15}
   wikidata: Q2997292
   lede:
     en: "French philosopher. Les Nourritures grounds ethics in what we live from, food, places and other beings; the Manifeste animaliste takes the animal cause out of private morality and makes it a political and democratic project."
@@ -105,6 +118,7 @@
         fr: "La condition animale met notre justice à l'épreuve, dans le droit et les politiques publiques comme dans les choix personnels."
       source: pelluchon-2017
   works:
+    - {id: pelluchon-2011, year: 2011, title: "Éléments pour une éthique de la vulnérabilité : les hommes, les animaux, la nature"}
     - {id: pelluchon-2015, year: 2015, title: "Les Nourritures : philosophie du corps politique"}
     - {id: pelluchon-2017, year: 2017, title: "Manifeste animaliste : politiser la cause animale"}
 
@@ -127,6 +141,7 @@
       source: fontenay-1998
   works:
     - {id: fontenay-1998, year: 1998, title: "Le Silence des bêtes : la philosophie à l'épreuve de l'animalité"}
+    - {id: fontenay-2008, year: 2008, title: "Sans offenser le genre humain : réflexions sur la cause animale"}
 
 - id: florence-burgat
   name: Florence Burgat
@@ -167,4 +182,6 @@
         fr: "Les animaux deviennent intéressants quand on leur pose des questions qui les intéressent ; c'est dans cette relation qu'on les connaît."
       source: despret-2012
   works:
+    - {id: despret-2011, year: 2011, title: "Les Faiseuses d'histoires : que font les femmes à la pensée ?"}
     - {id: despret-2012, year: 2012, title: "Que diraient les animaux, si… on leur posait les bonnes questions ?"}
+    - {id: despret-2019, year: 2019, title: "Habiter le trouble avec Donna Haraway"}

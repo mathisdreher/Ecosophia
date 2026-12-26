@@ -9,10 +9,18 @@ const DATA = path.join(ROOT, 'data');
 
 export const LINK_TYPES = ['influenced', 'critiqued', 'dialogue'];
 export const LAYERS = ['root', 'trunk', 'leaf'];
+/** Languages a quotation may be in: its author's own, whatever it is. */
+export const QUOTE_LANGS = ['en', 'fr', 'de', 'es', 'it', 'la', 'pt', 'ru'];
 export const WORK_KINDS = ['book', 'article', 'chapter', 'report', 'talk', 'letter'];
 
+// Every page reads the same files: parse each once, again only if it changes,
+// and hand out a copy so that no page can alter what the next one reads.
+const parsed = new Map();
 function readYaml(file) {
-  return YAML.parse(fs.readFileSync(path.join(DATA, file), 'utf8'));
+  const full = path.join(DATA, file);
+  const stamp = fs.statSync(full).mtimeMs;
+  if (parsed.get(full)?.stamp !== stamp) parsed.set(full, { stamp, value: YAML.parse(fs.readFileSync(full, 'utf8')) });
+  return structuredClone(parsed.get(full).value);
 }
 
 function initialsOf(name) {
@@ -156,6 +164,13 @@ export function loadPortraits() {
   return new Map(list.map((p) => [p.id, p]));
 }
 
+/** Where to start with a school (data/reading.yaml): up to three works, with a reason. */
+export function readingFor(branchId) {
+  const c = loadCorpus();
+  const r = (readYaml('reading.yaml') ?? {})[branchId] ?? {};
+  return ['enter', 'deepen', 'against'].filter((k) => r[k]).map((k) => ({ kind: k, why: r[k].why, work: c.sources.get(r[k].work), id: r[k].work }));
+}
+
 /** Le Petit Herbier (data/herbier.yaml): the sheets, with their author and book. */
 export function loadHerbier() {
   const c = loadCorpus();
@@ -250,7 +265,8 @@ export function lifespan(author, lang = 'en') {
   if (author.born == null) return '';
   if (author.died != null) return `${author.born}–${author.died}`;
   if (!author.living) return `${author.born}–`;
-  return lang === 'fr' ? `n. ${author.born}` : `b. ${author.born}`;
+  const year = author.circa ? (lang === 'fr' ? `vers ${author.born}` : `c. ${author.born}`) : author.born;
+  return lang === 'fr' ? `n. ${year}` : `b. ${year}`;
 }
 
 export function placeLabel(author, lang = 'en') {

@@ -108,6 +108,7 @@ data/
   sources.yaml         secondary sources cited as evidence
   portraits.yaml       which portraits are drawn
   herbier.yaml         the sheets of Le Petit Herbier: author, object, question
+  reading.yaml         where to start with each school: a way in, a work to go further, another voice
   canopy.yaml          Canopy placements: author, axis, score, work, reason
   clearing/            specimen.yaml, claims.yaml, questions.yaml, runs/
 ```
@@ -149,7 +150,7 @@ A link:
 
 The validator (`npm run validate`, run before every build) refuses: an unknown reference, a text missing in one language, a seed or a link without a source, a quotation over twenty-five words or without a citation, more than three seeds, a simulated line in quotation marks, a Clearing run that names a withdrawn agent. It lists as warnings what is still missing: dates, coordinates, Wikidata IDs, authors without any link.
 
-A sheet of Le Petit Herbier, in `data/herbier.yaml`. It needs an author with a `read` entry, and three paintings in `public/herbier/`: the object, `portrait-<author>.webp` and `book-<author>.webp`. From then on the author is shown in colour across the site.
+A sheet of Le Petit Herbier, in `data/herbier.yaml`. It needs an author with a `read` entry, and three paintings in `public/herbier/`: the object, `portrait-<author>.webp` and `book-<author>.webp`. From then on the author is shown in colour across the site. Then draw the pictures shown when the page is shared: `node scripts/social-cards.mjs` (it needs Playwright).
 
 ```yaml
 - author: ivan-illich

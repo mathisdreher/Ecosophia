@@ -103,6 +103,12 @@
         en: "Against the tree that descends from one root, a network where any point can connect to any other."
         fr: "Contre l'arbre qui descend d'une racine unique, un réseau où tout point peut se connecter à tout autre."
       source: guattari-1980
+  quote:
+    text: "Moins que jamais la nature ne peut être séparée de la culture"
+    lang: fr
+    source: guattari-1989
+    pages: "34"
+    gloss: {en: "Less than ever can nature be separated from culture"}
   works:
     - {id: guattari-1980, year: 1980, title: Mille Plateaux, by: {en: Deleuze and Guattari, fr: Deleuze et Guattari}, note: {en: with Gilles Deleuze, fr: avec Gilles Deleuze}}
     - {id: guattari-1989, year: 1989, title: Les Trois Écologies}

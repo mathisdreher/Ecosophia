@@ -10,8 +10,8 @@
   place: {city: {en: Barcelona, fr: Barcelone}, country: {en: Spain, fr: Espagne}, lat: 41.39, lon: 2.17}
   wikidata: Q1999236
   lede:
-    en: "Catalan economist, emeritus at the Autonomous University of Barcelona and a founder of ecological economics. He studies conflicts over mines, dams and plantations as an environmentalism of the poor, and directs the Environmental Justice Atlas that maps them."
-    fr: "Économiste catalan, professeur émérite à l'université autonome de Barcelone et l'un des fondateurs de l'économie écologique. Il étudie les conflits autour des mines, des barrages et des plantations comme un écologisme des pauvres, et dirige l'Atlas de la justice environnementale qui les cartographie."
+    en: "Catalan economist, emeritus at the Autonomous University of Barcelona and a founder of ecological economics. He studies conflicts over mines, dams and plantations as an environmentalism of the poor, and has directed with Leah Temper the Environmental Justice Atlas that maps them."
+    fr: "Économiste catalan, professeur émérite à l'université autonome de Barcelone et l'un des fondateurs de l'économie écologique. Il étudie les conflits autour des mines, des barrages et des plantations comme un écologisme des pauvres, et a dirigé avec Leah Temper l'Atlas de la justice environnementale, qui les cartographie."
   seeds:
     - seed: environmentalism-of-the-poor
       text:
@@ -31,6 +31,8 @@
   works:
     - {id: martinez-alier-1987, year: 1987, title: "Ecological Economics: Energy, Environment and Society"}
     - {id: martinez-alier-2002, year: 2002, title: "The Environmentalism of the Poor: A Study of Ecological Conflicts and Valuation"}
+    - {id: martinez-alier-2010, year: 2010, title: "El ecologismo de los pobres, veinte años después: India, México y Perú"}
+    - {id: martinez-alier-2026, year: 2026, title: "Ecology and Social Energetics: The Podolynsky-Vernadsky Connection", kind: article, in: "Dialectical Anthropology", issue: "50(1)", key: false}
 
 - id: arturo-escobar
   name: Arturo Escobar
@@ -38,7 +40,7 @@
   layer: leaf
   branch: political-ecology
   also: [decolonial]
-  born: 1952
+  born: 1951
   place: {city: {en: Manizales, fr: Manizales}, country: {en: Colombia, fr: Colombie}, lat: 5.07, lon: -75.52}
   wikidata: Q4801729
   lede:
@@ -98,6 +100,7 @@
   sort: Robbins
   layer: leaf
   branch: political-ecology
+  born: 1967
   place: {country: {en: United States, fr: États-Unis}}
   lede:
     en: "American geographer at the University of Wisconsin–Madison. His textbook defines political ecology against apolitical explanations of environmental change, and Lawn People follows the chemistry of the American lawn back to its political economy."
@@ -161,6 +164,12 @@
         en: "A commons is a resource with rules made by those who use it, and it can last."
         fr: "Un commun est une ressource dotée de règles faites par celles et ceux qui l'utilisent, et il peut durer."
       source: ostrom-1990
+  quote:
+    text: "Instead of there being a single solution to a single problem, I argue that many solutions exist to cope with many different problems."
+    lang: en
+    source: ostrom-1990
+    pages: "14"
+    gloss: {fr: "Plutôt qu'une solution unique à un problème unique, je soutiens qu'il existe de nombreuses solutions pour faire face à de nombreux problèmes différents."}
   works:
     - {id: ostrom-1990, year: 1990, title: "Governing the Commons: The Evolution of Institutions for Collective Action"}
 
@@ -204,6 +213,7 @@
       source: eckersley-2004
   works:
     - {id: eckersley-2004, year: 2004, title: "The Green State: Rethinking Democracy and Sovereignty"}
+    - {id: eckersley-2005, year: 2005, title: "The State and the Global Ecological Crisis"}
 
 - id: chico-mendes
   name: Chico Mendes
@@ -246,6 +256,7 @@
         fr: "Chaque espèce d'êtres se voit comme humaine et voit les autres comme des animaux ou des esprits, ce qui donne une seule culture et plusieurs natures."
       source: viveiros-2009
   works:
+    - {id: viveiros-2006, year: 2006, title: "A floresta de cristal: notas sobre a ontologia dos espíritos amazônicos"}
     - {id: viveiros-2009, year: 2009, title: Métaphysiques cannibales}
     - id: viveiros-2014
       year: 2014
@@ -272,3 +283,4 @@
       source: leff-1998
   works:
     - {id: leff-1998, year: 1998, title: "Saber ambiental: sustentabilidad, racionalidad, complejidad, poder"}
+    - {id: leff-2003, year: 2003, title: "La ecología política en América Latina: un campo en construcción"}

@@ -19,8 +19,14 @@
         en: "Wealth begins in the soil, as only agriculture yields more than it consumes."
         fr: "La richesse commence dans le sol, car seule l'agriculture rend plus qu'elle ne consomme."
       source: quesnay-1758
+  quote:
+    text: "Que le souverain et la nation ne perdent jamais de vue que la terre est l'unique source des richesses"
+    lang: fr
+    source: quesnay-1767
+    gloss: {en: "Let the sovereign and the nation never lose sight of the fact that land is the only source of wealth"}
   works:
     - {id: quesnay-1758, year: 1758, title: Tableau économique}
+    - {id: quesnay-1767, year: 1767, title: "Maximes générales du gouvernement économique d'un royaume agricole", kind: article, in: "Physiocratie", key: false}
 
 - id: anne-robert-jacques-turgot
   name: Anne Robert Jacques Turgot
@@ -40,6 +46,11 @@
         en: "The soil does not repay effort in proportion. Each further advance returns less."
         fr: "Le sol ne répond pas à l'effort en proportion, et chaque avance supplémentaire rend moins."
       source: turgot-1767
+  quote:
+    text: "l'on ne peut jamais supposer que des avances doubles donnent un produit double. La terre a certainement une fécondité bornée"
+    lang: fr
+    source: turgot-1767
+    gloss: {en: "One can never suppose that doubling the outlay doubles the yield. The fertility of the land is certainly limited"}
   works:
     - {id: turgot-1766, year: 1766, title: Réflexions sur la formation et la distribution des richesses}
     - {id: turgot-1767, year: 1767, title: Observations sur le mémoire de M. de Saint-Péravy, kind: article}
@@ -62,6 +73,12 @@
         en: "Nothing in nature stands alone. To describe a plant is to describe its altitude, its climate and its neighbours."
         fr: "Rien dans la nature n'est isolé. Décrire une plante, c'est décrire son altitude, son climat et ses voisines."
       source: humboldt-1845
+  quote:
+    text: "Dans ce grand enchaînement de causes et d'effets, aucun fait ne peut être considéré isolément."
+    lang: fr
+    source: humboldt-1807
+    pages: "42-43"
+    gloss: {en: "In this great chain of causes and effects, no fact can be considered in isolation."}
   works:
     - {id: humboldt-1807, year: 1807, title: Essai sur la géographie des plantes, note: {en: with Aimé Bonpland, fr: avec Aimé Bonpland}}
     - {id: humboldt-1808, year: 1808, title: Ansichten der Natur, tr: {en: Views of Nature, fr: Tableaux de la nature}}
@@ -85,6 +102,12 @@
         en: "The name of a science that studies the household of nature as a set of relations."
         fr: "Le nom d'une science qui étudie l'économie de la nature comme un ensemble de relations."
       source: haeckel-1866
+  quote:
+    text: "Unter Oecologie verstehen wir die gesammte Wissenschaft von den Beziehungen des Organismus zur umgebenden Aussenwelt"
+    lang: de
+    source: haeckel-1866
+    pages: "II, p. 286"
+    gloss: {en: "By ecology we mean the whole science of the relations between the organism and the world around it", fr: "Par écologie, nous entendons toute la science des relations de l'organisme avec le monde qui l'entoure"}
   works:
     - {id: haeckel-1866, year: 1866, title: Generelle Morphologie der Organismen, tr: {en: General Morphology of Organisms, fr: Morphologie générale des organismes}}
 
@@ -106,8 +129,15 @@
         en: "The thin layer where life captures solar energy and reshapes the Earth."
         fr: "La mince couche où la vie capte l'énergie solaire et refaçonne la Terre."
       source: vernadsky-1926
+  quote:
+    text: "Mankind taken as a whole is becoming a mighty geological force."
+    lang: en
+    source: vernadsky-1945
+    pages: "9"
+    gloss: {fr: "L'humanité prise dans son ensemble devient une puissante force géologique."}
   works:
     - {id: vernadsky-1926, year: 1926, title: Biosfera, tr: {en: The Biosphere, fr: La Biosphère}}
+    - {id: vernadsky-1945, year: 1945, title: "The Biosphere and the Noösphere", kind: article, in: "American Scientist", issue: "33(1)", key: false}
 
 - id: jean-jacques-rousseau
   name: Jean-Jacques Rousseau
@@ -127,6 +157,11 @@
         en: "A thought experiment to weigh what civilisation adds and what it takes away."
         fr: "Une expérience de pensée pour peser ce que la civilisation ajoute et ce qu'elle retire."
       source: rousseau-1755
+  quote:
+    text: "vous êtes perdus, si vous oubliez que les fruits sont à tous, et que la terre n'est à personne !"
+    lang: fr
+    source: rousseau-1755
+    gloss: {en: "You are lost if you forget that the fruits belong to everyone and the earth to no one!"}
   works:
     - {id: rousseau-1755, year: 1755, title: Discours sur l'origine et les fondements de l'inégalité parmi les hommes}
     - {id: rousseau-1762, year: 1762, title: "Émile, ou De l'éducation"}
@@ -220,6 +255,12 @@
         en: "Each thing strives to persevere in its being."
         fr: "Chaque chose s'efforce de persévérer dans son être."
       source: spinoza-1677
+  quote:
+    text: "Fieri non potest, ut homo non sit Naturae pars"
+    lang: la
+    source: spinoza-1677
+    pages: "IV, prop. 4"
+    gloss: {en: "It is impossible for a human being not to be a part of Nature", fr: "Il est impossible que l'homme ne soit pas une partie de la Nature"}
   works:
     - {id: spinoza-1670, year: 1670, title: Tractatus Theologico-Politicus}
     - {id: spinoza-1677, year: 1677, title: Ethica, tr: {en: Ethics, fr: Éthique}}
@@ -247,6 +288,12 @@
         en: "Independence understood as self-rule, village by village, without copying the rulers."
         fr: "L'indépendance comprise comme le gouvernement de soi, village par village, sans imiter les maîtres."
       source: gandhi-1909
+  quote:
+    text: "We notice that mind is a restless bird; the more it gets the more it wants, and still remains unsatisfied."
+    lang: en
+    source: gandhi-1909
+    pages: "67"
+    gloss: {fr: "Nous voyons que l'esprit est un oiseau sans repos : plus il reçoit, plus il désire, et il reste pourtant insatisfait."}
   works:
     - {id: gandhi-1907, year: 1907, title: Duty of Disobeying Laws, kind: article, in: Indian Opinion, key: false}
     - {id: gandhi-1909, year: 1909, title: Hind Swaraj}
@@ -270,6 +317,11 @@
         en: "Labour is the metabolism between humans and nature; large-scale industry and agriculture disturb it."
         fr: "Le travail est le métabolisme entre les humains et la nature ; la grande industrie et la grande agriculture le perturbent."
       source: marx-1867
+  quote:
+    text: "jeder Fortschritt der kapitalistischen Agrikultur ist nicht nur ein Fortschritt in der Kunst, den Arbeiter, sondern zugleich in der Kunst, den Boden zu berauben"
+    lang: de
+    source: marx-1867
+    gloss: {en: "Every advance in capitalist agriculture is an advance in the art of robbing not only the worker but the soil as well", fr: "Tout progrès de l'agriculture capitaliste est un progrès dans l'art de dépouiller non seulement le travailleur, mais aussi le sol"}
   works:
     - {id: marx-1862, year: 1862, to: 1863, title: Theorien über den Mehrwert, tr: {en: Theories of Surplus Value, fr: Théories sur la plus-value}, note: {en: manuscript, fr: manuscrit}, key: false}
     - {id: marx-1867, year: 1867, title: "Das Kapital, Band I", tr: {en: "Capital, volume 1", fr: "Le Capital, livre I"}}
@@ -292,6 +344,11 @@
         en: "Most industrial labour is useless toil, which makes things nobody needs and wears out those who make them."
         fr: "L'essentiel du travail industriel est une peine inutile, qui fabrique ce dont personne n'a besoin et use ceux qui le fabriquent."
       source: morris-1884
+  quote:
+    text: "Wealth is what Nature gives us and what a reasonable man can make out of the gifts of Nature for his reasonable use."
+    lang: en
+    source: morris-1884
+    gloss: {fr: "La richesse est ce que la Nature nous donne et ce qu'un homme raisonnable peut tirer des dons de la Nature pour un usage raisonnable."}
   works:
     - {id: morris-1884, year: 1884, title: Useful Work versus Useless Toil, kind: article}
     - {id: morris-1890, year: 1890, title: News from Nowhere}
@@ -347,6 +404,11 @@
         en: "Fields and workshops side by side, run by those who work in them, federated without a state."
         fr: "Champs et ateliers côte à côte, gérés par celles et ceux qui y travaillent, fédérés sans État."
       source: kropotkin-1899
+  quote:
+    text: "Sociability is as much a law of nature as mutual struggle."
+    lang: en
+    source: kropotkin-1902
+    gloss: {fr: "La sociabilité est une loi de la nature au même titre que la lutte mutuelle."}
   works:
     - {id: kropotkin-1885, year: 1885, title: Paroles d'un révolté, note: {en: edited and prefaced by Élisée Reclus, fr: édité et préfacé par Élisée Reclus}, key: false}
     - {id: kropotkin-1892, year: 1892, title: La Conquête du pain}
@@ -360,7 +422,7 @@
   root: energetics
   born: 1850
   died: 1891
-  place: {country: {en: Ukraine, fr: Ukraine}}
+  place: {city: {en: "Yaroslavka", fr: "Yaroslavka"}, country: {en: "Ukraine", fr: "Ukraine"}, lat: 48.79, lon: 31.36}
   wikidata: Q2273334
   lede:
     en: "Ukrainian physician and socialist. In 1880 he tried to join the labour theory of value to thermodynamics, by treating human labour as what increases the solar energy stored on the surface of the Earth. Engels read the essay and was not convinced."
@@ -371,8 +433,14 @@
         en: "An economy can be audited in calories, by counting how much solar energy work fixes and how much it scatters."
         fr: "Une économie peut se comptabiliser en calories, en mesurant combien d'énergie solaire le travail fixe et combien il en disperse."
       source: podolinsky-1880
+  quote:
+    text: "Труд есть такое потребление механической и психической работы, накопленной в организме, которое имеет результатом увеличение количества превратимой энергии на земной поверхности."
+    lang: ru
+    source: podolinsky-1880b
+    gloss: {en: "Labour is a use of the mechanical and mental work stored in the organism that increases the quantity of convertible energy on the Earth's surface.", fr: "Le travail est une dépense du travail mécanique et psychique accumulé dans l'organisme, qui accroît la quantité d'énergie convertible à la surface de la Terre."}
   works:
     - {id: podolinsky-1880, year: 1880, title: Le socialisme et l'unité des forces physiques, kind: article, in: La Revue socialiste}
+    - {id: podolinsky-1880b, year: 1880, title: "Труд человека и его отношение к распределению энергии", kind: article, in: "Slovo", key: false}
 
 - id: patrick-geddes
   name: Patrick Geddes
@@ -392,8 +460,15 @@
         en: "Survey before you plan, because a city is understood through the valley that feeds it."
         fr: "Enquêter avant de planifier, car une ville se comprend par la vallée qui la nourrit."
       source: geddes-1915
+  quote:
+    text: "In short, then, it takes the whole region to make the city."
+    lang: en
+    source: geddes-1904
+    pages: "106"
+    gloss: {fr: "En somme, il faut toute la région pour faire la ville."}
   works:
     - {id: geddes-1884, year: 1884, title: An Analysis of the Principles of Economics, kind: article, in: Proceedings of the Royal Society of Edinburgh}
+    - {id: geddes-1904, year: 1904, title: "Civics: as Applied Sociology", kind: talk, key: false}
     - {id: geddes-1915, year: 1915, title: Cities in Evolution}
 
 - id: frederick-soddy
@@ -414,6 +489,12 @@
         en: "Money and debt are only claims on wealth, and they can grow without limit while energy cannot."
         fr: "La monnaie et la dette ne sont que des créances sur la richesse, et peuvent croître sans limite, à la différence de l'énergie."
       source: soddy-1926
+  quote:
+    text: "Debts are subject to the laws of mathematics rather than physics."
+    lang: en
+    source: soddy-1926
+    pages: "70"
+    gloss: {fr: "Les dettes obéissent aux lois des mathématiques plutôt qu'à celles de la physique."}
   works:
     - {id: soddy-1922, year: 1922, title: "Cartesian Economics: The Bearing of Physical Science upon State Stewardship"}
     - {id: soddy-1926, year: 1926, title: "Wealth, Virtual Wealth and Debt"}
@@ -436,6 +517,12 @@
         en: "The extraction of a finite resource rises, peaks and declines along a bell curve that can be forecast."
         fr: "L'extraction d'une ressource finie croît, culmine et décline selon une courbe en cloche qu'on peut prévoir."
       source: hubbert-1956
+  quote:
+    text: "the discovery, exploitation, and exhaustion of the fossil fuels will be seen to be but an ephemeral event in the span of recorded history."
+    lang: en
+    source: hubbert-1956
+    pages: "36"
+    gloss: {fr: "la découverte, l'exploitation et l'épuisement des combustibles fossiles apparaîtront comme un simple épisode éphémère dans le cours de l'histoire écrite."}
   works:
     - {id: hubbert-1956, year: 1956, title: Nuclear Energy and the Fossil Fuels, kind: article}
 
@@ -457,6 +544,11 @@
         en: "The capacity to suffer is enough to give a being a claim to moral consideration, whether or not it can reason or speak."
         fr: "La capacité de souffrir suffit à donner à un être un droit à la considération morale, qu'il sache ou non raisonner ou parler."
       source: bentham-1789
+  quote:
+    text: "the question is not, Can they reason? nor, Can they talk? but, Can they suffer?"
+    lang: en
+    source: bentham-1789
+    gloss: {fr: "la question n'est pas : peuvent-ils raisonner ? ni : peuvent-ils parler ? mais : peuvent-ils souffrir ?"}
   works:
     - {id: bentham-1789, year: 1789, title: An Introduction to the Principles of Morals and Legislation}
 

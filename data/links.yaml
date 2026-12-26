@@ -213,14 +213,6 @@
     fr: "L'entraide et la commune libre."
   source: bookchin-1982
 
-- from: lewis-mumford
-  to: murray-bookchin
-  type: influenced
-  status: to-verify
-  note:
-    en: "Technics and the organic city."
-    fr: "Les techniques et la ville organique."
-
 - from: murray-bookchin
   to: janet-biehl
   type: influenced
@@ -619,15 +611,6 @@
     fr: "Latouche reprend à Castoriadis l'imaginaire social et en tire que la croissance doit d'abord être défaite dans les têtes."
   source: latouche-2003
 
-- from: cornelius-castoriadis
-  to: giorgos-kallis
-  type: influenced
-  note:
-    en: "Kallis builds his case for collective self-limitation on Castoriadis's idea of autonomy."
-    fr: "Kallis fonde sa défense de l'autolimitation collective sur l'idée d'autonomie de Castoriadis."
-  source: kallis-2019
-  status: to-verify
-
 - from: aldo-leopold
   to: baird-callicott
   type: influenced
@@ -709,15 +692,6 @@
     fr: "Coauteurs du Manifeste écosocialiste de 2001."
   source: kovel-2001
 
-- from: eduardo-gudynas
-  to: alberto-acosta
-  type: dialogue
-  note:
-    en: "Co-authors of a critique of development that presents buen vivir as its alternative."
-    fr: "Coauteurs d'une critique du développement qui présente le buen vivir comme son alternative."
-  source: gudynas-2011
-  status: to-verify
-
 - from: johan-rockstrom
   to: kate-raworth
   type: influenced
@@ -742,15 +716,6 @@
     en: "Two readings of Amerindian worlds, perspectivism and animism, debated over three decades."
     fr: "Deux lectures des mondes amérindiens, perspectivisme et animisme, discutées pendant trois décennies."
   source: viveiros-2009
-
-- from: chico-mendes
-  to: joan-martinez-alier
-  type: influenced
-  note:
-    en: "The struggle of the rubber tappers is one of the founding cases of the environmentalism of the poor."
-    fr: "La lutte des seringueiros est l'un des cas fondateurs de l'écologisme des pauvres."
-  source: martinez-alier-2002
-  status: to-verify
 
 # --- Counterpoints: market liberals and conservatives -----------------------
 - from: ronald-coase
@@ -788,38 +753,6 @@
     en: "Ferry reads deep ecology as an anti-humanism and defends against it a democratic, human-centred ecology."
     fr: "Ferry lit l'écologie profonde comme un anti-humanisme et lui oppose une écologie démocratique, centrée sur l'humain."
   source: ferry-1992
-- from: ronald-coase
-  to: terry-anderson
-  type: influenced
-  status: to-verify
-  note:
-    en: "Free-market environmentalism builds on Coase's idea that clear property rights let owners and users bargain over resources."
-    fr: "L'environnementalisme de marché reprend à Coase l'idée que des droits de propriété clairs permettent aux propriétaires et aux usagers de négocier sur les ressources."
-  source: anderson-1991
-- from: pascal-bruckner
-  to: hans-jonas
-  type: critiqued
-  status: to-verify
-  note:
-    en: "Bruckner targets the heuristics of fear as the founding text of an ecology of guilt."
-    fr: "Bruckner vise l'heuristique de la peur comme texte fondateur d'une écologie de la culpabilité."
-  source: bruckner-2011
-- from: leonardo-boff
-  to: pope-francis
-  type: influenced
-  status: to-verify
-  note:
-    en: "The cry of the earth and the cry of the poor, joined in Boff's theology, return in Laudato si'."
-    fr: "La clameur de la terre et la clameur des pauvres, liées dans la théologie de Boff, reviennent dans Laudato si'."
-  source: francis-2015
-- from: serge-latouche
-  to: alain-de-benoist
-  type: influenced
-  status: to-verify
-  note:
-    en: "De Benoist takes the word degrowth from Latouche's circle and turns it towards rooted communities; Latouche rejects the reading."
-    fr: "De Benoist reprend le mot décroissance au cercle de Latouche et le tourne vers les communautés enracinées ; Latouche récuse cette lecture."
-  source: debenoist-2007
 
 # --- Ecological democracy, collapse and transition ------------------------------
 - from: ernesto-laclau
@@ -843,54 +776,6 @@
     en: "Bardi defends The Limits to Growth against thirty years of critics and reruns its argument."
     fr: "Bardi défend Les Limites à la croissance contre trente ans de critiques et en reprend l'argument."
   source: bardi-2011
-- from: m-king-hubbert
-  to: ugo-bardi
-  type: influenced
-  status: to-verify
-  note:
-    en: "The Seneca curve is an asymmetric version of Hubbert's bell curve."
-    fr: "La courbe de Sénèque est une version asymétrique de la courbe en cloche de Hubbert."
-  source: bardi-2017
-- from: joseph-tainter
-  to: jared-diamond
-  type: influenced
-  status: to-verify
-  note:
-    en: "Diamond discusses Tainter's theory of complexity and gives more weight to environmental choices."
-    fr: "Diamond discute la théorie de la complexité de Tainter et donne plus de poids aux choix environnementaux."
-  source: diamond-2005
-- from: richard-heinberg
-  to: rob-hopkins
-  type: influenced
-  status: to-verify
-  note:
-    en: "Transition towns start from peak oil as Heinberg describes it and plan an energy descent."
-    fr: "Les villes en transition partent du pic pétrolier tel que le décrit Heinberg et planifient une descente énergétique."
-  source: hopkins-2008
-- from: hans-jonas
-  to: dominique-bourg
-  type: influenced
-  status: to-verify
-  note:
-    en: "Bourg takes from Jonas the duty to the future and turns it into institutions."
-    fr: "Bourg reprend à Jonas le devoir envers l'avenir et le traduit en institutions."
-  source: bourg-2010
-- from: robyn-eckersley
-  to: john-dryzek
-  type: dialogue
-  status: to-verify
-  note:
-    en: "The two main theorists of green democracy answer each other on the state and on deliberation."
-    fr: "Les deux principaux théoriciens de la démocratie verte se répondent sur l'État et la délibération."
-  source: dryzek-1997
-- from: andrew-dobson
-  to: arne-naess
-  type: critiqued
-  status: to-verify
-  note:
-    en: "Dobson separates ecologism from deep ecology's identification with nature and grounds it in politics."
-    fr: "Dobson sépare l'écologisme de l'identification à la nature propre à l'écologie profonde et le fonde dans la politique."
-  source: dobson-1990
 
 # --- Animal ethics ------------------------------------------------------------
 - from: jeremy-bentham
@@ -914,27 +799,939 @@
     en: "For Callicott, animal liberation and the land ethic form a triangular affair. The first values individuals who suffer, the second wholes."
     fr: "Pour Callicott, libération animale et éthique de la terre forment une affaire triangulaire. La première valorise les individus qui souffrent, la seconde les ensembles."
   source: callicott-1989
-- from: tom-regan
-  to: will-kymlicka
-  type: influenced
-  status: to-verify
+
+- from: janet-biehl
+  to: rudolf-bahro
+  type: critiqued
   note:
-    en: "Zoopolis starts from animal rights theory and gives it a political form."
-    fr: "Zoopolis part de la théorie des droits des animaux et lui donne une forme politique."
-  source: kymlicka-2011
+    en: "Biehl accuses the later Bahro of a mystical German nationalism, and compares him to the völkisch thinkers of the 1920s."
+    fr: "Biehl accuse le dernier Bahro de nationalisme allemand mystique, et le rapproche des penseurs völkisch des années 1920."
+  source: biehl-1995
+
+- from: murray-bookchin
+  to: rudolf-bahro
+  type: dialogue
+  note:
+    en: "Invited to Bahro's Berlin seminar in November 1990, Bookchin tells him that an ecological dictatorship is a contradiction in terms."
+    fr: "Invité au séminaire berlinois de Bahro en novembre 1990, Bookchin lui répond qu'une dictature écologique est une contradiction dans les termes."
+  source: biehl-1995
+
+- from: manuel-sacristan
+  to: rudolf-bahro
+  type: critiqued
+  note:
+    en: "Bahro looks beyond the working class for a new agent of emancipation. Sacristán refuses and keeps workers at the centre."
+    fr: "Bahro cherche hors de la classe ouvrière un nouveau sujet de l'émancipation. Sacristán refuse et garde les travailleurs au centre."
+  source: manzanera-2025
+
+- from: naomi-klein
+  to: bill-mckibben
+  type: dialogue
+  note:
+    en: "Klein and McKibben launch the fossil fuel divestment campaign together in the early 2010s."
+    fr: "Klein et McKibben lancent ensemble, au début des années 2010, la campagne de désinvestissement des énergies fossiles."
+  source: winship-2021
+
+- from: pope-francis
+  to: naomi-klein
+  type: dialogue
+  note:
+    en: "Invited to the Vatican in 2015, Klein rereads Laudato si' and backs its case against a growth-driven economy, despite other disagreements."
+    fr: "Invitée au Vatican en 2015, Klein relit Laudato si' et soutient sa critique d'une économie fondée sur la croissance, malgré d'autres désaccords."
+  source: klein-2015
+
+- from: wendell-berry
+  to: bill-mckibben
+  type: influenced
+  note:
+    en: "At twenty-five McKibben reads Berry's Home Economics. He leaves New York and his job at the New Yorker within a year."
+    fr: "À vingt-cinq ans, McKibben lit Home Economics de Berry. Dans l'année, il quitte New York et son poste au New Yorker."
+  source: mckibben-2024
+
+- from: henry-david-thoreau
+  to: bill-mckibben
+  type: influenced
+  note:
+    en: "McKibben introduces and annotates an edition of Walden, and reads Thoreau's quiet mornings as advice for the present."
+    fr: "McKibben préface et annote une édition de Walden, et lit les matinées silencieuses de Thoreau comme un conseil pour notre époque."
+  source: mckibben-2017
+
+- from: john-bellamy-foster
+  to: james-oconnor
+  type: critiqued
+  note:
+    en: "Foster finds O'Connor's second contradiction an ad hoc bridge between red and green, built without returning to Marx's own ecology."
+    fr: "Pour Foster, la seconde contradiction d'O'Connor est un pont bricolé entre rouge et vert, sans retour à l'écologie de Marx lui-même."
+  source: foster-2001
+
+- from: james-oconnor
+  to: nancy-fraser
+  type: influenced
+  note:
+    en: "Fraser takes up O'Connor's idea that capital wears out the natural conditions it depends on, and extends it to care and politics."
+    fr: "Fraser reprend l'idée d'O'Connor selon laquelle le capital use les conditions naturelles dont il dépend, et l'étend au soin et à la politique."
+  source: bastos-2025
+
+- from: manuel-sacristan
+  to: jorge-riechmann
+  type: influenced
+  note:
+    en: "Riechmann discovers Sacristán through the journal mientras tanto and calls him a teacher, though the two never met."
+    fr: "Riechmann découvre Sacristán par la revue mientras tanto et le tient pour un maître, sans l'avoir jamais rencontré."
+  source: riechmann-2006
+
+- from: manuel-sacristan
+  to: joan-martinez-alier
+  type: influenced
+  note:
+    en: "Martínez-Alier, once his student, revises his reading of Marx in 1991 around what Sacristán had called Marx's ecological glimpses."
+    fr: "Son ancien élève Martínez-Alier révise en 1991 sa lecture de Marx, à partir de ce que Sacristán nommait les aperçus écologiques de Marx."
+  source: tello-2025
+
+- from: jorge-riechmann
+  to: yayo-herrero
+  type: dialogue
+  note:
+    en: "Riechmann and Herrero write a short book on the ecological crisis together in 2012, with Luis González Reyes and Carmen Madorrán."
+    fr: "Riechmann et Herrero signent ensemble en 2012 un petit livre sur la crise écologique, avec Luis González Reyes et Carmen Madorrán."
+  source: riechmann-2012
+
+- from: maria-mies
+  to: yayo-herrero
+  type: influenced
+  note:
+    en: "Herrero borrows from Mies a definition of work that starts from the tasks that produce and sustain life."
+    fr: "Herrero reprend à Mies une définition du travail qui part des tâches consacrées à la production de la vie."
+  source: herrero-2015
+
+- from: vandana-shiva
+  to: yayo-herrero
+  type: influenced
+  note:
+    en: "Herrero opens her introduction to ecofeminism with Shiva and Mies on the colonisation of women, peoples and nature."
+    fr: "Herrero ouvre son introduction à l'écoféminisme sur Shiva et Mies, et la colonisation des femmes, des peuples et de la nature."
+  source: herrero-2015
+
+- from: val-plumwood
+  to: stefania-barca
+  type: influenced
+  note:
+    en: "Barca takes from Plumwood the master model of modernity, a central idea in her book on the Anthropocene."
+    fr: "Barca emprunte à Plumwood le modèle du maître, une idée centrale de son livre sur l'Anthropocène."
+  source: kinaszewska-2024
+
+- from: carolyn-merchant
+  to: stefania-barca
+  type: influenced
+  note:
+    en: "Barca builds on Merchant to argue that modern capitalism puts the work of making life below the work of making goods."
+    fr: "Barca s'appuie sur Merchant pour montrer que le capitalisme moderne place la reproduction de la vie sous la production de biens."
+  source: barca-2020
+
+- from: maria-mies
+  to: stefania-barca
+  type: influenced
+  note:
+    en: "From Mies, among others, Barca takes the idea that capitalism conceives of labour in opposition to women and nature."
+    fr: "De Mies, entre autres, Barca tient l'idée que le capitalisme pense le travail contre les femmes et contre la nature."
+  source: barca-2020
+
+- from: starhawk
+  to: isabelle-stengers
+  type: influenced
+  note:
+    en: "Stengers takes the word reclaiming from neo-pagan witches, and from Starhawk the image of the smoke of the witch burnings."
+    fr: "Stengers reçoit des sorcières néopaïennes le mot reclaiming, et de Starhawk l'image de la fumée des bûchers encore dans nos narines."
+  source: stengers-2012
+
+- from: janet-biehl
+  to: starhawk
+  type: critiqued
+  note:
+    en: "Biehl takes on the goddess movement in the late 1980s and disputes its version of history and anthropology."
+    fr: "À la fin des années 1980, Biehl s'en prend au mouvement de la Déesse et conteste sa version de l'histoire et de l'anthropologie."
+  source: biehl-1989
+
+- from: john-dryzek
+  to: chantal-mouffe
+  type: critiqued
+  note:
+    en: "Dryzek agrees with Mouffe that enemies must become adversaries, but doubts that clashing identities will get them there."
+    fr: "Dryzek admet avec Mouffe qu'il faut changer l'ennemi en adversaire, mais doute que le choc des identités y suffise."
+  source: dryzek-2005
+
+- from: andrew-dobson
+  to: arne-naess
+  type: critiqued
+  note:
+    en: "Dobson doubts that caring for nature takes a mountain retreat like Næss's. Most people, he says, need less exposure to it."
+    fr: "Dobson doute qu'il faille s'isoler en montagne comme Næss pour se soucier de la nature. Il en faut moins, dit-il, à la plupart des gens."
+  source: dobson-2010
+
+- from: andrew-dobson
+  to: robyn-eckersley
+  type: dialogue
+  note:
+    en: "Dobson and Eckersley edit a book together in 2006 that asks what ecology does to justice, democracy and other familiar ideas."
+    fr: "Dobson et Eckersley dirigent ensemble, en 2006, un livre sur ce que l'écologie fait à la justice, à la démocratie et à d'autres idées familières."
+  source: dobson-2006
+
+- from: hans-jonas
+  to: dominique-bourg
+  type: influenced
+  note:
+    en: "Bourg takes up Jonas's heuristics of fear, a controlled fear that leads to reasoning, and adds that the danger has come sooner than Jonas thought."
+    fr: "Bourg reprend l'heuristique de la peur de Jonas, une peur maîtrisée qui mène à la raison, et note que le danger arrive plus tôt que prévu."
+  source: bourg-2020
+
+- from: dominique-bourg
+  to: hans-jonas
+  type: critiqued
+  note:
+    en: "Bourg rejects Jonas's council of wise men ruling in secret. Cut off from the people, he says, it would breed violence."
+    fr: "Bourg écarte le conseil de sages imaginé par Jonas. Coupé du peuple et gouvernant en secret, il engendrerait selon lui la violence."
+  source: bourg-2014
+
+- from: jean-baptiste-fressoz
+  to: bruno-latour
+  type: critiqued
+  note:
+    en: "Fressoz faults Latour's sociology of innovation for leaving economics and material constraints in the background."
+    fr: "Fressoz reproche à la sociologie de l'innovation de Latour de reléguer au second plan l'économie et les contraintes matérielles."
+  source: fressoz-2024
+
+- from: jean-baptiste-fressoz
+  to: andreas-malm
+  type: critiqued
+  note:
+    en: "In Sans transition, Fressoz argues against Malm's political history of fossil energy, and shows how much timber coal mining consumed."
+    fr: "Dans Sans transition, Fressoz polémique avec l'histoire politique des énergies fossiles de Malm et rappelle tout le bois qu'exige le charbon."
+  source: fressoz-2024
+
+- from: pierre-charbonnier
+  to: jean-baptiste-fressoz
+  type: critiqued
+  note:
+    en: "Charbonnier praises Fressoz's history of energy, but objects that he treats every analysis unlike his own as a mistake."
+    fr: "Charbonnier salue l'histoire de l'énergie de Fressoz, mais lui reproche de traiter en erreurs les analyses différentes de la sienne."
+  source: charbonnier-2024
+
+- from: achille-mbembe
+  to: felwine-sarr
+  type: dialogue
+  note:
+    en: "Mbembe and Sarr found the Ateliers de la pensée in Dakar in 2016 and edit together the book that comes out of them."
+    fr: "Mbembe et Sarr fondent les Ateliers de la pensée à Dakar en 2016 et dirigent ensemble le livre qui en est issu."
+  source: mbembe-2017
+
+- from: aime-cesaire
+  to: achille-mbembe
+  type: influenced
+  note:
+    en: "Mbembe starts from Césaire to think about Blackness and personhood in Africa, then parts ways with Négritude."
+    fr: "Mbembe part de Césaire pour penser la condition noire et la personne en Afrique, puis prend ses distances avec la négritude."
+  source: timcke-2024
+
+- from: lewis-mumford
+  to: murray-bookchin
+  type: influenced
+  note:
+    en: "Bookchin's first writings on the ecology of cities, in the 1960s, draw on Mumford's critique of the modern metropolis."
+    fr: "Les premiers écrits de Bookchin sur l'écologie des villes, dans les années 1960, puisent dans la critique urbaine de Mumford."
+  source: biehl-2011
+
+- from: cornelius-castoriadis
+  to: giorgos-kallis
+  type: influenced
+  note:
+    en: "Kallis takes from Castoriadis the idea that a free society chooses its own limits, and makes it the heart of his case against scarcity."
+    fr: "Kallis reprend à Castoriadis l'idée qu'une société libre choisit ses propres limites, et l'oppose au discours de la rareté."
+  source: kallis-2019
+
+- from: vinciane-despret
+  to: baptiste-morizot
+  type: dialogue
+  note:
+    en: "Despret writes the preface to Morizot's book on tracking, on ways of thinking from the point of view of an animal."
+    fr: "Despret préface le livre de Morizot sur le pistage, où l'on apprend à penser depuis le point de vue d'un animal."
+  source: morizot-2018
+
 - from: donna-haraway
   to: vinciane-despret
   type: dialogue
-  status: to-verify
   note:
-    en: "Both see knowing animals as a relation that changes both sides."
-    fr: "Toutes deux voient dans la connaissance des animaux une relation où chacun se transforme."
-  source: despret-2012
+    en: "Haraway, Despret and Stengers hold a conversation in 2010 that later appears in a book on Haraway edited by Despret and two colleagues."
+    fr: "Haraway, Despret et Stengers s'entretiennent en 2010, et leur échange paraît ensuite dans un livre sur Haraway que Despret dirige avec deux collègues."
+  source: despret-2019
+
 - from: elisabeth-de-fontenay
   to: peter-singer
   type: critiqued
-  status: to-verify
   note:
-    en: "De Fontenay refuses to reduce the animal question to a utilitarian sum of suffering."
-    fr: "De Fontenay refuse de réduire la question animale à une somme utilitariste de souffrances."
-  source: fontenay-1998
+    en: "Fontenay dismisses Singer's utilitarianism as a sum of quantities and finds his comparison of disabled humans with animals inhuman."
+    fr: "Fontenay réduit l'utilitarisme de Singer à un calcul de quantités et juge inhumaine sa comparaison entre des humains handicapés et des animaux."
+  source: fontenay-2008
+
+- from: leonardo-boff
+  to: pope-francis
+  type: influenced
+  note:
+    en: "Laudato si' never separates the cry of the earth from the cry of the poor, and Löwy traces this pairing to Boff's theology."
+    fr: "Laudato si' ne sépare jamais la clameur de la Terre de celle des pauvres, et Löwy fait remonter ce couple à la théologie de Boff."
+  source: lowy-2016
+
+- from: serge-latouche
+  to: alain-de-benoist
+  type: influenced
+  note:
+    en: "De Benoist credits Latouche with showing that development carries colonisation on by other means."
+    fr: "De Benoist reprend à Latouche l'idée que le développement poursuit la colonisation par d'autres moyens."
+  source: debenoist-2007
+
+- from: ronald-coase
+  to: terry-anderson
+  type: influenced
+  note:
+    en: "Anderson proposes to look at natural resources through Coase's glasses, as conflicts over property rights and transaction costs."
+    fr: "Anderson propose de regarder les ressources naturelles avec les lunettes de Coase, comme des conflits de droits de propriété et de coûts de transaction."
+  source: anderson-2004
+
+- from: pascal-bruckner
+  to: hans-jonas
+  type: critiqued
+  note:
+    en: "Bruckner objects to Jonas's rule that the worst forecast must be believed, and answers that history also brings good surprises."
+    fr: "Bruckner refuse la règle de Jonas qui veut que l'on croie la pire prévision, et répond que l'histoire réserve aussi de bonnes surprises."
+  source: bruckner-2011
+
+- from: francoise-deaubonne
+  to: carol-j-adams
+  type: influenced
+  note:
+    en: "Adams first hears the word ecofeminism in 1974, when Mary Daly translates passages of d'Eaubonne's new book for her class in Boston."
+    fr: "Adams découvre le mot écoféminisme en 1974 à Boston, quand Mary Daly traduit pour son cours des extraits du nouveau livre de d'Eaubonne."
+  source: adams-2014
+
+- from: carol-j-adams
+  to: peter-singer
+  type: critiqued
+  note:
+    en: "Adams argues that Singer, to be heard in analytic philosophy, leans too hard on the split between reason and emotion and ignores its gender."
+    fr: "Pour Adams, Singer s'appuie trop sur l'opposition entre raison et émotion afin d'être admis en philosophie analytique, et en oublie la part de genre."
+  source: adams-2014
+
+- from: val-plumwood
+  to: carol-j-adams
+  type: critiqued
+  note:
+    en: "Plumwood objects to what she calls Adams's ontological veganism, which treats predation itself as a wrong to be removed."
+    fr: "Plumwood conteste ce qu'elle appelle le véganisme ontologique d'Adams, qui fait de la prédation elle-même un mal à éliminer."
+  source: plumwood-2000
+
+- from: will-kymlicka
+  to: corine-pelluchon
+  type: influenced
+  note:
+    en: "Pelluchon takes up the project of Zoopolis in her manifesto, but sees animals as political subjects and keeps citizenship for humans."
+    fr: "Pelluchon reprend dans son manifeste le projet de Zoopolis, mais voit dans les animaux des sujets politiques et réserve aux humains la citoyenneté."
+  source: pelluchon-2017
+
+- from: arne-naess
+  to: corine-pelluchon
+  type: influenced
+  note:
+    en: "Pelluchon credits Naess and deep ecology with raising the ecological question at the level of being, but finds their politics unfinished."
+    fr: "Pelluchon reconnaît à Naess et à l'écologie profonde d'avoir posé la question écologique au niveau de l'être, sans en tirer toute la politique."
+  source: pelluchon-2011
+
+- from: elisabeth-de-fontenay
+  to: florence-burgat
+  type: influenced
+  note:
+    en: "Fontenay says philosophers have talked too much about animals and thought too little, and Burgat makes that diagnosis her starting point."
+    fr: "Fontenay reproche aux philosophes d'avoir trop parlé de l'animal sans le penser, et Burgat fait de ce diagnostic son point de départ."
+  source: gaille-2009
+
+- from: isabelle-stengers
+  to: vinciane-despret
+  type: dialogue
+  note:
+    en: "Stengers and Despret write Women Who Make a Fuss together and ask other women scholars what women do to thought."
+    fr: "Stengers et Despret écrivent ensemble Les Faiseuses d'histoires et demandent à d'autres chercheuses ce que les femmes font à la pensée."
+  source: despret-2011
+
+- from: murray-bookchin
+  to: edward-o-wilson
+  type: critiqued
+  note:
+    en: "Bookchin reads Wilson's Sociobiology as a manifesto that puts hierarchy and aggression in the genes and makes them look inevitable."
+    fr: "Bookchin lit la Sociobiologie de Wilson comme un manifeste qui inscrit la hiérarchie et l'agression dans les gènes et les fait croire inévitables."
+  source: bookchin-1983
+
+- from: wendell-berry
+  to: edward-o-wilson
+  type: critiqued
+  note:
+    en: "Berry answers Wilson's Consilience with a whole book, objecting that it turns science into a religion and life into a machine."
+    fr: "Berry répond à Consilience de Wilson par un livre entier, où il lui reproche de faire de la science une religion et de la vie une machine."
+  source: berry-2000
+
+- from: james-lovelock
+  to: leonardo-boff
+  type: influenced
+  note:
+    en: "Boff says that Lovelock helped him see the Earth itself as a living organism, and his book calls it Gaia, a living superorganism."
+    fr: "Boff dit que Lovelock l'a aidé à voir la Terre elle-même comme un organisme vivant, et son livre l'appelle Gaïa, un superorganisme vivant."
+  source: boff-1995
+
+- from: timothy-morton
+  to: arne-naess
+  type: critiqued
+  note:
+    en: "Morton attacks Naess's deep ecology for seeing humans as a viral blip, and calls it laissez-faire capitalism in disguise."
+    fr: "Morton reproche à l'écologie profonde de Naess de voir dans l'humain un accident viral, et y dénonce un capitalisme du laissez-faire déguisé."
+  source: morton-2010
+
+- from: timothy-morton
+  to: amitav-ghosh
+  type: influenced
+  note:
+    en: "Ghosh borrows Morton's word hyperobjects to say how closely the weather now sticks to our lives."
+    fr: "Ghosh emprunte à Morton le mot hyperobjets pour dire à quel point la météo colle désormais à nos vies."
+  source: ghosh-2016
+
+- from: andreas-malm
+  to: timothy-morton
+  type: critiqued
+  note:
+    en: "Malm attacks Morton, among others, for endorsing the idea that nature has come to an end."
+    fr: "Malm s'en prend à Morton, entre autres, parce qu'il adhère à l'idée que la nature a pris fin."
+  source: malm-2018
+
+- from: roger-scruton
+  to: peter-singer
+  type: critiqued
+  note:
+    en: "Scruton finds hardly any philosophical argument in Singer and rejects a utilitarianism that weighs the pain of all living things alike."
+    fr: "Scruton ne trouve presque aucun argument philosophique chez Singer et rejette un utilitarisme qui donne le même poids à la douleur de tous les vivants."
+  source: scruton-2000
+
+- from: roger-scruton
+  to: tom-regan
+  type: critiqued
+  note:
+    en: "Against Regan, Scruton holds that rights belong only to beings able to claim them, grant them to others and take on duties."
+    fr: "Contre Regan, Scruton soutient que seuls ont des droits les êtres capables de les revendiquer, de les accorder à autrui et d'assumer des devoirs."
+  source: scruton-1996
+
+- from: elinor-ostrom
+  to: roger-scruton
+  type: influenced
+  note:
+    en: "Scruton cites Ostrom's research to argue that commons last through property rights and markets, and distrusts solutions from above."
+    fr: "Scruton invoque les recherches d'Ostrom pour soutenir que les communs durent grâce à la propriété et aux marchés, et se méfie des solutions d'en haut."
+  source: scruton-2011
+
+- from: ernst-friedrich-schumacher
+  to: edward-goldsmith
+  type: influenced
+  note:
+    en: "In The Way, Goldsmith sets out to extend Schumacher's Buddhist economics, with its right livelihood and its middle way."
+    fr: "Dans The Way, Goldsmith veut prolonger l'économie bouddhiste de Schumacher, avec ses moyens d'existence justes et sa voie du milieu."
+  source: goldsmith-1992
+
+- from: edward-goldsmith
+  to: james-lovelock
+  type: dialogue
+  note:
+    en: "Goldsmith and Peter Bunyard invite Lovelock to a symposium on Gaia in Cornwall and publish the proceedings."
+    fr: "Goldsmith et Peter Bunyard invitent Lovelock à un colloque sur Gaïa en Cornouailles et en publient les actes."
+  source: goldsmith-1988
+
+- from: edward-goldsmith
+  to: alain-de-benoist
+  type: influenced
+  note:
+    en: "From 1994 Goldsmith's radical and conservative ecology marks the French New Right, whose main thinker is de Benoist."
+    fr: "À partir de 1994, l'écologie radicale et conservatrice de Goldsmith marque la Nouvelle Droite, dont de Benoist est le principal penseur."
+  source: francois-2024
+
+- from: alain-de-benoist
+  to: luc-ferry
+  type: critiqued
+  note:
+    en: "De Benoist says that Ferry misreads Jonas, who only asks humanity to extend its responsibility beyond itself."
+    fr: "De Benoist reproche à Ferry de mal lire Jonas, qui demande seulement à l'humanité d'étendre sa responsabilité au-delà d'elle-même."
+  source: debenoist-2007
+
+- from: pope-francis
+  to: bruno-latour
+  type: influenced
+  note:
+    en: "Latour praises Laudato si' for tying ecology to injustice, and writes that the pope puts him back on the right path."
+    fr: "Latour salue dans Laudato si' le lien entre écologie et injustice, et écrit que le pape le remet sur le bon chemin."
+  source: latour-2016
+
+- from: pope-francis
+  to: amitav-ghosh
+  type: influenced
+  note:
+    en: "Ghosh ends The Great Derangement by setting Laudato si' beside the Paris Agreement, and finds the pope clearer on justice."
+    fr: "Ghosh termine Le Grand Dérangement en comparant Laudato si' à l'Accord de Paris, et trouve le pape plus clair sur la justice."
+  source: ghosh-2016
+
+- from: terry-anderson
+  to: arthur-cecil-pigou
+  type: critiqued
+  note:
+    en: "Anderson wants economists to drop Pigou's externalities, which already assume who holds the rights, and to study transaction costs."
+    fr: "Anderson veut que les économistes abandonnent les externalités de Pigou, qui supposent des droits déjà attribués, et étudient les coûts de transaction."
+  source: anderson-2004
+
+- from: pascal-bruckner
+  to: yves-cochet
+  type: critiqued
+  note:
+    en: "Bruckner quotes Cochet's proposal of a womb strike as a sample of an apocalyptic ecology that wants fewer humans."
+    fr: "Bruckner cite la grève des ventres proposée par Cochet comme exemple d'une écologie apocalyptique qui voudrait moins d'humains."
+  source: bruckner-2012
+
+- from: joan-martinez-alier
+  to: maristella-svampa
+  type: influenced
+  note:
+    en: "Svampa takes from Martínez-Alier the idea of languages of valuation to read the conflicts over mining, soy and oil in Latin America."
+    fr: "Svampa reprend à Martínez-Alier l'idée de langages de valorisation pour lire les conflits autour des mines, du soja et du pétrole en Amérique latine."
+  source: svampa-2013
+
+- from: enrique-leff
+  to: maristella-svampa
+  type: influenced
+  note:
+    en: "Svampa takes up Leff's account of how indigenous and peasant struggles turned environmental and gave rise to a Latin American ecological thought."
+    fr: "Svampa reprend à Leff l'idée d'une écologisation des luttes indigènes et paysannes, d'où naît une pensée environnementale latino-américaine."
+  source: svampa-2013
+
+- from: berta-caceres
+  to: maristella-svampa
+  type: influenced
+  note:
+    en: "Svampa ends her study of ecoterritorial feminisms on a sentence by Cáceres, the river told me so, in which she reads another relation to nature."
+    fr: "Svampa conclut son étude des féminismes écoterritoriaux sur une phrase de Cáceres, « la rivière me l'a dit », où elle lit une autre relation à la nature."
+  source: svampa-2021
+
+- from: eduardo-gudynas
+  to: alberto-acosta
+  type: dialogue
+  note:
+    en: "Gudynas and Acosta sign together a critique of development that takes buen vivir, drawn from Andean peoples, as its alternative."
+    fr: "Gudynas et Acosta cosignent une critique du développement qui prend pour alternative le buen vivir, venu des peuples andins."
+  source: gudynas-2011
+
+- from: arturo-escobar
+  to: eduardo-gudynas
+  type: influenced
+  note:
+    en: "Gudynas takes from Escobar the difference between alternative developments and alternatives to development, and counts buen vivir among the latter."
+    fr: "Gudynas reprend à Escobar la distinction entre développements alternatifs et alternatives au développement, et range le buen vivir parmi ces dernières."
+  source: gudynas-2011b
+
+- from: joan-martinez-alier
+  to: enrique-leff
+  type: influenced
+  note:
+    en: "Leff takes from Martínez-Alier the notion of ecological distribution, the unequal sharing of environmental goods and harms, to link economics and politics."
+    fr: "Leff emprunte à Martínez-Alier la notion de distribution écologique, le partage inégal des biens et des nuisances, pour relier économie et politique."
+  source: leff-2003
+
+- from: enrique-leff
+  to: murray-bookchin
+  type: critiqued
+  note:
+    en: "Leff wants a political ecology that leaves Bookchin's dialectical naturalism behind and starts from meaning, language and power."
+    fr: "Leff veut une écologie politique qui dépasse le naturalisme dialectique de Bookchin et parte du sens, du langage et du pouvoir."
+  source: leff-2003
+
+- from: chico-mendes
+  to: joan-martinez-alier
+  type: influenced
+  note:
+    en: "Martínez-Alier writes that few people in rich countries had noticed an environmentalism of the poor before the murder of Chico Mendes in 1988."
+    fr: "Martínez-Alier écrit que peu de gens, dans les pays riches, avaient remarqué l'écologisme des pauvres avant l'assassinat de Chico Mendes en 1988."
+  source: martinez-alier-2010
+
+- from: ailton-krenak
+  to: chico-mendes
+  type: dialogue
+  note:
+    en: "Krenak and Mendes start together the Alliance of Forest Peoples, which joins rubber tappers and indigenous communities of the Amazon."
+    fr: "Krenak et Mendes lancent ensemble l'Alliance des peuples de la forêt, qui réunit seringueiros et communautés indigènes d'Amazonie."
+  source: moreira-2022
+
+- from: davi-kopenawa
+  to: ailton-krenak
+  type: influenced
+  note:
+    en: "Krenak repeats Kopenawa's warning that the world takes everything for merchandise, and praises the force of The Falling Sky."
+    fr: "Krenak reprend l'avertissement de Kopenawa sur un monde qui prend tout pour de la marchandise, et salue la force de La Chute du ciel."
+  source: krenak-2019
+
+- from: eduardo-viveiros-de-castro
+  to: ailton-krenak
+  type: dialogue
+  note:
+    en: "Krenak explains Amazonian perspectivism through his friend Viveiros de Castro, who writes the afterword to the 2020 edition of his book."
+    fr: "Krenak présente le perspectivisme amazonien à travers son ami Viveiros de Castro, qui signe la postface de l'édition de 2020 de son livre."
+  source: krenak-2019
+
+- from: davi-kopenawa
+  to: eduardo-viveiros-de-castro
+  type: influenced
+  note:
+    en: "A narrative by Kopenawa on the xapiripë, the spirits Yanomami shamans deal with, is the central inspiration of an essay by Viveiros de Castro."
+    fr: "Un récit de Kopenawa sur les xapiripë, les esprits que fréquentent les chamanes yanomami, inspire un essai de Viveiros de Castro."
+  source: viveiros-2006
+
+- from: rene-dumont
+  to: thomas-sankara
+  type: influenced
+  note:
+    en: "Invited by Sankara in 1984, Dumont gives him a blunt report on the country, and later sees it reflected in the three struggles for the environment."
+    fr: "Invité par Sankara en 1984, Dumont lui remet un rapport sans complaisance et en reconnaît la trace dans les trois luttes pour l'environnement."
+  source: dumont-1991
+
+- from: karl-marx
+  to: thomas-sankara
+  type: influenced
+  note:
+    en: "In Paris in 1986, Sankara calls on Marx to say that people think differently in a cottage and in a palace, and makes the defence of forests a struggle against imperialism."
+    fr: "À Paris en 1986, Sankara invoque Marx pour dire qu'on ne pense pas de même dans une chaumière et dans un palais, et fait de la défense des forêts une lutte contre l'impérialisme."
+  source: sankara-1986
+
+- from: ken-saro-wiwa
+  to: nnimmo-bassey
+  type: influenced
+  note:
+    en: "Bassey says that Saro-Wiwa shaped his life and his growth as an advocate of environmental justice, and challenged him as a young writer."
+    fr: "Bassey dit que Saro-Wiwa a marqué sa vie et sa formation de défenseur de la justice environnementale, et l'a bousculé comme jeune écrivain."
+  source: bassey-2013
+
+- from: ken-saro-wiwa
+  to: joan-martinez-alier
+  type: influenced
+  note:
+    en: "For Martínez-Alier, Saro-Wiwa's death in 1995, in the conflict with Shell, brings African struggles into the environmentalism of the poor."
+    fr: "Pour Martínez-Alier, la mort de Saro-Wiwa en 1995, dans le conflit avec Shell, fait entrer les luttes africaines dans l'écologisme populaire."
+  source: martinez-alier-2010
+
+- from: nnimmo-bassey
+  to: naomi-klein
+  type: influenced
+  note:
+    en: "In This Changes Everything, Klein names Bassey among the critical thinkers whose work was particularly important to her education."
+    fr: "Dans Tout peut changer, Klein cite Bassey parmi les penseurs critiques dont le travail a particulièrement compté dans sa formation."
+  source: klein-2014
+
+- from: cornelius-castoriadis
+  to: felwine-sarr
+  type: influenced
+  note:
+    en: "Sarr quotes Castoriadis, alongside African philosophers such as Mudimbe and Wiredu, in his essay on the future Africa can give itself."
+    fr: "Sarr cite Castoriadis, aux côtés de philosophes africains comme Mudimbe et Wiredu, dans son essai sur l'avenir que l'Afrique peut se donner."
+  source: sarr-2016
+
+- from: laura-pulido
+  to: robert-bullard
+  type: critiqued
+  note:
+    en: "Pulido faults Bullard for calling it irrelevant whether the dump or the neighbourhood came first, since the answer shows how racism is being defined."
+    fr: "Pulido reproche à Bullard de juger secondaire qui, du quartier ou de la décharge, est venu d'abord, car la réponse révèle une définition du racisme."
+  source: pulido-1996
+
+- from: naomi-klein
+  to: laura-pulido
+  type: influenced
+  note:
+    en: "Pulido opens her essay on racism and the Anthropocene with Klein's words on sacrifice zones, and draws on her account of the Copenhagen summit."
+    fr: "Pulido ouvre son essai sur le racisme et l'Anthropocène par les mots de Klein sur les zones sacrifiées, et reprend son récit du sommet de Copenhague."
+  source: pulido-2018
+
+- from: fatima-ouassak
+  to: malcom-ferdinand
+  type: dialogue
+  note:
+    en: "Ferdinand writes in Terres et liberté, the anti-racist manifesto for an ecology of liberation that Ouassak directs in 2025."
+    fr: "Ferdinand écrit dans Terres et liberté, le manifeste antiraciste pour une écologie de la libération que dirige Ouassak en 2025."
+  source: ouassak-2025
+
+- from: fatima-ouassak
+  to: arturo-escobar
+  type: dialogue
+  note:
+    en: "Escobar joins the authors Ouassak gathers for Terres et liberté, a manifesto that ties ecology to the fight against racism."
+    fr: "Escobar rejoint les auteurs que Ouassak réunit pour Terres et liberté, un manifeste qui lie l'écologie à la lutte contre le racisme."
+  source: ouassak-2025
+
+- from: davi-kopenawa
+  to: amitav-ghosh
+  type: influenced
+  note:
+    en: "Ghosh takes Kopenawa and The Falling Sky as his example of a thought that treats the Earth as a living, sentient being."
+    fr: "Ghosh prend Kopenawa et La Chute du ciel pour exemple d'une pensée qui tient la Terre pour un être vivant et sensible."
+  source: ghosh-2021
+
+- from: robin-wall-kimmerer
+  to: amitav-ghosh
+  type: influenced
+  note:
+    en: "Ghosh lists Braiding Sweetgrass among the books behind The Nutmeg's Curse, for the way it joins modern science and indigenous knowledge."
+    fr: "Ghosh range Tresser les herbes sacrées parmi les livres qui ont nourri The Nutmeg's Curse, pour son alliance de science et de savoirs autochtones."
+  source: ghosh-2021
+
+- from: bruno-latour
+  to: amitav-ghosh
+  type: influenced
+  note:
+    en: "Ghosh uses Latour's idea of modernity as a partition of nature and culture to explain why serious fiction leaves climate change out."
+    fr: "Ghosh reprend à Latour l'idée d'une modernité qui sépare nature et culture pour expliquer que le roman sérieux laisse le climat de côté."
+  source: ghosh-2016
+
+- from: robin-wall-kimmerer
+  to: garrett-hardin
+  type: critiqued
+  note:
+    en: "Kimmerer rejects the selfish human nature that Hardin's tragedy of the commons assumes, and answers it with a gift economy."
+    fr: "Kimmerer récuse la nature humaine égoïste que suppose la tragédie des communs de Hardin et lui répond par une économie du don."
+  source: kimmerer-2024
+
+- from: elinor-ostrom
+  to: robin-wall-kimmerer
+  type: influenced
+  note:
+    en: "Kimmerer relies on Ostrom's research into communities that manage land together to answer the tragedy of the commons."
+    fr: "Kimmerer s'appuie sur les recherches d'Ostrom, consacrées aux communautés qui gèrent la terre ensemble, pour répondre à la tragédie des communs."
+  source: kimmerer-2024
+
+- from: chantal-mouffe
+  to: erik-swyngedouw
+  type: influenced
+  note:
+    en: "Swyngedouw applies to climate politics the post-political condition described by Mouffe, Rancière and Žižek, where consensus replaces dispute."
+    fr: "Swyngedouw applique à la politique du climat la condition post-politique décrite par Mouffe, Rancière et Žižek, où le consensus remplace le conflit."
+  source: swyngedouw-2010
+
+- from: bruno-latour
+  to: erik-swyngedouw
+  type: influenced
+  note:
+    en: "Swyngedouw borrows Latour's matters of fact and matters of concern to show what the consensus on climate science cuts short."
+    fr: "Swyngedouw emprunte à Latour l'écart entre faits indiscutables et faits disputés pour montrer ce que court-circuite le consensus sur le climat."
+  source: swyngedouw-2010
+
+- from: robyn-eckersley
+  to: murray-bookchin
+  type: dialogue
+  note:
+    en: "Eckersley questions Bookchin's idea that humanity should help direct evolution, and he answers in 1990 that she has misread him."
+    fr: "Eckersley conteste l'idée de Bookchin selon laquelle l'humanité devrait orienter l'évolution, et il lui répond en 1990 qu'elle l'a mal lu."
+  source: bookchin-1990
+
+- from: robyn-eckersley
+  to: john-dryzek
+  type: dialogue
+  note:
+    en: "Dryzek, with Christian Hunold, writes on how states include or exclude green movements for the volume Eckersley edits with John Barry in 2005."
+    fr: "Dryzek, avec Christian Hunold, écrit sur la place que les États font aux mouvements écologistes pour le volume qu'Eckersley dirige avec John Barry en 2005."
+  source: eckersley-2005
+
+- from: richard-heinberg
+  to: rob-hopkins
+  type: influenced
+  note:
+    en: "Hopkins says The Party's Over inspired his last year of teaching in Kinsale, and that Powerdown then marked the Transition movement."
+    fr: "Hopkins raconte que The Party's Over inspire sa dernière année d'enseignement à Kinsale, puis que Powerdown marque le mouvement de la Transition."
+  source: hopkins-2026
+
+- from: m-king-hubbert
+  to: ugo-bardi
+  type: influenced
+  note:
+    en: "Bardi defends Hubbert's bell curve against the charge of being arbitrary, and rebuilds it from a simple model tested on oil and whaling."
+    fr: "Bardi défend la courbe en cloche de Hubbert, que d'autres jugent arbitraire, et la retrouve avec un modèle simple testé sur le pétrole et la baleine."
+  source: bardi-2009
+
+- from: joseph-tainter
+  to: jared-diamond
+  type: critiqued
+  note:
+    en: "In a review essay, Tainter disputes Diamond's Easter Island, where he holds sheep and goats to be likelier culprits than men with axes."
+    fr: "Dans un essai critique, Tainter conteste l'île de Pâques de Diamond, où moutons et chèvres lui semblent plus coupables que les hommes et leurs haches."
+  source: tainter-2008
+
+- from: jared-diamond
+  to: joseph-tainter
+  type: critiqued
+  note:
+    en: "Diamond faults Tainter for playing down the environment, above all the exhaustion of resources, in the collapses of the past."
+    fr: "Diamond reproche à Tainter de sous-estimer le rôle de l'environnement, et d'abord l'épuisement des ressources, dans les effondrements passés."
+  source: diamond-2005
+
+- from: joseph-tainter
+  to: yves-cochet
+  type: influenced
+  note:
+    en: "Cochet takes from Tainter the idea that complexity pays less and less, and applies it to today's globalised society."
+    fr: "Cochet reprend à Tainter l'idée d'une complexité qui rapporte de moins en moins, et l'applique à la société mondialisée d'aujourd'hui."
+  source: cochet-2011
+
+- from: m-king-hubbert
+  to: yves-cochet
+  type: influenced
+  note:
+    en: "Cochet rests his warning of a lasting oil shock on Hubbert, who in 1956 foresaw the American peak of 1970."
+    fr: "Cochet fonde son annonce d'un choc pétrolier durable sur Hubbert, qui prévoit dès 1956 le pic américain de 1970."
+  source: cochet-2004
+
+- from: yves-cochet
+  to: pablo-servigne
+  type: dialogue
+  note:
+    en: "Cochet, who chairs the Institut Momentum, writes the afterword to the book in which Servigne and Stevens launch collapsology."
+    fr: "Cochet, président de l'Institut Momentum, signe la postface du livre où Servigne et Stevens lancent la collapsologie."
+  source: servigne-2015
+
+- from: jem-bendell
+  to: pablo-servigne
+  type: dialogue
+  note:
+    en: "Bendell writes the foreword to the English edition of Servigne and Stevens, and admits he had not known that such a field of research existed."
+    fr: "Bendell signe l'avant-propos de l'édition anglaise de Servigne et Stevens, et avoue qu'il ignorait l'existence d'un tel champ de recherche."
+  source: bendell-2020
+
+- from: francois-partant
+  to: serge-latouche
+  type: influenced
+  note:
+    en: "Latouche recalls joining a small international of critics of development that worked in the wake of Illich, Ellul and Partant."
+    fr: "Latouche raconte avoir rejoint une petite internationale de critiques du développement, dans le sillage d'Illich, d'Ellul et de Partant."
+  source: bayon-2012
+
+- from: serge-latouche
+  to: carlos-taibo
+  type: influenced
+  note:
+    en: "Taibo quotes Latouche throughout his case for degrowth, down to the image of an economy that must keep running to stay upright."
+    fr: "Taibo cite Latouche tout au long de son plaidoyer pour la décroissance, jusqu'à l'image d'une économie condamnée à courir pour tenir debout."
+  source: taibo-2010
+
+- from: ramon-fernandez-duran
+  to: carlos-taibo
+  type: influenced
+  note:
+    en: "Taibo calls the second volume of En la espiral de la energía a splendid work on collapse, and writes a shorter one for those it may put off."
+    fr: "Taibo juge splendide le second volume d'En la espiral de la energía, mais trop complexe, et écrit sur l'effondrement un livre plus accessible."
+  source: taibo-2016
+
+- from: joseph-tainter
+  to: ramon-fernandez-duran
+  type: influenced
+  note:
+    en: "Fernández Durán borrows from Tainter the law of diminishing returns, by which complex societies cost ever more to hold together."
+    fr: "Fernández Durán reprend à Tainter la loi des rendements décroissants, qui rend les sociétés complexes toujours plus coûteuses à maintenir."
+  source: fernandez-duran-2011
+
+- from: richard-heinberg
+  to: ramon-fernandez-duran
+  type: influenced
+  note:
+    en: "Fernández Durán relies on Heinberg's figures for the peak of coal, and so for the moment when industrial society runs short of energy."
+    fr: "Fernández Durán s'appuie sur les chiffres de Heinberg pour dater le pic du charbon, et donc le moment où l'énergie manque à la société industrielle."
+  source: fernandez-duran-2011
+
+- from: gunther-anders
+  to: hans-jonas
+  type: influenced
+  note:
+    en: "Friends since Husserl's seminar in Freiburg. Before his essays of 1974, Jonas writes to Anders to apologise for coming too close to his arguments."
+    fr: "Amis depuis le séminaire de Husserl à Fribourg. Avant ses essais de 1974, Jonas écrit à Anders pour s'excuser d'être trop proche de ses arguments."
+  source: grelz-2025
+
+- from: luc-ferry
+  to: hans-jonas
+  type: critiqued
+  note:
+    en: "Ferry accuses Jonas of replacing the human who makes the law with one who merely reads and shelters the norms of nature."
+    fr: "Ferry reproche à Jonas de remplacer l'humain auteur de ses lois par un être qui se borne à déchiffrer et à abriter les normes de la nature."
+  source: ferry-1992
+
+- from: kenneth-boulding
+  to: nicholas-georgescu-roegen
+  type: dialogue
+  note:
+    en: "Each criticises the other in print, over production and over entropy, yet with Herman Daly they plan a society of heretics that never finds its name."
+    fr: "Chacun critique l'autre par écrit, sur la production et sur l'entropie, mais ils projettent avec Herman Daly une société d'hérétiques restée sans nom."
+  source: spash-2013
+
+- from: lynn-white
+  to: baird-callicott
+  type: influenced
+  note:
+    en: "Callicott finds White's reading of the Bible cavalier but keeps his premise, that we must change what we think of nature to change what we do."
+    fr: "Callicott juge cavalière sa lecture de la Bible mais garde sa prémisse, qu'il faut changer nos idées sur la nature pour changer nos actes."
+  source: callicott-2000
+
+- from: christopher-stone
+  to: alberto-acosta
+  type: influenced
+  note:
+    en: "Acosta calls Stone's essay a classic among the arguments for the rights of nature, though unknown to those who debated Ecuador's constitution."
+    fr: "Acosta tient l'essai de Stone pour un classique des droits de la nature, resté inconnu du débat constituant en Équateur."
+  source: acosta-2017
+
+- from: garrett-hardin
+  to: christopher-stone
+  type: dialogue
+  note:
+    en: "Hardin writes the foreword when Stone's law review article becomes a book in 1974, and tells there how it came to be published."
+    fr: "Hardin signe l'avant-propos quand l'article de Stone devient un livre, en 1974, et y raconte comment il a été publié."
+  source: stone-1974
+
+- from: mohandas-gandhi
+  to: ernst-friedrich-schumacher
+  type: influenced
+  note:
+    en: "Reading Gandhi and his followers helps turn Schumacher, economist at the National Coal Board, into a critic of heavy technology."
+    fr: "La lecture de Gandhi et de ses disciples contribue à faire de Schumacher, économiste des charbonnages britanniques, un critique des techniques lourdes."
+  source: leonard-2022
+
+- from: ernst-friedrich-schumacher
+  to: kate-raworth
+  type: influenced
+  note:
+    en: "Raworth counts Schumacher among the thinkers who put humanity back at the heart of economics, and whose ideas are kept away from economics students."
+    fr: "Raworth range Schumacher parmi ceux qui remettent l'humain au cœur de l'économie, et que l'on tient à l'écart des étudiants."
+  source: raworth-2017
+
+- from: sergei-podolinsky
+  to: vladimir-vernadsky
+  type: influenced
+  note:
+    en: "Vernadsky praises Podolinsky for describing the human economy as a flow of energy, an idea that Engels had sharply criticised."
+    fr: "Vernadsky salue Podolinsky pour avoir décrit l'économie humaine comme un flux d'énergie, idée qu'Engels avait vivement critiquée."
+  source: martinez-alier-2026
+
+- from: peter-kropotkin
+  to: jean-jacques-rousseau
+  type: critiqued
+  note:
+    en: "Kropotkin rejects Rousseau's nature, all love and peace, just as he rejects the field of slaughter that Huxley sees in it."
+    fr: "Kropotkine récuse la nature de Rousseau, toute d'amour et de paix, comme il récuse le champ de carnage qu'y voit Huxley."
+  source: kropotkin-1902
+
+- from: jean-jacques-rousseau
+  to: murray-bookchin
+  type: influenced
+  note:
+    en: "Bookchin quotes The Social Contract to separate a mere delegate from a representative, and direct democracy from the handing over of power."
+    fr: "Bookchin cite le Contrat social pour séparer le simple délégué du représentant, et la démocratie directe de l'abandon du pouvoir."
+  source: bookchin-1982

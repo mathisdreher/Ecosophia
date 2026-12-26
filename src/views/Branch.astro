@@ -6,13 +6,14 @@ import AuthorLeaf from '../components/AuthorLeaf.astro';
 import LinkRows from '../components/LinkRows.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
-import { L } from '../lib/text.mjs';
-import { loadCorpus } from '../lib/corpus.mjs';
+import { L, titleHtml, typo, yearLabel } from '../lib/text.mjs';
+import { loadCorpus, readingFor } from '../lib/corpus.mjs';
 
 const { lang, id } = Astro.props;
 const { t } = useUi(lang);
 const c = loadCorpus();
 const b = c.branchById[id];
+const reading = readingFor(id);
 const members = new Set(b.authors.map((a) => a.id));
 const touching = c.sourcedLinks.filter((l) => members.has(l.from) || members.has(l.to));
 const crossing = touching.filter((l) => !(members.has(l.from) && members.has(l.to)));
@@ -35,6 +36,29 @@ const inside = touching.filter((l) => members.has(l.from) && members.has(l.to));
   </section>
 
   <section class="page-body stack gap-8">
+    {
+      reading.length > 0 && (
+        <div class="stack gap-4">
+          <h2 class="t-heading">{t('branch.start')}</h2>
+          <ol class="reading">
+            {reading.map((r) => {
+              const by = c.authorById[r.work.authorId];
+              const tr = r.work.tr?.[lang];
+              return (
+                <li>
+                  <span class="t-muted">{t(`branch.${r.kind}`)}</span>
+                  <h3><Fragment set:html={titleHtml(r.work, lang)} /></h3>
+                  <p class="by">
+                    <a class="link" href={href(lang, 'author', by.id)}>{by.name}</a>, {yearLabel(r.work)}{tr && ` (${typo(tr, lang)})`}
+                  </p>
+                  <p>{L(r.why, lang)}</p>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      )
+    }
     <div class="stack gap-4">
       <h2 class="t-heading">{t('branch.leaves')}</h2>
       <div class="leaf-grid">{b.authors.map((a) => <AuthorLeaf author={a} lang={lang} />)}</div>
@@ -78,6 +102,27 @@ const inside = touching.filter((l) => members.has(l.from) && members.has(l.to));
 </Base>
 
 <style>
+  .reading {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    gap: var(--space-8) var(--space-12);
+    margin: 0 0 var(--space-8);
+    padding: 0;
+    list-style: none;
+  }
+  .reading li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+  .reading h3 {
+    font: 600 21px/27px var(--font-display);
+    text-wrap: balance;
+  }
+  .reading .by {
+    margin-bottom: var(--space-1);
+    font-size: 15px;
+  }
   .guests {
     line-height: 28px;
   }

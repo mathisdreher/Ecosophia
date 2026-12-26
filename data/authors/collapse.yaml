@@ -10,8 +10,8 @@
   place: {city: {en: Florence, fr: Florence}, country: {en: Italy, fr: Italie}, lat: 43.77, lon: 11.25}
   wikidata: Q3547798
   lede:
-    en: "Italian chemist at Florence, a member of the Club of Rome. He defended The Limits to Growth against its critics and named the Seneca effect, by which a system that grew slowly falls into ruin fast once it exhausts its resources."
-    fr: "Chimiste italien à Florence, membre du Club de Rome. Il défend Les Limites à la croissance contre ses critiques et nomme l'effet Sénèque, par lequel un système qui a grandi lentement tombe vite en ruine quand il épuise ses ressources."
+    en: "Italian chemist, at the University of Florence until 2022, a member of the Club of Rome. He defended The Limits to Growth against its critics and named the Seneca effect, by which a system that grew slowly falls into ruin fast once it exhausts its resources."
+    fr: "Chimiste italien, à l'université de Florence jusqu'en 2022, membre du Club de Rome. Il défend Les Limites à la croissance contre ses critiques et nomme l'effet Sénèque, par lequel un système qui a grandi lentement tombe vite en ruine quand il épuise ses ressources."
   seeds:
     - seed: seneca-effect
       text:
@@ -19,6 +19,7 @@
         fr: "Le déclin est plus raide que la croissance, car un système qui a puisé dans ses stocks les perd plus vite qu'il ne les a constitués."
       source: bardi-2017
   works:
+    - {id: bardi-2009, year: 2009, title: "A Simple Interpretation of Hubbert's Model of Resource Exploitation", kind: article, in: "Energies", issue: "2(3)", key: false}
     - {id: bardi-2011, year: 2011, title: The Limits to Growth Revisited}
     - {id: bardi-2014, year: 2014, title: "Extracted: How the Quest for Mineral Wealth Is Plundering the Planet"}
     - {id: bardi-2017, year: 2017, title: "The Seneca Effect: Why Growth Is Slow but Collapse Is Rapid"}
@@ -29,7 +30,7 @@
   layer: leaf
   branch: collapse
   born: 1949
-  place: {country: {en: United States, fr: États-Unis}}
+  place: {city: {en: "San Francisco, California", fr: "San Francisco (Californie)"}, country: {en: "United States", fr: "États-Unis"}, lat: 37.77, lon: -122.42}
   wikidata: Q3134839
   lede:
     en: "American archaeologist. The Collapse of Complex Societies explains the fall of Rome or the Maya by diminishing returns on complexity. Each new layer of administration solves a problem at a higher cost, until simplification becomes the rational choice."
@@ -42,6 +43,7 @@
       source: tainter-1988
   works:
     - {id: tainter-1988, year: 1988, title: The Collapse of Complex Societies}
+    - {id: tainter-2008, year: 2008, title: "Collapse, Sustainability, and the Environment: How Authors Choose to Fail or Succeed", kind: article, in: "Reviews in Anthropology", issue: "37", key: false}
 
 - id: jared-diamond
   name: Jared Diamond
@@ -90,7 +92,7 @@
   layer: leaf
   branch: collapse
   born: 1968
-  place: {country: {en: United Kingdom, fr: Royaume-Uni}}
+  place: {city: {en: "London", fr: "Londres"}, country: {en: "United Kingdom", fr: "Royaume-Uni"}, lat: 51.49, lon: -0.26}
   wikidata: Q1594109
   lede:
     en: "British permaculture teacher, founder of the Transition Town movement at Totnes. Rather than wait for governments, towns plan their own energy descent and rebuild local food, energy and economy, with resilience as the goal."
@@ -103,13 +105,16 @@
       source: hopkins-2008
   works:
     - {id: hopkins-2008, year: 2008, title: "The Transition Handbook: From Oil Dependency to Local Resilience"}
+    - {id: hopkins-2026, year: 2026, title: "Remembering Richard Heinberg: 'He was a vital inspiration for so much of my life and work'", kind: article, in: "resilience.org", key: false}
 
 - id: jem-bendell
   name: Jem Bendell
   sort: Bendell
   layer: leaf
   branch: collapse
-  place: {city: {en: London, fr: Londres}, country: {en: United Kingdom, fr: Royaume-Uni}, lat: 51.51, lon: -0.13}
+  born: 1972
+  circa: true
+  place: {city: {en: "Portsmouth", fr: "Portsmouth"}, country: {en: "United Kingdom", fr: "Royaume-Uni"}, lat: 50.80, lon: -1.09}
   wikidata: Q63980720
   lede:
     en: "British sustainability scholar. His paper Deep Adaptation, widely read and widely contested, argues that societal collapse driven by climate change is likely, and that the task is to prepare for it with resilience, relinquishment and restoration."
@@ -122,6 +127,7 @@
       source: bendell-2018
   works:
     - {id: bendell-2018, year: 2018, title: "Deep Adaptation: A Map for Navigating Climate Tragedy", kind: article}
+    - {id: bendell-2020, year: 2020, title: "Candles Only Shine Within Darkness"}
 
 - id: yves-cochet
   name: Yves Cochet
@@ -140,6 +146,14 @@
         en: "A politician's duty is to prepare the population for collapse, with rationing and local resilience, rather than to promise growth."
         fr: "Le devoir d'un politique est de préparer la population à l'effondrement, par le rationnement et la résilience locale, plutôt que de promettre la croissance."
       source: cochet-2019
+  quote:
+    text: "Mon hypothèse est que la vitesse de l’effondrement est une fonction de l’intégration, du couplage, de la connectivité."
+    lang: fr
+    source: cochet-2011
+    pages: "6"
+    gloss: {en: "My hypothesis is that the speed of collapse is a function of integration, coupling and connectivity."}
   works:
+    - {id: cochet-2004, year: 2004, title: "Toward the Petro-Apocalypse", kind: article, in: "Le Monde", key: false}
     - {id: cochet-2005, year: 2005, title: Pétrole apocalypse}
+    - {id: cochet-2011, year: 2011, title: "L'effondrement, catabolique ou catastrophique ?", kind: article, in: "Institut Momentum", key: false}
     - {id: cochet-2019, year: 2019, title: "Devant l'effondrement : essai de collapsologie"}

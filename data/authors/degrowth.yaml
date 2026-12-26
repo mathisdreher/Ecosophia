@@ -201,6 +201,11 @@
         en: "Ecology is political because it asks a society to set its own limits instead of receiving them from the economy."
         fr: "L'écologie est politique parce qu'elle demande à une société de se donner ses propres limites au lieu de les recevoir de l'économie."
       source: castoriadis-1981
+  quote:
+    text: "L'écologie est subversive car elle met en question l'imaginaire capitaliste qui domine la planète."
+    lang: fr
+    source: castoriadis-1992
+    gloss: {en: "Ecology is subversive because it calls into question the capitalist imaginary that dominates the planet."}
   works:
     - {id: castoriadis-1975, year: 1975, title: L'Institution imaginaire de la société, tr: {en: "The Imaginary Institution of Society, 1987"}}
     - id: castoriadis-1981
@@ -208,6 +213,7 @@
       title: De l'écologie à l'autonomie
       by: {en: "Castoriadis and Cohn-Bendit", fr: "Castoriadis et Cohn-Bendit"}
       note: {en: with Daniel Cohn-Bendit, fr: avec Daniel Cohn-Bendit}
+    - {id: castoriadis-1992, year: 1992, title: "L'écologie contre les marchands", kind: article, in: "Le Nouvel Observateur", key: false}
 
 - id: francois-partant
   name: François Partant
@@ -260,16 +266,24 @@
   place: {city: {en: Madrid, fr: Madrid}, country: {en: Spain, fr: Espagne}, lat: 40.42, lon: -3.70}
   wikidata: Q3394378
   lede:
-    en: "Spanish political scientist and essayist, professor at the Autonomous University of Madrid, close to the libertarian tradition. He brought degrowth into Spanish debate and later wrote on the possible collapse of industrial society."
-    fr: "Politiste et essayiste espagnol, professeur à l'université autonome de Madrid, proche de la tradition libertaire. Il introduit la décroissance dans le débat espagnol et écrit plus tard sur l'effondrement possible de la société industrielle."
+    en: "Spanish political scientist and essayist, who taught at the Autonomous University of Madrid until 2018, close to the libertarian tradition. He brought degrowth into Spanish debate and later wrote on the possible collapse of industrial society."
+    fr: "Politiste et essayiste espagnol, qui a enseigné à l'université autonome de Madrid jusqu'en 2018, proche de la tradition libertaire. Il introduit la décroissance dans le débat espagnol et écrit plus tard sur l'effondrement possible de la société industrielle."
   seeds:
     - seed: degrowth
       text:
         en: "In the rich countries production and consumption must shrink, and the work freed must go to social and environmental care."
         fr: "Dans les pays riches, production et consommation doivent diminuer, et le travail libéré doit aller au soin des personnes et de l'environnement."
       source: taibo-2009
+  quote:
+    text: "não é fácil imaginar um projeto de decrescimento que não seja ao tempo orgulhosamente contestatário do capitalismo e as suas lógicas"
+    lang: pt
+    source: taibo-2010
+    pages: "10"
+    gloss: {en: "it is not easy to imagine a degrowth project that does not at the same time proudly contest capitalism and its logics", fr: "il n'est pas facile d'imaginer un projet de décroissance qui ne conteste pas en même temps, et fièrement, le capitalisme et ses logiques"}
   works:
     - {id: taibo-2009, year: 2009, title: En defensa del decrecimiento}
+    - {id: taibo-2010, year: 2010, title: "Decrescimento, crise, capitalismo"}
+    - {id: taibo-2016, year: 2016, title: "Colapso: capitalismo terminal, transición ecosocial, ecofascismo"}
 
 - id: ramon-fernandez-duran
   name: Ramón Fernández Durán
@@ -278,7 +292,7 @@
   branch: degrowth
   born: 1947
   died: 2011
-  place: {city: {en: Madrid, fr: Madrid}, country: {en: Spain, fr: Espagne}, lat: 40.42, lon: -3.70}
+  place: {city: {en: "Seville", fr: "Séville"}, country: {en: "Spain", fr: "Espagne"}, lat: 37.39, lon: -5.98}
   wikidata: Q9066390
   lede:
     en: "Spanish engineer and urbanist, a founder of Ecologistas en Acción. His last books describe global capitalism running into the decline of cheap fossil energy, and a long breakdown of the industrial order over the century."

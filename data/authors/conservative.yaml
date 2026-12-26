@@ -20,7 +20,15 @@
         en: "People protect what they love as home; ecology should rest on that attachment rather than on guilt or global targets."
         fr: "On protège ce qu'on aime comme son chez-soi ; l'écologie devrait reposer sur cet attachement plutôt que sur la culpabilité ou des objectifs mondiaux."
       source: scruton-2012
+  quote:
+    text: "The earth has been properly maintained by communities who are at home and happy to stay there."
+    lang: en
+    source: scruton-2011
+    gloss: {fr: "La Terre a été bien entretenue par des communautés qui y sont chez elles et heureuses d'y rester."}
   works:
+    - {id: scruton-1996, year: 1996, title: "Talk on the wild side", kind: article, in: "Times Higher Education", key: false}
+    - {id: scruton-2000, year: 2000, title: "Animal Rights", kind: article, in: "City Journal", issue: "Summer 2000", key: false}
+    - {id: scruton-2011, year: 2011, title: "The green and the blue", kind: article, in: "The Spectator", issue: "17 December 2011", key: false}
     - {id: scruton-2012, year: 2012, title: "Green Philosophy: How to Think Seriously About the Planet"}
 
 - id: edward-goldsmith
@@ -48,6 +56,7 @@
       kind: report
       by: {en: Goldsmith and Allen, fr: Goldsmith et Allen}
       note: {en: with Robert Allen, in The Ecologist, fr: avec Robert Allen, dans The Ecologist}
+    - {id: goldsmith-1988, year: 1988, title: "GAIA, the Thesis, the Mechanisms and the Implications"}
     - {id: goldsmith-1992, year: 1992, title: "The Way: An Ecological World-View"}
 
 - id: pope-francis
@@ -77,7 +86,7 @@
   layer: leaf
   branch: conservative
   born: 1943
-  place: {country: {en: France, fr: France}}
+  place: {city: {en: "Saint-Symphorien (now Tours)", fr: "Saint-Symphorien (aujourd'hui Tours)"}, country: {en: "France", fr: "France"}, lat: 47.41, lon: 0.69}
   wikidata: Q516375
   lede:
     en: "French essayist, the leading thinker of the Nouvelle Droite. Demain, la décroissance ! takes up degrowth from the right, and turns ecology into the defence of rooted, local communities and their differences against the uniform world of the market. He is mapped here because the far right now claims an ecology of its own."
@@ -88,5 +97,10 @@
         en: "Degrowth is a defence of rooted peoples and places against the uniformity of the global market."
         fr: "La décroissance est une défense des peuples et des lieux enracinés contre l'uniformité du marché mondial."
       source: debenoist-2007
+  quote:
+    text: "la théorie du développement n'est jamais que la poursuite de la colonisation par d'autres moyens"
+    lang: fr
+    source: debenoist-2007
+    gloss: {en: "the theory of development is never anything but the continuation of colonisation by other means"}
   works:
     - {id: debenoist-2007, year: 2007, title: "Demain, la décroissance ! Penser l'écologie jusqu'au bout"}

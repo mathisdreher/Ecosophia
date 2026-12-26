@@ -67,7 +67,7 @@
   layer: leaf
   branch: counterpoint
   born: 1971
-  place: {country: {en: United States, fr: États-Unis}}
+  place: {city: {en: "Greeley, Colorado", fr: "Greeley (Colorado)"}, country: {en: "United States", fr: "États-Unis"}, lat: 40.42, lon: -104.71}
   wikidata: Q6834344
   lede:
     en: "American writer, co-founder of the Breakthrough Institute and co-author of An Ecomodernist Manifesto. He campaigns for nuclear power, and Apocalypse Never attacks what he calls environmental alarmism."

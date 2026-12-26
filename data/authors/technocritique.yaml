@@ -259,6 +259,12 @@
         en: "Our products have outgrown us, as we can make far more than we can imagine, foresee or feel."
         fr: "Nos produits nous dépassent, car nous pouvons fabriquer bien plus que nous ne pouvons imaginer, prévoir ou ressentir."
       source: anders-1956
+  quote:
+    text: "Machen können wir zwar die Wasserstoffbombe; uns aber die Konsequenzen des Selbstgemachten auszumalen, reichen wir nicht hin."
+    lang: de
+    source: anders-1956
+    pages: "17"
+    gloss: {en: "We are able to make the hydrogen bomb, but we fall short when it comes to picturing the consequences of what we have made.", fr: "Nous sommes capables de fabriquer la bombe à hydrogène, mais pas de nous figurer les conséquences de ce que nous avons fabriqué."}
   works:
     - {id: anders-1956, year: 1956, to: 1980, title: Die Antiquiertheit des Menschen, tr: {en: "The Obsolescence of Humankind", fr: "L'Obsolescence de l'homme"}}
 
@@ -270,10 +276,10 @@
   also: [conservative]
   born: 1934
   died: 2026
-  place: {city: {en: "Henry County, Kentucky", fr: "comté de Henry (Kentucky)"}, country: {en: United States, fr: États-Unis}, lat: 38.45, lon: -85.12}
+  place: {city: {en: "Henry County, Kentucky", fr: "comté de Henry (Kentucky)"}, country: {en: "United States", fr: "États-Unis"}, lat: 38.45, lon: -85.12}
   wikidata: Q533505
   lede:
-    en: "American farmer, poet, novelist and essayist who worked the same hillside farm in Kentucky from the 1960s until his death. He sees industrial agriculture as the undoing of land, rural communities and the skills that bound them together."
+    en: "American farmer, poet, novelist and essayist who worked the same hillside farm in Kentucky from the 1960s until his death. He saw industrial agriculture as the undoing of land, rural communities and the skills that bound them together."
     fr: "Agriculteur, poète, romancier et essayiste américain, qui a cultivé la même ferme à flanc de colline au Kentucky des années 1960 à sa mort. Il voit dans l'agriculture industrielle la ruine conjointe des terres, des communautés rurales et des savoir-faire qui les liaient."
   seeds:
     - seed: agrarianism
@@ -281,8 +287,14 @@
         en: "Agriculture is a culture before it is an industry, and how a people farms is how it lives."
         fr: "L'agriculture est une culture avant d'être une industrie, et un peuple vit comme il cultive."
       source: berry-1977
+  quote:
+    text: "the care of the earth is our most ancient and most worthy and, after all, our most pleasing responsibility."
+    lang: en
+    source: berry-1977
+    gloss: {fr: "le soin de la terre est notre responsabilité la plus ancienne, la plus digne et, après tout, la plus agréable."}
   works:
     - {id: berry-1977, year: 1977, title: "The Unsettling of America: Culture and Agriculture"}
+    - {id: berry-2000, year: 2000, title: "Life Is a Miracle: An Essay Against Modern Superstition"}
 
 - id: hans-jonas
   name: Hans Jonas
@@ -303,5 +315,11 @@
         en: "Act so that the effects of your action are compatible with the permanence of genuine human life on Earth."
         fr: "Agis de façon que les effets de ton action soient compatibles avec la permanence d'une vie authentiquement humaine sur Terre."
       source: jonas-1979
+  quote:
+    text: "Handle so, daß die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen Lebens auf Erden"
+    lang: de
+    source: jonas-1979
+    pages: "36"
+    gloss: {en: "Act so that the effects of your action are compatible with the permanence of genuine human life on Earth", fr: "Agis de sorte que les effets de ton action s'accordent avec la permanence d'une vie vraiment humaine sur Terre"}
   works:
     - {id: jonas-1979, year: 1979, title: Das Prinzip Verantwortung, tr: {en: "The Imperative of Responsibility, 1984", fr: "Le Principe responsabilité, 1990"}}

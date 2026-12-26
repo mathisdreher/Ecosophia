@@ -29,6 +29,11 @@
         en: "Politics used to run from local to global; it now runs toward or away from the ground we depend on."
         fr: "La politique allait du local au global ; elle va désormais vers le sol dont nous dépendons, ou s'en éloigne."
       source: latour-2017
+  quote:
+    text: "la crise sanitaire est enchâssée dans ce qui n'est pas une crise – toujours passagère – mais une mutation écologique durable et irréversible."
+    lang: fr
+    source: latour-2020
+    gloss: {en: "The health crisis is embedded in something that is not a crisis, which always passes, but a lasting and irreversible ecological mutation."}
   works:
     - {id: latour-1991, year: 1991, title: Nous n'avons jamais été modernes}
     - {id: latour-1999, year: 1999, title: Politiques de la nature}
@@ -40,7 +45,9 @@
       note: {en: "ed. Michael Shellenberger and Ted Nordhaus", fr: "dir. Michael Shellenberger et Ted Nordhaus"}
       key: false
     - {id: latour-2015, year: 2015, title: Face à Gaïa}
+    - {id: latour-2016, year: 2016, title: "The Immense Cry Channeled by Pope Francis", kind: article, in: "Environmental Humanities", issue: "8(2)", key: false}
     - {id: latour-2017, year: 2017, title: "Où atterrir ? Comment s'orienter en politique"}
+    - {id: latour-2020, year: 2020, title: "Imaginer les gestes-barrières contre le retour à la production d'avant-crise", kind: article, in: "AOC", key: false}
 
 - id: isabelle-stengers
   name: Isabelle Stengers
@@ -51,8 +58,8 @@
   place: {city: {en: Brussels, fr: Bruxelles}, country: {en: Belgium, fr: Belgique}, lat: 50.85, lon: 4.35}
   wikidata: Q444852
   lede:
-    en: "Belgian philosopher of science at the Université libre de Bruxelles, trained as a chemist and first known for her work with Ilya Prigogine. For her, Gaia is the one who intrudes, a touchy assemblage of forces, indifferent to our reasons, with which we must learn to come to terms."
-    fr: "Philosophe des sciences belge à l'Université libre de Bruxelles, chimiste de formation et d'abord connue pour ses travaux avec Ilya Prigogine. Gaïa est chez elle celle qui fait intrusion, un agencement chatouilleux de forces, indifférent à nos raisons, avec lequel il faut apprendre à composer."
+    en: "Belgian philosopher of science, emerita at the Université libre de Bruxelles, trained as a chemist and first known for her work with Ilya Prigogine. For her, Gaia is the one who intrudes, a touchy assemblage of forces, indifferent to our reasons, with which we must learn to come to terms."
+    fr: "Philosophe des sciences belge, professeure émérite à l'Université libre de Bruxelles, chimiste de formation et d'abord connue pour ses travaux avec Ilya Prigogine. Gaïa est chez elle celle qui fait intrusion, un agencement chatouilleux de forces, indifférent à nos raisons, avec lequel il faut apprendre à composer."
   seeds:
     - seed: intrusion-of-gaia
       text:
@@ -73,6 +80,7 @@
     - {id: stengers-1979, year: 1979, title: La Nouvelle Alliance, note: {en: with Ilya Prigogine, fr: avec Ilya Prigogine}}
     - {id: stengers-1997, year: 1997, title: Cosmopolitiques}
     - {id: stengers-2009, year: 2009, title: "Au temps des catastrophes : résister à la barbarie qui vient"}
+    - {id: stengers-2012, year: 2012, title: "Reclaiming Animism", kind: article, in: "e-flux journal", issue: "36", key: false}
     - {id: stengers-2013, year: 2013, title: "Une autre science est possible ! Manifeste pour un ralentissement des sciences", key: false}
 
 - id: donna-haraway
@@ -198,6 +206,8 @@
   works:
     - {id: mckibben-1989, year: 1989, title: The End of Nature}
     - {id: mckibben-2010, year: 2010, title: "Eaarth: Making a Life on a Tough New Planet"}
+    - {id: mckibben-2017, year: 2017, title: "Walden, with an Introduction and Annotations by Bill McKibben", by: {en: "Thoreau, ed. McKibben", fr: "Thoreau, éd. McKibben"}}
+    - {id: mckibben-2024, year: 2024, title: "“Your Friend, Wendell”: A Ninetieth Birthday Tribute to Wendell Berry", kind: article, in: "Library of America", by: {en: "McKibben et al.", fr: "McKibben et al."}, key: false}
 
 - id: jean-baptiste-fressoz
   name: Jean-Baptiste Fressoz
@@ -230,7 +240,7 @@
   layer: leaf
   branch: anthropocene
   born: 1965
-  place: {city: {en: Stockholm, fr: Stockholm}, country: {en: Sweden, fr: Suède}, lat: 59.33, lon: 18.07}
+  place: {city: {en: "Finspång", fr: "Finspång"}, country: {en: "Sweden", fr: "Suède"}, lat: 58.71, lon: 15.77}
   wikidata: Q6075610
   lede:
     en: "Swedish Earth system scientist, director of the Potsdam Institute for Climate Impact Research. In 2009 he led the team that defined nine planetary boundaries within which humanity can operate safely."
@@ -295,6 +305,7 @@
   works:
     - {id: charbonnier-2015, year: 2015, title: "La Fin du grand partage : nature et société, de Durkheim à Descola"}
     - {id: charbonnier-2020, year: 2020, title: "Abondance et liberté : une histoire environnementale des idées politiques"}
+    - {id: charbonnier-2024, year: 2024, title: "La transition : mission impossible ?", kind: article, in: "Notes sur la transition (Substack)", key: false}
 
 - id: achille-mbembe
   name: Achille Mbembe
@@ -303,7 +314,7 @@
   branch: anthropocene
   also: [decolonial]
   born: 1957
-  place: {country: {en: Cameroon, fr: Cameroun}}
+  place: {city: {en: "Otélé", fr: "Otélé"}, country: {en: "Cameroon", fr: "Cameroun"}, lat: 3.59, lon: 11.24}
   wikidata: Q340234
   lede:
     en: "Cameroonian historian and political theorist, at the University of the Witwatersrand in Johannesburg. In Brutalisme he describes a planetary power that treats bodies, minds and the Earth alike as matter to be broken and extracted."
@@ -316,4 +327,5 @@
       source: mbembe-2020
   works:
     - {id: mbembe-2013, year: 2013, title: Critique de la raison nègre}
+    - {id: mbembe-2017, year: 2017, title: "Écrire l'Afrique-Monde", by: {en: "Mbembe and Sarr (eds.)", fr: "Mbembe et Sarr (dir.)"}}
     - {id: mbembe-2020, year: 2020, title: Brutalisme}

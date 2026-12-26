@@ -1,0 +1,72 @@
+# Where to start with each school: three works already in the corpus.
+#   enter    a way in
+#   deepen   the work the school keeps going back to
+#   against  a voice from elsewhere that argues with it (optional)
+# The choice is editorial. `why` says what the reader will find, never how good it is.
+technocritique:
+  enter: {work: illich-1974, why: {en: "Count the hours worked to pay for the car, and see what speed is left. A question of thresholds, asked with a sum.", fr: "Comptez les heures travaillées pour payer la voiture, et voyez la vitesse qui reste. Une question de seuils, posée par un calcul."}}
+  deepen: {work: ellul-1954, why: {en: "What becomes of a society where every field looks for the most efficient means.", fr: "Ce que devient une société où chaque domaine cherche le moyen le plus efficace."}}
+  against: {work: brand-2009, why: {en: "The founder of the Whole Earth Catalog judges techniques by their measured effects, nuclear power included.", fr: "Le fondateur du Whole Earth Catalog juge les techniques à leurs effets mesurés, nucléaire compris."}}
+degrowth:
+  enter: {work: latouche-2007, why: {en: "Eight verbs, from re-evaluate to recycle, to picture a society that has left growth behind.", fr: "Huit verbes, de réévaluer à recycler, pour se représenter une société sortie de la croissance."}}
+  deepen: {work: georgescu-roegen-1971, why: {en: "Thermodynamics enters economics, and with it the idea that some losses are final.", fr: "La thermodynamique entre dans l'économie, et avec elle l'idée que certaines pertes sont définitives."}}
+  against: {work: nordhaus-2015, why: {en: "The opposite bet, which is to intensify farming, energy and cities so that people take up less of the Earth.", fr: "Le pari inverse, qui est d'intensifier l'agriculture, l'énergie et les villes pour que les humains occupent moins de place."}}
+social-ecology:
+  enter: {work: biehl-1998, why: {en: "Libertarian municipalism laid out step by step, from the assembly to the federation.", fr: "Le municipalisme libertaire exposé pas à pas, de l'assemblée à la fédération."}}
+  deepen: {work: bookchin-1982, why: {en: "Where does the idea of dominating nature come from? Bookchin goes back to the first hierarchies between humans.", fr: "D'où vient l'idée de dominer la nature ? Bookchin remonte aux premières hiérarchies entre humains."}}
+  against: {work: eckersley-2004, why: {en: "A case for keeping the state, on condition that it answers to all those its decisions touch.", fr: "Un plaidoyer pour garder l'État, à condition qu'il réponde à tous ceux que ses décisions touchent."}}
+ecosocialism:
+  enter: {work: klein-2014, why: {en: "What the climate asks of an economy built on expansion, told as an investigation.", fr: "Ce que le climat demande à une économie fondée sur l'expansion, raconté comme une enquête."}}
+  deepen: {work: foster-2000, why: {en: "Marx read as a thinker of nature, and the rift between town and soil at the centre.", fr: "Marx lu comme un penseur de la nature, avec au centre la rupture entre la ville et le sol."}}
+  against: {work: w-nordhaus-2013, why: {en: "Warming treated as a matter of price, to be settled by a charge on carbon.", fr: "Le réchauffement traité comme une affaire de prix, à régler en faisant payer le carbone."}}
+deep-ecology:
+  enter: {work: leopold-1949, why: {en: "The months of a year on a worn-out Wisconsin farm, then the essay that founds the land ethic.", fr: "Les mois d'une année dans une ferme épuisée du Wisconsin, puis l'essai qui fonde l'éthique de la terre."}}
+  deepen: {work: callicott-1989, why: {en: "Leopold's intuition turned into argument, with its hardest consequences.", fr: "L'intuition de Leopold mise en arguments, avec ses conséquences les plus dures."}}
+  against: {work: guha-1989b, why: {en: "Seen from India, what the protection of wild nature costs the villagers who lived there.", fr: "Vu d'Inde, ce que la protection de la nature sauvage coûte aux villageois qui y vivaient."}}
+ecosophy:
+  enter: {work: guattari-1989, why: {en: "The environment, social relations, the mind. Three ecologies to be held together.", fr: "L'environnement, les rapports sociaux, l'esprit. Trois écologies à tenir ensemble."}}
+  deepen: {work: naess-1989, why: {en: "Næss sets out his own ecosophy, and asks each reader to work out theirs.", fr: "Næss expose son écosophie, et demande à chacun de composer la sienne."}}
+  against: {work: plumwood-1993, why: {en: "A self that widens to take in all of nature, Plumwood objects, swallows the other instead of recognising it.", fr: "Un soi qui s'élargit à toute la nature, objecte Plumwood, avale l'autre au lieu de le reconnaître."}}
+anthropocene:
+  enter: {work: latour-2017, why: {en: "Why politics no longer knows where to land, neither in the global nor back home.", fr: "Pourquoi la politique ne sait plus où atterrir, ni dans le global ni dans le retour au local."}}
+  deepen: {work: tsing-2015, why: {en: "A mushroom of ruined forests, the matsutake, followed from those who pick it to those who sell it.", fr: "Un champignon des forêts ruinées, le matsutake, suivi de ceux qui le cueillent à ceux qui le vendent."}}
+  against: {work: malm-2018, why: {en: "You cannot fight warming, Malm answers Latour, if you dissolve the line between society and nature.", fr: "On ne combat pas le réchauffement, répond Malm à Latour, si l'on dissout la frontière entre société et nature."}}
+political-ecology:
+  enter: {work: robbins-2004, why: {en: "The introduction to the field, with its two tools, the hatchet and the seed.", fr: "L'introduction au champ, avec ses deux outils, la hache et la graine."}}
+  deepen: {work: martinez-alier-2002, why: {en: "Conflicts over land, water and waste, read as an environmentalism of the poor.", fr: "Des conflits pour la terre, l'eau et les déchets, lus comme un écologisme des pauvres."}}
+  against: {work: anderson-1991, why: {en: "For Anderson, property rights and markets look after resources better than regulators do.", fr: "Pour Anderson, les droits de propriété et les marchés protègent mieux les ressources que les régulateurs."}}
+decolonial:
+  enter: {work: krenak-2019, why: {en: "What does it mean to postpone the end of the world, when for your people it has already happened?", fr: "Que veut dire retarder la fin du monde, quand pour votre peuple elle a déjà eu lieu ?"}}
+  deepen: {work: ferdinand-2019, why: {en: "Ecology thought again from the hold of the slave ship.", fr: "L'écologie repensée depuis la cale du navire négrier."}}
+  against: {work: wilson-2016, why: {en: "Half of the Earth set aside for other species, the kind of conservation this school accuses of driving people out.", fr: "La moitié de la Terre réservée aux autres espèces, le genre de conservation que cette école accuse de chasser les habitants."}}
+ecofeminism:
+  enter: {work: eaubonne-1974, why: {en: "The book in which the word ecofeminism appears.", fr: "Le livre où paraît le mot écoféminisme."}}
+  deepen: {work: merchant-1980, why: {en: "How nature went from a mother to be spared to a machine to be used.", fr: "Comment la nature est passée d'une mère qu'on ménage à une machine qu'on exploite."}}
+  against: {work: sandilands-1999, why: {en: "A critique from close by. To build a politics on what women are is to close the debate.", fr: "Une critique venue de tout près. Fonder une politique sur ce que sont les femmes, c'est clore le débat."}}
+queer-ecology:
+  enter: {work: seymour-2018, why: {en: "Can one care for the planet and laugh? Irony and camp as ways of caring.", fr: "Peut-on se soucier de la planète et en rire ? L'ironie et le camp comme manières d'en prendre soin."}}
+  deepen: {work: sandilands-2010, why: {en: "How nature has been called on to judge desires, and what ecology becomes without that norm.", fr: "Comment on a invoqué la nature pour juger les désirs, et ce que devient l'écologie sans cette norme."}}
+democracy:
+  enter: {work: mouffe-2022, why: {en: "Ecology as a democratic fight, with adversaries and a people to bring together.", fr: "L'écologie comme combat démocratique, avec des adversaires et un peuple à rassembler."}}
+  deepen: {work: dryzek-1987, why: {en: "Which institutions can hear ecological signals, and answer them in time?", fr: "Quelles institutions savent entendre les signaux écologiques, et y répondre à temps ?"}}
+  against: {work: hardin-1968, why: {en: "Freedom in a commons brings ruin to all, writes Hardin, who calls for mutual coercion, mutually agreed upon.", fr: "La liberté dans un bien commun mène à la ruine, écrit Hardin, qui en appelle à une coercition mutuelle et consentie."}}
+collapse:
+  enter: {work: diamond-2005, why: {en: "Why some societies collapse and others do not, depending on how they answer the damage they do.", fr: "Pourquoi certaines sociétés s'effondrent et d'autres non, selon leur réponse aux dégâts qu'elles causent."}}
+  deepen: {work: tainter-1988, why: {en: "Collapse seen as an account that no longer balances, because complexity pays less and less.", fr: "L'effondrement vu comme un compte qui ne s'équilibre plus, car la complexité rapporte de moins en moins."}}
+  against: {work: bruckner-2011, why: {en: "Prophecies of collapse, Bruckner answers, paralyse people more than they rouse them.", fr: "Les prophéties d'effondrement, répond Bruckner, paralysent plus qu'elles ne mobilisent."}}
+animal:
+  enter: {work: singer-1975, why: {en: "If a being suffers, why should its species count?", fr: "Si un être souffre, pourquoi son espèce compterait-elle ?"}}
+  deepen: {work: kymlicka-2011, why: {en: "Beyond leaving animals alone, what political place for those who live with us, near us or in the wild?", fr: "Au-delà de laisser les animaux en paix, quelle place politique pour ceux qui vivent avec nous, près de nous ou à l'état sauvage ?"}}
+  against: {work: callicott-1989, why: {en: "What counts is the good of the living community, even when it weighs against some of its members.", fr: "Ce qui compte est le bien de la communauté vivante, même quand il pèse contre certains de ses membres."}}
+counterpoint:
+  enter: {work: nordhaus-2015, why: {en: "The programme in a manifesto signed by eighteen authors.", fr: "Le programme, dans un manifeste signé par dix-huit auteurs."}}
+  deepen: {work: brand-2009, why: {en: "Cities, atoms and genes, judged by what they change for the climate.", fr: "Les villes, l'atome et les gènes, jugés à ce qu'ils changent pour le climat."}}
+  against: {work: kallis-2019b, why: {en: "A critical history of the Breakthrough Institute and its post-environmentalism.", fr: "Une histoire critique du Breakthrough Institute et de son post-environnementalisme."}}
+market:
+  enter: {work: w-nordhaus-2013, why: {en: "Risk, uncertainty and the price of carbon, by the economist who made a model of them.", fr: "Le risque, l'incertitude et le prix du carbone, par l'économiste qui en a fait un modèle."}}
+  deepen: {work: coase-1960, why: {en: "What if harm ran both ways? The article that has the parties bargain.", fr: "Et si le dommage allait dans les deux sens ? L'article qui fait négocier les parties."}}
+  against: {work: hickel-2020b, why: {en: "Can GDP grow while the use of materials falls fast enough? The authors find no sign of it.", fr: "Le PIB peut-il croître pendant que l'usage de matières baisse assez vite ? Les auteurs n'en trouvent aucun signe."}}
+conservative:
+  enter: {work: scruton-2012, why: {en: "We protect what we love as our home, and Scruton wants ecology to start from there.", fr: "On protège ce qu'on aime comme son chez-soi, et Scruton veut que l'écologie parte de là."}}
+  deepen: {work: francis-2015, why: {en: "An encyclical that ties the care of creation to that of the poor.", fr: "Une encyclique qui lie le soin de la création à celui des pauvres."}}
+  against: {work: bookchin-1982, why: {en: "A history of hierarchies, from the elders to the state, for another reading of societies held by custom.", fr: "Une histoire des hiérarchies, des anciens jusqu'à l'État, pour lire autrement les sociétés tenues par la coutume."}}
