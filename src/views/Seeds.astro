@@ -1,6 +1,7 @@
 ---
 // Seed index: every concept, who carries it and in what sense.
 import Base from '../layouts/Base.astro';
+import Specimen from '../components/Specimen.astro';
 import AuthorChips from '../components/AuthorChips.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
@@ -31,14 +32,10 @@ for (const s of seeds) {
 
 <Base lang={lang} view="seeds" title={t('seeds.title')} description={t('seeds.lede')}>
   <section class="page-head">
-    <nav class="crumbs" aria-label={lang === 'fr' ? 'Fil d’Ariane' : 'Breadcrumb'}>
-      <a href={href(lang, 'home')}>{t('tabs.tree')}</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">{t('seeds.title')}</span>
-    </nav>
     <h1 class="t-title">{t('seeds.title')}</h1>
     <p class="t-lede">{t('seeds.lede')}</p>
     <p class="eco-meta">{t('seeds.count', { n: seeds.length })}</p>
+    <Specimen art="page-seeds" token="moss" eager />
     <nav class="letters" aria-label="A–Z">
       {letters.map((k) => <a href={`#${firstOfLetter.get(k)}`}>{k}</a>)}
     </nav>

@@ -1,0 +1,8 @@
+---
+// Footnote calls: the numbers of the sources, as links to the list below.
+import { useUi } from '../i18n/ui.mjs';
+const { ns, lang } = Astro.props;
+const { t } = useUi(lang);
+const list = [ns].flat().filter(Boolean);
+---
+{list.length > 0 && <span class="refs">{list.map((n) => <a href={`#source-${n}`} aria-label={`${t('common.source')} ${n}`}>{n}</a>)}</span>}

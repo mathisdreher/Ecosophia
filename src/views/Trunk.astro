@@ -1,6 +1,7 @@
 ---
 // Trunk: the founding texts, in order of publication.
 import Base from '../layouts/Base.astro';
+import Specimen from '../components/Specimen.astro';
 import AuthorChips from '../components/AuthorChips.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
@@ -15,14 +16,10 @@ const texts = [...c.trunk].sort((x, y) => x.source.year - y.source.year);
 
 <Base lang={lang} view="trunk" title={t('trunk.title')} description={t('trunk.lede')}>
   <section class="page-head">
-    <nav class="crumbs" aria-label={lang === 'fr' ? 'Fil d’Ariane' : 'Breadcrumb'}>
-      <a href={href(lang, 'home')}>{t('tabs.tree')}</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">{t('trunk.title')}</span>
-    </nav>
     <h1 class="t-title">{t('trunk.title')}</h1>
     <p class="t-lede">{t('trunk.lede')}</p>
     <p class="t-small t-muted">{t('trunk.note')}</p>
+    <Specimen art="page-trunk" token="branch-technocritique" eager />
   </section>
   <section class="page-body">
     <ol class="texts">

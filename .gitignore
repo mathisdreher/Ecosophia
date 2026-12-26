@@ -5,5 +5,7 @@ dist/
 *.log
 # generated from design/tokens.json at dev and build time
 src/styles/tokens.css
+# pencil lines lifted off their paper by scripts/build-portraits.mjs
+public/portraits/ink/
 # local snapshot written by scripts/wikidata-check.mjs
 .cache/

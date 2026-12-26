@@ -4,6 +4,7 @@
 import { loadCorpus, loadClearing } from '../../lib/corpus.mjs';
 import { allRoutes } from '../../i18n/routes.mjs';
 import Home from '../../views/Home.astro';
+import Herbier from '../../views/Herbier.astro';
 import Author from '../../views/Author.astro';
 import Authors from '../../views/Authors.astro';
 import Branch from '../../views/Branch.astro';
@@ -33,6 +34,7 @@ const { lang } = Astro.params;
 const { view, id } = Astro.props;
 const VIEWS = {
   home: Home,
+  herbier: Herbier,
   author: Author,
   authors: Authors,
   branch: Branch,

@@ -5,9 +5,12 @@
 import Base from '../layouts/Base.astro';
 import AuthorChips from '../components/AuthorChips.astro';
 import SeedTag from '../components/SeedTag.astro';
+import Face from '../components/Face.astro';
+import Refs from '../components/Refs.astro';
+import Specimen from '../components/Specimen.astro';
 import Thread from '../components/Thread.astro';
 import { useUi } from '../i18n/ui.mjs';
-import { href, withBase } from '../lib/site.mjs';
+import { href } from '../lib/site.mjs';
 import { L, citeHtml, titleHtml, yearLabel, typo } from '../lib/text.mjs';
 import { loadCorpus, loadClearing, lifespan, placeLabel, portraitOf } from '../lib/corpus.mjs';
 import { SITE } from '../site.config.mjs';
@@ -70,6 +73,7 @@ const jsonLd = {
 const reportUrl = `${SITE.repoUrl}/issues/new?template=correction.yml&title=${encodeURIComponent(`${a.name}: `)}&page=${encodeURIComponent(a.name)}`;
 const seedsTitle = t(`author.seeds.${seeds.length}`);
 const portrait = portraitOf(a);
+const book = read && portrait.colour ? `book-${a.id}` : null;
 // Published Clearing runs in which an agent built from this record took part.
 const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.author === a.id));
 ---
@@ -77,7 +81,7 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
 <Base lang={lang} view="author" id={id} title={a.name} description={description}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <section class="leaf-page" style={`--chip: var(--${a.token})`}>
-    <div class="main">
+    <div class="intro">
       <nav class="crumbs" aria-label={lang === 'fr' ? 'Fil d’Ariane' : 'Breadcrumb'}>
         <a href={href(lang, 'home')}>{t('tabs.tree')}</a>
         <span aria-hidden="true">/</span>
@@ -87,18 +91,25 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
       </nav>
       <h1 class="t-name">{a.name}</h1>
       <div class="meta-row">
-        <span class="eco-meta">
+        <span class="t-muted">
           {meta.join(' · ')}
           {meta.length > 0 && a.wikidata && ' · '}
-          {a.wikidata && <a href={`https://www.wikidata.org/wiki/${a.wikidata}`} rel="noopener">{t('common.wikidata')}</a>}
+          {a.wikidata && <a class="link" href={`https://www.wikidata.org/wiki/${a.wikidata}`} rel="noopener">{t('common.wikidata')}</a>}
         </span>
         <span class="eco-chips"><AuthorChips author={a} lang={lang} activePrimary /></span>
       </div>
       <p class="t-lede">{description}</p>
+    </div>
+    <div class="portrait-block">
+      <Face author={a} lang={lang} />
+      <span class="portrait-note" title={portrait.drawn ? t('author.portraitNoteLong') : undefined}>{portrait.drawn ? t('author.portraitNote') : t('author.noPortrait')}</span>
+    </div>
+
+    <div class="main">
 
       {
         film && (
-          <figure class="film">
+          <figure class="film" id="film">
             <div class="film-frame">
               <iframe
                 src={`https://www.youtube-nocookie.com/embed/${film.youtube}?rel=0`}
@@ -120,15 +131,7 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
             <h2 class="t-heading">{t('author.life')}</h2>
             {life.map((p) => (
               <p>
-                {L(p.text, lang)}{' '}
-                {p.ns.map((n, i) => (
-                  <>
-                    {i > 0 && ' · '}
-                    <a class="eco-meta" href={`#source-${n}`}>
-                      {t('common.source')} {n}
-                    </a>
-                  </>
-                ))}
+                {L(p.text, lang)}<Refs ns={p.ns} lang={lang} />
               </p>
             ))}
           </section>
@@ -143,10 +146,7 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
               {seeds.map((s) => (
                 <div class="seed-card">
                   <SeedTag seed={s.seed} lang={lang} />
-                  <p>{L(s.text, lang)}</p>
-                  <a class="eco-meta" href={`#source-${s.n}`}>
-                    {t('common.source')} {s.n}
-                  </a>
+                  <p>{L(s.text, lang)}<Refs ns={s.n} lang={lang} /></p>
                 </div>
               ))}
             </div>
@@ -160,10 +160,7 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
             <span class="eco-mark sourced">{t('common.sourced')}</span>
             <blockquote lang={quote.lang}>{typo(quote.text, quote.lang)}</blockquote>
             <figcaption>
-              {a.name}, <Fragment set:html={citeHtml(c.sources.get(quote.source), lang, { withAuthor: false, locator: quote.pages })} /> ·{' '}
-              <a href={`#source-${quote.n}`}>
-                {t('common.source')} {quote.n}
-              </a>
+              {a.name}, <Fragment set:html={citeHtml(c.sources.get(quote.source), lang, { withAuthor: false, locator: quote.pages })} /><Refs ns={quote.n} lang={lang} />
             </figcaption>
             {quote.lang !== lang && quote.gloss?.[lang] && (
               <p class="gloss t-muted">
@@ -178,18 +175,14 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
         read && read.work && (
           <section class="read">
             <h2 class="t-heading">{t('author.read')}</h2>
+            <div class="read-body">
+            {book && <Specimen art={book} token={a.token} title={read.work.title} />}
+            <div>
             <p class="read-title"><Fragment set:html={titleHtml(read.work, lang)} /> <span class="eco-meta">{yearLabel(read.work)}</span></p>
             <p>
-              {L(read.text, lang)}{' '}
-              {read.ns.map((n, i) => (
-                <>
-                  {i > 0 && ' · '}
-                  <a class="eco-meta" href={`#source-${n}`}>
-                    {t('common.source')} {n}
-                  </a>
-                </>
-              ))}
+              {L(read.text, lang)}<Refs ns={read.ns} lang={lang} />
             </p>
+            </div></div>
           </section>
         )
       }
@@ -199,15 +192,7 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
           <section class="read today">
             <h2 class="t-heading">{t('author.today')}</h2>
             <p>
-              {L(today.text, lang)}{' '}
-              {today.ns.map((n, i) => (
-                <>
-                  {i > 0 && ' · '}
-                  <a class="eco-meta" href={`#source-${n}`}>
-                    {t('common.source')} {n}
-                  </a>
-                </>
-              ))}
+              {L(today.text, lang)}<Refs ns={today.ns} lang={lang} />
             </p>
           </section>
         )
@@ -215,24 +200,6 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
     </div>
 
     <aside class="side">
-      <div class="portrait-block">
-        {
-          portrait.src ? (
-            <img
-              class:list={['portrait', 'drawn', { placeholder: !portrait.drawn }]}
-              src={withBase(portrait.src)}
-              width="1200"
-              height="800"
-              alt={portrait.drawn ? t('author.portraitAlt', { name: a.name }) : ''}
-              loading="eager"
-              decoding="async"
-            />
-          ) : (
-            <div class="portrait" role="img" aria-label={t('author.portrait', { initials: a.initials })}>{a.initials}</div>
-          )
-        }
-        <span class="portrait-note" title={portrait.drawn ? t('author.portraitNoteLong') : undefined}>{portrait.drawn ? t('author.portraitNote') : t('author.noPortrait')}</span>
-      </div>
       {
         works.length > 0 && (
           <div class="works">
@@ -264,7 +231,6 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
   <div class="below-grid" slot="below">
     <div class="below-col">
       <div class="below-head">
-        <span class="label humus">{t('author.rootsLabel')}</span>
         <h2 class="t-heading">{t('author.rootsTitle', { name: a.short })}</h2>
       </div>
       {receivedRows.length === 0 && <p class="below-item t-muted">{t('author.rootsEmpty')}</p>}
@@ -272,14 +238,10 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
         receivedRows.map(({ l, who, n }) => (
           <div class="below-item">
             <a class="strong-link" href={href(lang, 'author', who.id)}>{who.name}</a>
-            <span class="text">{L(l.note, lang)}</span>
-            {n ? (
-              <a class="eco-meta" href={`#source-${n}`}>
-                {t('common.source')} {n}
-              </a>
-            ) : (
-              <span class="eco-meta verify">[{t('common.toVerify')}]</span>
-            )}
+            <span class="text">
+              {L(l.note, lang)}
+              {n ? <Refs ns={n} lang={lang} /> : <span class="t-muted">({t('common.toVerify')})</span>}
+            </span>
           </div>
         ))
       }
@@ -287,7 +249,6 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
 
     <div class="below-col">
       <div class="below-head">
-        <span class="label humus">{t('author.myceliumLabel')}</span>
         <h2 class="t-heading">{t('author.myceliumTitle')}</h2>
       </div>
       {answerRows.length === 0 && <p class="below-item t-muted">{t('author.myceliumEmpty')}</p>}
@@ -299,14 +260,10 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
               {label}
             </span>
             <a class="strong-link" href={href(lang, 'author', who.id)}>{who.name}</a>
-            <span class="text">{L(l.note, lang)}</span>
-            {n ? (
-              <a class="eco-meta" href={`#source-${n}`}>
-                {t('common.source')} {n}
-              </a>
-            ) : (
-              <span class="eco-meta verify">[{t('common.toVerify')}]</span>
-            )}
+            <span class="text">
+              {L(l.note, lang)}
+              {n ? <Refs ns={n} lang={lang} /> : <span class="t-muted">({t('common.toVerify')})</span>}
+            </span>
           </div>
         ))
       }
@@ -314,7 +271,6 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
 
     <div class="below-col">
       <div class="below-head">
-        <span class="label humus">{t('author.evidenceLabel')}</span>
         <h2 class="t-heading">{t('author.evidenceTitle')}</h2>
       </div>
       {
@@ -352,21 +308,35 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
 </Base>
 
 <style>
-  .portrait-note {
-    font: 400 11px/14px var(--font-sans);
-    color: var(--ink-muted);
-    opacity: 0.8;
-  }
   .leaf-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 400px);
+    gap: var(--space-8) 80px;
+    max-width: calc(1312px + 2 * var(--gutter));
+    margin: 0 auto;
+    padding: var(--space-16) var(--gutter) 88px;
+  }
+  .intro {
+    align-self: center;
     display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-12) 80px;
-    padding: var(--space-16) var(--gutter) 72px;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 720px;
+  }
+  .portrait-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+  }
+  .portrait-note {
+    font-size: 12px;
+    line-height: 16px;
+    color: var(--ink-muted);
   }
   .main {
-    flex: 999 1 600px;
     min-width: 0;
-    max-width: 800px;
+    max-width: 720px;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -379,16 +349,19 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
     display: flex;
     flex-direction: column;
     gap: 14px;
+    font-size: 17px;
+    line-height: 27px;
   }
-  .life p,
-  .read p {
-    max-width: 68ch;
+  .read-body {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
   }
-  .life .eco-meta,
-  .read .eco-meta {
-    white-space: nowrap;
+  .read-body:has(> .specimen) {
+    grid-template-columns: 176px minmax(0, 1fr);
   }
   .read-title {
+    margin-bottom: var(--space-2);
     font-family: var(--font-display);
     font-size: 1.35rem;
   }
@@ -401,8 +374,7 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
   .film-frame {
     position: relative;
     aspect-ratio: 16 / 9;
-    background: var(--paper-raised, #fbf8f1);
-    border: 1px solid var(--line, #c9bda8);
+    background: var(--paper-raised);
   }
   .film-frame iframe {
     position: absolute;
@@ -421,38 +393,12 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
     margin-top: 28px;
   }
   .side {
-    flex: 1 1 340px;
-    max-width: 420px;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-8);
+    position: sticky;
+    top: var(--space-8);
+    align-self: start;
   }
-  .portrait-block {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-  }
-  .portrait {
-    height: 300px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--moss-soft);
-    border-radius: 0 72px 0 72px;
-    font: 600 120px/1 var(--font-display);
-    letter-spacing: -0.02em;
-    color: var(--moss);
-  }
-  img.portrait {
-    display: block;
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    object-position: center 30%;
-    background: #f3eee3;
-  }
-  img.portrait.placeholder {
-    opacity: 0.75;
+  .side h2 {
+    margin-top: 28px;
   }
   .works {
     display: flex;
@@ -484,9 +430,6 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
     background: var(--paper-raised);
     outline: 6px solid var(--paper-raised);
   }
-  .verify {
-    text-transform: uppercase;
-  }
   .sim-runs {
     display: flex;
     flex-direction: column;
@@ -499,15 +442,24 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
     margin: 0;
     padding-left: 18px;
   }
-  @media (max-width: 720px) {
+  @media (max-width: 860px) {
     .leaf-page {
-      padding-top: var(--space-12);
-      padding-bottom: var(--space-12);
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-4);
+      padding-top: var(--space-8);
+      padding-bottom: 56px;
     }
-    .portrait,
-    img.portrait {
-      height: 200px;
-      font-size: 88px;
+    .portrait-block {
+      order: -1;
+      width: min(280px, 72%);
+      margin: 0 auto;
+    }
+    .read-body:has(> .specimen) {
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: center;
+    }
+    .read-body > :global(.specimen) {
+      width: 168px;
     }
   }
 </style>

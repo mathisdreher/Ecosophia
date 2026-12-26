@@ -156,14 +156,32 @@ export function loadPortraits() {
   return new Map(list.map((p) => [p.id, p]));
 }
 
-/** The image to show for an author: {src, drawn, model} (src is site-relative). */
+/** Le Petit Herbier (data/herbier.yaml): the sheets, with their author and book. */
+export function loadHerbier() {
+  const c = loadCorpus();
+  const file = path.join(DATA, 'herbier.yaml');
+  const list = fs.existsSync(file) ? (readYaml('herbier.yaml') ?? []) : [];
+  return list.map((s) => {
+    const a = c.authorById[s.author];
+    return { ...s, a, work: a?.read ? c.sources.get(a.read.work) : null, youtube: a?.film?.youtube ?? null };
+  });
+}
+
+/**
+ * The image to show for an author (paths are site-relative). `src` and `small`
+ * are the pencil line lifted off its paper by scripts/build-portraits.mjs;
+ * `colour` says that the author has a sheet in Le Petit Herbier.
+ */
 export function portraitOf(author, portraits = loadPortraits()) {
   const p = portraits.get(author.id);
-  if (author.portrait !== false && p?.status === 'drawn') return { src: `/portraits/${author.id}.webp`, drawn: true, model: p.model };
+  if (author.portrait !== false && p?.status === 'drawn') {
+    const colour = fs.existsSync(path.join(ROOT, `public/herbier/portrait-${author.id}.webp`));
+    return { src: `/portraits/ink/${author.id}.webp`, small: `/portraits/ink/s/${author.id}.webp`, colour, drawn: true, model: p.model };
+  }
   const n = [...author.id].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) >>> 0, 7) % 2;
-  const placeholder = `/portraits/_placeholder-${n + 1}.webp`;
-  const exists = fs.existsSync(path.join(ROOT, 'public', placeholder));
-  return { src: exists ? placeholder : null, drawn: false, model: null };
+  const name = `_placeholder-${n + 1}.webp`;
+  const exists = fs.existsSync(path.join(ROOT, 'public/portraits', name));
+  return { src: exists ? `/portraits/ink/${name}` : null, small: exists ? `/portraits/ink/s/${name}` : null, colour: false, drawn: false, model: null };
 }
 
 export const CANOPY_AXES = ['nature', 'change', 'power'];

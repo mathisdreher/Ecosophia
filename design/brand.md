@@ -8,6 +8,19 @@ The tree and the mycelium hold each other in check. A tree is a genealogy: it or
 
 The mark nods to Næss's own "Ecosophy T", named after his mountain hut Tvergastein: a T-shaped crown above a ground line, mirrored by roots that end in three spores joined by threads.
 
+## One hand, on the site and in the films
+
+The site and Le Petit Herbier are one herbarium. Same paper, same ink, same hand.
+
+- **One subject at a time.** A page or a shot shows one drawing, and leaves room around it. If a second one is needed, something else goes.
+- **Watercolour and ink, cut out.** An object has a white paper margin, a soft contact shadow, and lies on a pale wash in the colour of the school (`Specimen.astro`, `public/herbier/`). It keeps its colours at night, like a sheet on a dark table.
+- **Pencil, then colour.** Every author has a pencil portrait, lifted off its paper at build time (`scripts/build-portraits.mjs`) so that it lies on the page. An author turns to colour with a sheet in Le Petit Herbier (`data/herbier.yaml`).
+- **Tape.** The gummed strip of the herbarium holds what has been added: the three grafted schools on the trunk, a specimen in a film. Nothing else.
+- **No boxes.** Text sits on the paper. A frame is kept for one thing only, the dashed outline of simulated content.
+- **Few words.** Names people know come first (authors, ideas, maps). The tree gives its names to the pages, not to every label.
+
+New drawings come from the films' library (repository `le-petit-herbier`, `episodes/*/art/cut`), exported as WebP of 600 px at most.
+
 ## The ground line
 
 Every page has one ground line: a full-width `ink` rule at `stroke-ground`. Above it sits what is visible: ideas, schools, authors. Below it sits what feeds them: influences, sources and method, on `humus-soft`. An author page reads top to bottom as leaf, ground, roots. The logo stands on the same line, and the p of Ecosophia roots below it.
@@ -24,7 +37,7 @@ Every metaphor is also a data entity, a view of the site and a token. Use these 
 |---|---|---|---|---|
 | Roots | Precursors, from Quesnay and the physiocrats to Thoreau, Reclus, Kropotkin, Podolinsky | Roots | `humus`, `humus-soft` | `root.svg` |
 | Trunk | Founding texts, roughly 1962 to 1975 (Carson, Ellul, Illich, Gorz, Næss, Georgescu-Roegen, the Meadows report) | Trunk | `ink` | `trunk.svg` |
-| Branches | Schools and currents (eleven, see Colour) | Tree | `branch-*` | `branch.svg` |
+| Branches | Schools and currents (fourteen, and three grafts) | Tree | `branch-*` | `branch.svg` |
 | Leaves | Authors | Author page | `paper-raised` | `leaf.svg` |
 | Seeds | Concepts (wildness, metabolic rift, autonomy, conviviality, care, plantationocene) | Seed index | `moss-soft` | `seed.svg` |
 | Mycelium | Influence, critique and dialogue between authors | Mycelium (graph) | `mycelium` | `hypha.svg` |
@@ -46,11 +59,11 @@ The author is the primary entity: every view resolves to author leaves, and work
 
 ## Colour
 
-Build on `paper` and `paper-raised` with `ink` and `ink-muted` text. `moss` is the brand colour and the primary action, with `on-moss` for its labels and `moss-soft` for selected states. The palette stays earthy and matte: no gradients, no glows, no shadows beyond a hairline `line`.
+Build on `paper` and `paper-raised` with `ink` and `ink-muted` text. `moss` is the brand colour and the primary action, with `on-moss` for its labels and `moss-soft` for selected states. The palette stays earthy and matte: no gradients, no glows, no shadow except the contact shadow under a cut-out.
 
 `humus` belongs to the Roots layer only. `mycelium` belongs to influence links only. `lichen` belongs to simulated content only, and is never decorative.
 
-Eleven branch colours, all natural pigments, identify the schools. Each passes 4.5:1 as text on both grounds in both themes. Eleven hues cannot be told apart by colour alone, so a branch colour always travels with its name, its chip or its legend entry.
+Seventeen branch colours, all natural pigments, identify the schools and the grafts. Each passes 4.5:1 as text on both grounds in both themes. So many hues cannot be told apart by colour alone, so a branch colour always travels with its name. In running interface that is a small leaf in the colour of the school, then the name; no pill, no capitals.
 
 | Token | Pigment | School |
 |---|---|---|
@@ -74,8 +87,9 @@ Two themes ship: Day (linen paper, bark ink) and Night forest (deep green-black 
 ## Type
 
 - Set names, titles and headings in Fraunces (`display`, `title`, `heading`). Set verbatim quotes in `quote`, Fraunces italic, and nothing else in italic serif.
-- Set interface and reading text in Instrument Sans (`lede`, `body`, `label`). `label` is uppercase and reserved for chips, tabs and the Sourced and Simulated marks.
-- Set dates, QIDs, page references and run ids in IBM Plex Mono (`meta`).
+- Set interface and reading text in Instrument Sans (`lede`, `body`, `label`), in sentence case everywhere: no uppercase labels, no wide tracking. Weights 400 and 500, 600 for names.
+- Set dates and captions in Instrument Sans with tabular figures. IBM Plex Mono is for code, run transcripts and the axis of a chart.
+- Cite sources with footnote calls (¹ ²) that lead to the list at the foot of the page.
 - Load all three from Google Fonts.
 
 ## Logo
@@ -100,11 +114,17 @@ The logo is the rooted wordmark: "Ecosophia" in a warm serif on its ground line,
 
 ## Shape, space and line
 
-- The leaf cut is the signature shape: round only the top-right and bottom-left corners with `radius-leaf` (border-radius: 0 24px 0 24px). Use it for author leaves and the capsule name card, never for buttons or inputs.
-- Buttons and panels take `radius-md`; chips and concept tags take `radius-pill`.
-- Space on the `space-*` steps. Cards pad `space-4` on mobile and `space-6` on desktop; sections sit `space-12` apart.
+- The leaf cut (round only the top-right and bottom-left corners, `radius-leaf`) is for the paper under a pencil portrait at night and the name card of the films, never for buttons or inputs.
+- Buttons, inputs and the simulated frame take `radius-md`. One solid button per view; the second action is a link.
+- Space on the `space-*` steps. Sections sit 72 to 88 px apart: separate with space before you separate with a line.
 - Lines carry meaning in the graph. Use `stroke-thread` for mycelium links, `stroke-branch` for branch lines and stance bars, `stroke-glyph` for glyphs.
 - Focus ring: 2px solid `moss`, 2px offset, on every interactive element.
+
+## The tree of the home page
+
+Grown from the corpus by `src/lib/tree.mjs`. Every author is a leaf with a place in the crown, next to the others of the same school, and the wood grows from the trunk until it reaches them all. Schools therefore share their limbs, as they share their readings, and their washes run into each other, wet in wet: no border is drawn between them. The grafts are bound to the trunk with tape, and the roots grow towards the precursors.
+
+The tree is a light watercolour, not a cut-out: fine twigs, no white margin, thin outlines in the pigment of the leaf. Never go back to straight lines and boxes. A diagram says hierarchy, and the tree is there to say growth.
 
 ## Graph grammar
 
@@ -155,7 +175,7 @@ Name cards use `CapsuleLowerThird`. Titles never cover a face or a map node.
 ## Portraits
 
 - Portraits are pencil drawings generated by an image model (`scripts/portraits.mjs`), one style for all: graphite on `paper`, head and shoulders, plain background. Label each one in `meta` as a generated drawing, not a photograph.
-- Treat every portrait the same way: 3:2 crop, greyscale, levels, tinted to `paper`, cut with the leaf shape.
+- Treat every portrait the same way: 3:2 crop, greyscale, levels, then the line lifted off its paper and laid on a wash in the colour of the school.
 - No portrait (not drawn yet, declined by the model, or withdrawn with `portrait: false`): one of the two leaf drawings drawn in the same style, never a silhouette or an empty face.
 
 ## Taglines
@@ -168,7 +188,7 @@ Name cards use `CapsuleLowerThird`. Titles never cover a face or a map node.
 
 Glyphs and branch emblems are drawn with Gemini as sheets of twelve, so the style holds across a set (`design/icon-concepts/`, jobs in `design/gemini-jobs/`), then vectorised in bark and moss by `scripts/brand-install.mjs` into `public/glyphs`. Two levels: detailed drawings for headers and the brand page, and a bolder set (`public/glyphs/branches/small/`) used below 40 px. When inlined, bark becomes `currentColor` and moss `var(--moss)`, so they follow the theme.
 
-**Branch emblems** let a reader tell the schools apart without relying on colour: ecosophy the three ecologies, deep ecology the mountain, social ecology the assembly (and, small, the houses around a tree), ecosocialism the cracked chimney with wheat, degrowth the snail, ecofeminism care and the seed, political ecology the mine, the village and the boundary, decolonial the globe sprouting from the South, Anthropocene the strata, technocritique the gear and the leaf, queer ecology the fungus, ecomodernists the cooling tower and the city, market liberals the price tag, conservatives the home and its tree, ecological democracy the agora, collapse the Seneca cliff, animal ethics the cow, the fox and the bird in a heart. An emblem is always shown with the branch name, never alone. No third-party icon set, no emoji.
+**The objects of the schools** let a reader tell them apart without relying on colour. They are painted like the films, and most were made for them: technocritique the bicycle, degrowth the hourglass, social ecology the shared table, ecosocialism the factory, deep ecology the fox, ecosophy the hut of Næss, Anthropocene the Earth, political ecology the mined mountain, decolonial the cup of coffee, ecofeminism the pomegranate, queer ecology the tide pool, green democracy the lectern, collapse the cracked riverbed, animal ethics the hen, ecomodernists the reactor, market liberals the scales, conservatives the house. An object is always shown with the name of its school. The engraved emblems of November 2026 stay in `public/glyphs/branches/` for print and one-ink use. No third-party icon set, no emoji.
 
 ## Don't
 

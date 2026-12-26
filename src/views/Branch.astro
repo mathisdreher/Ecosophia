@@ -1,9 +1,8 @@
 ---
 // A branch: its leaves above the ground line, the threads that cross it below.
-import Emblem from '../components/Emblem.astro';
+import Specimen from '../components/Specimen.astro';
 import Base from '../layouts/Base.astro';
 import AuthorLeaf from '../components/AuthorLeaf.astro';
-import BranchChip from '../components/BranchChip.astro';
 import LinkRows from '../components/LinkRows.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
@@ -29,13 +28,10 @@ const inside = touching.filter((l) => members.has(l.from) && members.has(l.to));
       <span aria-hidden="true">/</span>
       <span aria-current="page">{L(b.name, lang)}</span>
     </nav>
-    <div class="row gap-3">
-      <span class="label t-muted">{b.graft ? t('common.graft') : t('branch.label')}</span>
-      <BranchChip branch={b} lang={lang} link={false} active />
-    </div>
-    <h1 class="t-title with-emblem"><Emblem branch={b.id} size={44} />{L(b.full, lang)}</h1>
+    <h1 class="t-title">{L(b.full, lang)}</h1>
     <p class="t-lede">{L(b.summary, lang)}</p>
-    {b.graft && <p class="notice t-small">{t('branch.graftNote')}</p>}
+    {b.graft && <p class="t-small t-muted">{t('branch.graftNote')}</p>}
+    <Specimen art={`school-${b.id}`} token={b.token} eager />
   </section>
 
   <section class="page-body stack gap-8">
@@ -64,7 +60,6 @@ const inside = touching.filter((l) => members.has(l.from) && members.has(l.to));
   <div class="below-grid" slot="below">
     <div class="below-col">
       <div class="below-head">
-        <span class="label humus">{t('branch.threadsLabel')}</span>
         <h2 class="t-heading">{t('branch.threads')}</h2>
       </div>
       {crossing.length === 0 ? <p class="below-item t-muted">{t('branch.threadsEmpty')}</p> : <LinkRows links={crossing} lang={lang} />}
@@ -73,7 +68,6 @@ const inside = touching.filter((l) => members.has(l.from) && members.has(l.to));
       inside.length > 0 && (
         <div class="below-col">
           <div class="below-head">
-            <span class="label humus">{t('branch.threadsLabel')}</span>
             <h2 class="t-heading">{t('branch.inside')}</h2>
           </div>
           <LinkRows links={inside} lang={lang} />
@@ -86,10 +80,5 @@ const inside = touching.filter((l) => members.has(l.from) && members.has(l.to));
 <style>
   .guests {
     line-height: 28px;
-  }
-  .with-emblem {
-    display: flex;
-    align-items: center;
-    gap: var(--space-3);
   }
 </style>

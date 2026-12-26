@@ -4,78 +4,73 @@
 // debate in full (positions, alliances, voices, transcript) lives on its own
 // page. Nothing here is ever set as a quotation.
 import Base from '../layouts/Base.astro';
+import Specimen from '../components/Specimen.astro';
+import Strip from '../components/Strip.astro';
 import QuestionPositions from '../components/QuestionPositions.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
 import { L, typo } from '../lib/text.mjs';
-import { loadClearing, loadQuestions, loadCorpus } from '../lib/corpus.mjs';
+import { loadClearing, loadQuestions } from '../lib/corpus.mjs';
 import { runDate } from '../lib/clearing.mjs';
 import { SITE } from '../site.config.mjs';
 
 const { lang } = Astro.props;
 const { t } = useUi(lang);
 const T = (en, fr) => typo(lang === 'fr' ? fr : en, lang);
-const c = loadCorpus();
 const { published } = loadClearing();
 const allQuestions = loadQuestions();
 const runsOf = (id) => published.filter((r) => r.question?.id === id || r.claimSource?.id === id);
 const asMeasures = (q) => q.measures.filter((m) => m.claim).map((m) => ({ stance: m.stance, party: m.claim.party, programme: m.claim.programme, locator: m.claim.locator, quote: m.claim.quote }));
-const questions = allQuestions.filter((q) => q.kind !== 'axiom');
-const axioms = allQuestions.filter((q) => q.kind === 'axiom');
+const open = allQuestions.filter((q) => runsOf(q.id).length === 0);
+const questions = open.filter((q) => q.kind !== 'axiom');
+const axioms = open.filter((q) => q.kind === 'axiom');
 const metaOf = (r) => t('clearing.runMeta', { agents: r.settings.agents, rounds: r.settings.rounds, comments: r.counts.comments, date: runDate(r, lang) });
-const strip = (r) =>
-  [...r.positions]
-    .sort((a, b) => a.score - b.score)
-    .map((p) => ({ ...p, b: c.branchById[p.branch] }))
-    .filter((p) => p.b);
+const [lead, ...rest] = published;
 const proposeUrl = `${SITE.repoUrl}/issues/new?template=clearing.yml&title=${encodeURIComponent(lang === 'fr' ? 'Clairière : ' : 'Clearing: ')}`;
 ---
 
 <Base lang={lang} view="clearing" title={t('clearing.title')} description={t('clearing.lede')}>
-  <section class="intro wrap">
-    <span class="eco-mark simulated">{t('common.simulated')}</span>
+  <section class="page-head">
     <h1 class="t-display">{t('clearing.title')}</h1>
-    <p class="t-lede">{T('Agents built from each author’s record debate a claim. The schools take positions, unexpected alliances appear. A simulation, never a statement by a real author.', 'Des agents construits à partir de la fiche de chaque auteur débattent d’une affirmation. Les écoles prennent position, des alliances inattendues apparaissent. Une simulation, jamais la parole d’un auteur réel.')}</p>
-    {SITE.repoPublic && <a class="link t-small" href={proposeUrl} rel="noopener">{T('Propose a claim', 'Proposer une affirmation')}</a>}
+    <p class="t-lede">{T('Agents built from the authors’ records debate a claim, and each gives a position from 0, against, to 100, for.', 'Des agents construits à partir des fiches des auteurs débattent d’une affirmation, puis chacun donne une position, de 0 (contre) à 100 (pour).')}</p>
+    <p class="warn"><span class="eco-mark simulated">{t('common.simulated')}</span> {T('Nothing here was said by a real author.', 'Rien ici n’a été dit par un auteur réel.')}</p>
+    {SITE.repoPublic && <a class="link" href={proposeUrl} rel="noopener">{T('Propose a claim', 'Proposer une affirmation')}</a>}
+    <Specimen art="page-clearing" token="lichen-ink" eager />
   </section>
 
   <section class="wrap debates">
-    <h2 class="t-heading">{T('Published debates', 'Débats publiés')}</h2>
     {
       published.length === 0 ? (
-        <p class="t-small t-muted">{t('clearing.specimenTitle')}</p>
+        <p class="t-muted">{t('clearing.specimenTitle')}</p>
       ) : (
-        <ul class="cards">
-          {published.map((r) => (
-            <li class="card">
-              <a class="card-link" href={href(lang, 'run', r.id)}>
-                <span class="eco-meta">
-                  {r.runId} · {r.question?.kind === 'axiom' ? T('Axiom', 'Axiome') : r.question ? T('Programme question', 'Question de programme') : T('Claim', 'Affirmation')}
-                </span>
-                <h3 class="t-heading claim">{L(r.claim, lang)}</h3>
-              </a>
-              <div class="strip" role="img" aria-label={T('Where the schools stood, from against (left) to for (right)', 'Où se sont placées les écoles, de contre (à gauche) à pour (à droite)')}>
-                <span class="axis" aria-hidden="true"></span>
-                {strip(r).map((p) => (
-                  <span class="dot" style={`left: ${p.score}%; --chip: var(--${p.b.token})`} title={`${L(p.b.name, lang)} · ${p.score}`}></span>
-                ))}
-                <span class="end left eco-meta">{t('clearing.oppose')}</span>
-                <span class="end right eco-meta">{t('clearing.endorse')}</span>
-              </div>
-              <p class="t-small summary">{L(r.summary, lang)}</p>
-              <div class="foot">
-                <span class="eco-meta">{metaOf(r)}</span>
-                <a class="eco-btn" href={href(lang, 'run', r.id)}>{T('Read the debate', 'Lire le débat')}</a>
-              </div>
-            </li>
-          ))}
-        </ul>
+        <>
+          <article class="lead">
+            <div>
+              <h2 class="t-title"><a href={href(lang, 'run', lead.id)}>{L(lead.claim, lang)}</a></h2>
+              <p class="t-muted">{metaOf(lead)}</p>
+            </div>
+            <div class="lead-side">
+              <Strip lang={lang} run={lead} />
+              <p>{L(lead.summary, lang)}</p>
+              <a class="eco-btn" href={href(lang, 'run', lead.id)}>{T('Read the debate', 'Lire le débat')}</a>
+            </div>
+          </article>
+          <h2 class="t-heading others">{T('The other debates', 'Les autres débats')}</h2>
+          <ul class="runs">
+            {rest.map((r) => (
+              <li>
+                <a href={href(lang, 'run', r.id)}>{L(r.claim, lang)}</a>
+                <Strip lang={lang} run={r} />
+              </li>
+            ))}
+          </ul>
+        </>
       )
     }
   </section>
 
   <section class="wrap table">
-    <h2 class="t-heading">{T('On the table', 'Sur la table')}</h2>
+    <h2 class="t-heading">{T('Still to debate', 'À débattre')}</h2>
     <p class="t-small t-muted note">{T('Programme questions gather the measures of the French parties; the agents never see a party name. Axioms are claims that split the schools among themselves.', 'Les questions de programme rassemblent les mesures des partis français ; les agents ne voient jamais le nom d’un parti. Les axiomes sont des affirmations qui divisent les écoles entre elles.')}</p>
     <div class="cols">
       {[
@@ -88,12 +83,6 @@ const proposeUrl = `${SITE.repoUrl}/issues/new?template=clearing.yml&title=${enc
             {list.map((q) => (
               <li>
                 <span class="q">{L(q.claim, lang)}</span>
-                <span class="eco-meta">
-                  {runsOf(q.id).length > 0
-                    ? runsOf(q.id).map((r) => <a href={href(lang, 'run', r.id)}>{T('debated', 'débattu')} · {r.runId}</a>)
-                    : T('not debated yet', 'pas encore débattu')}
-                  {' · '}<code>{q.id}</code>
-                </span>
                 {q.measures?.length > 0 && (
                   <details>
                     <summary class="t-small">{T(`What the parties say (${q.measures.length})`, `Ce que disent les partis (${q.measures.length})`)}</summary>
@@ -112,14 +101,12 @@ const proposeUrl = `${SITE.repoUrl}/issues/new?template=clearing.yml&title=${enc
   <div class="below-grid" slot="below">
     <div class="below-col">
       <div class="below-head">
-        <span class="label humus">{t('clearing.corpusLabel')}</span>
         <h2 class="t-heading">{t('clearing.corpusTitle')}</h2>
       </div>
       <p class="text">{t('clearing.corpus')}</p>
     </div>
     <div class="below-col">
       <div class="below-head">
-        <span class="label humus">{t('clearing.limitsLabel')}</span>
         <h2 class="t-heading">{t('clearing.limitsTitle')}</h2>
       </div>
       <p class="text">{t('clearing.limits')}</p>
@@ -133,7 +120,6 @@ const proposeUrl = `${SITE.repoUrl}/issues/new?template=clearing.yml&title=${enc
     </div>
     <div class="below-col">
       <div class="below-head">
-        <span class="label humus">{t('clearing.reproduceLabel')}</span>
         <h2 class="t-heading">{t('clearing.reproduceTitle')}</h2>
       </div>
       <p class="text">{t('clearing.reproduce')}</p>
@@ -143,101 +129,69 @@ const proposeUrl = `${SITE.repoUrl}/issues/new?template=clearing.yml&title=${enc
 </Base>
 
 <style>
-  .intro {
+  .warn {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
+    flex-wrap: wrap;
+    align-items: center;
     gap: var(--space-3);
-    padding-top: 56px;
-    padding-bottom: var(--space-8);
-    max-width: 760px;
   }
   .debates,
   .table {
-    padding-bottom: 56px;
+    max-width: calc(1312px + 2 * var(--gutter));
+    margin: 0 auto;
+    padding-bottom: 88px;
   }
-  .cards {
-    list-style: none;
-    margin: var(--space-4) 0 0;
-    padding: 0;
+  .lead {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr));
-    gap: var(--space-6);
-  }
-  .card {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-3);
-    padding: var(--space-6);
+    grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
+    gap: var(--space-6) var(--space-16);
+    padding: var(--space-8);
     border: var(--stroke-thread) dashed var(--lichen-ink);
     border-radius: var(--radius-md);
     background: var(--paper-raised);
   }
-  .card-link {
-    color: inherit;
-    text-decoration: none;
+  .lead > div {
     display: flex;
     flex-direction: column;
-    gap: var(--space-1);
+    align-items: flex-start;
+    gap: var(--space-4);
   }
-  .card-link:hover .claim {
+  .lead-side > :global(.strip) {
+    align-self: stretch;
+  }
+  .lead a:hover,
+  .runs a:hover {
     text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
   }
-  .claim {
-    margin: 0;
-    text-wrap: balance;
+  .others {
+    margin-top: 72px;
   }
-  .strip {
-    position: relative;
-    height: 44px;
-    margin: var(--space-2) 6px 0;
+  .runs {
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
   }
-  .axis {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 12px;
+  .runs li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+    align-items: center;
+    gap: var(--space-2) var(--space-16);
+    padding: var(--space-4) 0;
     border-top: 1px solid var(--line);
   }
-  .axis::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: -6px;
-    height: 12px;
-    border-left: 1px dashed var(--line);
+  .runs a {
+    font: 600 19px/26px var(--font-display);
+    text-wrap: pretty;
   }
-  .dot {
-    position: absolute;
-    top: 6px;
-    width: 12px;
-    height: 12px;
-    margin-left: -6px;
-    border-radius: 50%;
-    background: var(--chip);
-    border: 2px solid var(--paper-raised);
-  }
-  .end {
-    position: absolute;
-    top: 24px;
-  }
-  .end.left {
-    left: 0;
-  }
-  .end.right {
-    right: 0;
-  }
-  .summary {
-    margin: 0;
-    color: var(--ink-muted);
-  }
-  .foot {
-    margin-top: auto;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--space-3);
+  @media (max-width: 760px) {
+    .lead {
+      padding: var(--space-6) var(--space-4);
+    }
+    .runs li {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
   .note {
     max-width: 70ch;

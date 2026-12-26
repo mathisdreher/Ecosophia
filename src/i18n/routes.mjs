@@ -7,6 +7,7 @@ export const LANGS = SITE.languages;
 
 const SEGMENTS = {
   home: { en: '', fr: '' },
+  herbier: { en: 'herbier', fr: 'herbier' },
   mycelium: { en: 'mycelium', fr: 'mycelium' },
   rings: { en: 'rings', fr: 'cernes' },
   canopy: { en: 'canopy', fr: 'canopee' },
@@ -28,14 +29,18 @@ const SEGMENTS = {
 
 export const VIEWS = Object.keys(SEGMENTS);
 
-/** The six tabs of the main navigation, in their fixed order. */
-export const TABS = ['tree', 'mycelium', 'rings', 'canopy', 'terrain', 'clearing'];
-export const TAB_VIEW = { tree: 'home', mycelium: 'mycelium', rings: 'rings', canopy: 'canopy', terrain: 'terrain', clearing: 'clearing' };
+/** The five tabs of the main navigation, in their fixed order. */
+export const TABS = ['tree', 'herbier', 'authors', 'maps', 'clearing'];
+export const TAB_VIEW = { tree: 'home', herbier: 'herbier', authors: 'authors', maps: 'mycelium', clearing: 'clearing' };
+/** The four maps of the same corpus, reached from each other. */
+export const MAPS = ['mycelium', 'rings', 'canopy', 'terrain'];
 
 /** Which tab is lit for a given view: everything that hangs from the tree lights "Tree". */
 export function tabOf(view) {
   if (view === 'run') return 'clearing';
-  if (['mycelium', 'rings', 'canopy', 'terrain', 'clearing'].includes(view)) return view;
+  if (MAPS.includes(view)) return 'maps';
+  if (view === 'author') return 'authors';
+  if (['herbier', 'authors', 'clearing'].includes(view)) return view;
   if (['method', 'data', 'brand', 'quiz'].includes(view)) return null;
   return 'tree';
 }
@@ -60,7 +65,7 @@ export function pathFor(lang, view = 'home', id) {
 export function allRoutes(corpus, clearing = { runs: [] }) {
   const routes = [];
   for (const lang of LANGS) {
-    for (const view of ['home', 'mycelium', 'rings', 'canopy', 'terrain', 'clearing', 'authors', 'branches', 'roots', 'trunk', 'seeds', 'method', 'data', 'brand', 'quiz']) {
+    for (const view of ['home', 'herbier', 'mycelium', 'rings', 'canopy', 'terrain', 'clearing', 'authors', 'branches', 'roots', 'trunk', 'seeds', 'method', 'data', 'brand', 'quiz']) {
       routes.push({ lang, view, id: undefined });
     }
     for (const a of corpus.authors) routes.push({ lang, view: 'author', id: a.id });

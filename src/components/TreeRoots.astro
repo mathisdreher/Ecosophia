@@ -1,212 +1,126 @@
 ---
-// The tree below ground: the trunk goes on under the ground line and splits
-// into the root groups; thin mycelium threads run between neighbouring roots.
+// The tree below the ground line: one root per family of precursors, one
+// rootlet per author, and the threads of the mycelium between them.
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
 import { L } from '../lib/text.mjs';
+import BranchChip from './BranchChip.astro';
 import { loadCorpus } from '../lib/corpus.mjs';
+import { growRoots, ROOTS } from '../lib/tree.mjs';
 
 const { lang } = Astro.props;
 const { t } = useUi(lang);
 const c = loadCorpus();
-
-const groups = c.rootGroups;
-const n = groups.length;
-const W = n * 100;
-const trunkX = W / 2;
-const xs = groups.map((_, j) => 50 + 100 * j);
-const mid = (n - 1) / 2;
-const rootPath = (x, j) => {
-  const d = Math.abs(j - mid);
-  if (d === 0) return `M${trunkX} 40 V120`;
-  const start = d >= mid ? 24 : 40;
-  return `M${trunkX} ${start} L${x} 90 V120`;
+/** Long names go on two lines, cut at the space nearest the middle. */
+const lines = (s) => {
+  if (s.length < 20) return [s];
+  const cuts = [...s.matchAll(/ /g)].map((m) => m.index).sort((a, b) => Math.abs(a - s.length / 2) - Math.abs(b - s.length / 2));
+  return cuts.length ? [s.slice(0, cuts[0]), s.slice(cuts[0] + 1)] : [s];
 };
+const { wood, roots, threads, tips } = growRoots(c.rootGroups);
 ---
 
-<div class="roots-wide">
-  <div class="roots" style={`--cols: ${n}`}>
-    <svg class="lines" viewBox={`0 0 ${W} 170`} preserveAspectRatio="none" aria-hidden="true">
-      <g class="threads">
-        {xs.slice(0, -1).map((x, j) => <path d={`M${x} 120 Q${(x + xs[j + 1]) / 2} 168 ${xs[j + 1]} 120`} />)}
-      </g>
-      <g class="rootlines">{xs.map((x, j) => <path d={rootPath(x, j)} />)}</g>
-      <path class="trunk" d={`M${trunkX} 0 V40`}></path>
-    </svg>
-    {groups.map((_, j) => <span class="dot" style={`left: ${((j + 0.5) / n) * 100}%`} aria-hidden="true" />)}
-    <div class="groups">
+<figure class="roots">
+  <svg viewBox={`0 0 ${ROOTS.w} ${ROOTS.h}`} role="group" aria-label={t('home.rootsTitle')}>
+    <g class="threads" aria-hidden="true">{threads.map((d) => <path d={d} />)}</g>
+    <g class="spores" aria-hidden="true">{tips.map(([x, y]) => <circle cx={x} cy={y} r="2.2" />)}</g>
+    <clipPath id="under"><rect x="-20" y="-2" width={ROOTS.w + 40} height={ROOTS.h} /></clipPath>
+    <g clip-path="url(#under)" aria-hidden="true">
+      <defs><g id="root-wood">{wood.map((l) => <path d={l.d} />)}</g></defs>
+      <use class="outline" href="#root-wood" />
+      <use class="wood" href="#root-wood" />
+    </g>
+    <g class="names">
       {
-        groups.map((g) => (
-          <div class="group">
-            <a class="label humus" href={href(lang, 'roots', undefined, g.id)}>{L(g.name, lang)}</a>
-            <div class="names">
-              {g.authors.map((a) => (
-                <a href={href(lang, 'author', a.id)}>{a.name}</a>
-              ))}
-            </div>
-            <span class="eco-meta">
-              {g.marker.year} {L(g.marker.text, lang)}
-            </span>
-          </div>
+        roots.map((r) => (
+          <a href={href(lang, 'roots', undefined, r.g.id)}>
+            <text x={r.label.x} y={r.label.y} text-anchor="middle">
+              {lines(L(r.g.name, lang)).map((s, i, a) => <tspan x={r.label.x} dy={i ? 20 : a.length > 1 ? 0 : 0}>{s}</tspan>)}
+            </text>
+          </a>
         ))
       }
-    </div>
-  </div>
-</div>
-
-<div class="roots-stacked">
-  <ol class="stack">
-    {
-      groups.map((g) => (
-        <li>
-          <a class="label humus" href={href(lang, 'roots', undefined, g.id)}>{L(g.name, lang)}</a>
-          <span class="names">
-            {g.authors.map((a, i) => (
-              <>
-                {i > 0 && <span aria-hidden="true"> · </span>}
-                <a href={href(lang, 'author', a.id)}>{a.name}</a>
-              </>
-            ))}
-          </span>
-          <span class="eco-meta">
-            {g.marker.year} {L(g.marker.text, lang)}
-          </span>
-        </li>
-      ))
-    }
-  </ol>
-</div>
-
-<div class="root-notes">
-  <p>
-    <b class="label humus">{t('home.rootsTitle')}</b>
-    {t('home.roots')} <a class="link" href={href(lang, 'roots')}>{t('footer.roots')}</a>
-  </p>
-  <p>
-    <b class="label humus">{t('home.myceliumTitle')}</b>
-    {t('home.mycelium')} <a class="link" href={href(lang, 'mycelium')}>{t('home.myceliumLink')}</a>
-  </p>
+    </g>
+  </svg>
+</figure>
+{/* On a narrow screen the drawing loses its names; the lists carry them. */}
+<div class="lists">
+<h2 class="label">{t('branch.all')}</h2>
+<ul class="families">
+  {[...c.treeBranches, ...c.graftBranches].map((b) => <li><BranchChip branch={b} lang={lang} /></li>)}
+</ul>
+<h2 class="label">{t('home.rootsTitle')}</h2>
+<ul class="families">
+  {roots.map((r) => <li><a class="link" href={href(lang, 'roots', undefined, r.g.id)}>{L(r.g.name, lang)}</a></li>)}
+</ul>
 </div>
 
 <style>
-  .roots-wide {
-    padding-inline: var(--gutter);
-  }
   .roots {
-    position: relative;
-    max-width: 1312px;
+    max-width: 1400px;
     margin: 0 auto;
-    padding-top: 150px;
+    padding-inline: var(--space-4);
   }
-  .lines {
-    position: absolute;
-    left: 0;
-    top: 0;
+  svg {
+    display: block;
     width: 100%;
-    height: 170px;
-    fill: none;
-    stroke-linecap: round;
+    height: auto;
+    overflow: visible;
+  }
+  .outline {
+    fill: #4a3422;
+    stroke: #4a3422;
+    stroke-width: 1.7;
     stroke-linejoin: round;
   }
-  .lines path {
-    vector-effect: non-scaling-stroke;
+  .wood {
+    fill: #9a7650;
+  }
+  .spores circle {
+    fill: var(--mycelium);
   }
   .threads path {
+    fill: none;
     stroke: var(--mycelium);
-    stroke-width: 1.5;
+    stroke-width: 1;
+    opacity: 0.5;
   }
-  .rootlines path {
-    stroke: var(--humus);
-    stroke-width: 3;
+  .names text {
+    font: 500 15px/1 var(--font-sans);
+    fill: var(--humus);
   }
-  .lines .trunk {
-    stroke: var(--ink);
-    stroke-width: 7;
-    stroke-linecap: butt;
+  .names a:hover text {
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
-  .dot {
-    position: absolute;
-    top: 114px;
-    width: 12px;
-    height: 12px;
-    margin-left: -6px;
-    border-radius: var(--radius-pill);
-    background: var(--humus);
-  }
-  .groups {
-    display: grid;
-    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
-  }
-  .group {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--space-1);
-    padding: 0 6px;
-    text-align: center;
-    font-size: 14px;
-    line-height: 21px;
-  }
-  .names {
-    display: flex;
-    flex-direction: column;
-  }
-  .root-notes {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-    gap: var(--space-4) var(--space-16);
-    max-width: calc(1312px + 2 * var(--gutter));
-    margin: 0 auto;
-    padding: var(--space-8) var(--gutter) var(--space-6);
-    font-size: 14px;
-    line-height: 21px;
-  }
-  .root-notes .label {
-    display: block;
-    margin-bottom: var(--space-1);
-  }
-
-  .roots-stacked {
+  .lists {
     display: none;
-    padding: 0 var(--gutter);
   }
-  .stack {
-    list-style: none;
-    margin: 0 0 0 3px;
-    padding: var(--space-6) 0 var(--space-2);
-    border-left: 7px solid var(--ink);
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-4);
-  }
-  .stack li {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 2px;
-    padding-left: 36px;
-  }
-  .stack li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 7px;
-    width: 28px;
-    border-top: var(--stroke-branch) solid var(--humus);
-  }
-  .stack .names {
-    display: block;
-    font-size: 15px;
-    line-height: 23px;
-  }
-
-  @media (max-width: 1020px) {
-    .roots-wide {
+  @media (max-width: 900px) {
+    .roots {
+      overflow: hidden;
+      padding: 0;
+    }
+    svg {
+      width: 128%;
+      max-width: none;
+      margin-left: -14%;
+    }
+    .names {
       display: none;
     }
-    .roots-stacked {
+    .lists {
       display: block;
+      padding: var(--space-6) var(--gutter) 0;
+    }
+    .families {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-2) var(--space-4);
+      margin: var(--space-2) 0 var(--space-8);
+      padding: 0;
+      list-style: none;
+      font-size: 15px;
     }
   }
 </style>

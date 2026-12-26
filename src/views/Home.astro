@@ -1,49 +1,77 @@
 ---
-// Home: the tree. Leaves and branches above the ground line, roots and
-// mycelium below it, then the three rules of the site.
+// Home: one sentence, then the tree. Below the ground line, its roots, the
+// first sheets of Le Petit Herbier, and what a newcomer needs to know.
 import Base from '../layouts/Base.astro';
-import TreeCanopy from '../components/TreeCanopy.astro';
+import Tree from '../components/Tree.astro';
 import TreeRoots from '../components/TreeRoots.astro';
+import Specimen from '../components/Specimen.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href } from '../lib/site.mjs';
-import { loadCorpus } from '../lib/corpus.mjs';
+import { loadCorpus, loadHerbier } from '../lib/corpus.mjs';
 
 const { lang } = Astro.props;
 const { t } = useUi(lang);
 const c = loadCorpus();
 const start = c.authorById['arne-naess'];
+const sheets = loadHerbier();
 ---
 
 <Base lang={lang} view="home">
   <section class="hero">
     <h1 class="t-display">{t('home.title')}</h1>
-    <div class="hero-text">
-      <p class="t-lede">{t('home.lede')}</p>
-      <p class="t-small t-muted">{t('home.why')}</p>
-      <div class="row gap-3">
-        <a class="eco-btn" href={href(lang, 'author', start.id)}>{t('home.cta', { name: start.name })}</a>
-        <a class="eco-btn quiet" href={href(lang, 'clearing')}>{t('home.ctaClearing')}</a>
-        <a class="eco-btn quiet" href={href(lang, 'quiz')}>{t('home.ctaQuiz')}</a>
-      </div>
+    <p class="t-lede">{t('home.lede', { n: c.authors.length })}</p>
+    <div class="row gap-6">
+      <a class="eco-btn" href={href(lang, 'author', start.id)}>{t('home.cta', { name: start.name })}</a>
+      <a class="eco-btn quiet" href={href(lang, 'authors')}>{t('home.ctaAuthors')}</a>
     </div>
   </section>
 
-  <TreeCanopy lang={lang} featured={start.id} />
+  <div class="tree-scene">
+    <Tree lang={lang} />
+    <p class="note left">{t('home.how')}</p>
+    <p class="note right">
+      {t('home.trunk')} <a class="link" href={href(lang, 'trunk')}>{t('home.trunkLink')}</a>
+    </p>
+  </div>
 
   <Fragment slot="below">
     <TreeRoots lang={lang} />
-    <section class="principles">
+    <p class="roots-note">
+      {t('home.roots')} <a class="link" href={href(lang, 'mycelium')}>{t('home.myceliumLink')}</a>
+    </p>
+
+    <section class="herbier" aria-labelledby="herbier-title">
+      <div class="herbier-head">
+        <h2 class="t-title" id="herbier-title">{t('herbier.title')}</h2>
+        <p class="t-lede">{t('herbier.line')}</p>
+        <a class="link" href={href(lang, 'herbier')}>{t('herbier.all')}</a>
+      </div>
+      <ul>
+        {
+          sheets.map((s) => (
+            <li>
+              <a href={href(lang, 'herbier', undefined, s.author)}>
+                <Specimen art={`portrait-${s.author}`} token={s.a.token} />
+                <span>{s.a.name}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="notes">
+      <div>
+        <h2 class="t-heading">{t('home.whyTitle')}</h2>
+        <p>{t('home.why')}</p>
+      </div>
       <div>
         <h2 class="t-heading">{t('home.p1Title')}</h2>
-        <p class="t-small">{t('home.p1')}</p>
+        <p>{t('home.p1')} <a class="link" href={href(lang, 'method')}>{t('home.p1Link')}</a></p>
       </div>
       <div>
         <h2 class="t-heading">{t('home.p2Title')}</h2>
-        <p class="t-small">{t('home.p2')} <a class="link" href={href(lang, 'method')}>{t('footer.method')}</a></p>
-      </div>
-      <div>
-        <h2 class="t-heading">{t('home.p3Title')}</h2>
-        <p class="t-small">{t('home.p3')}</p>
+        <p>{t('home.p2')} <a class="link" href={href(lang, 'clearing')}>{t('home.p2Link')}</a></p>
       </div>
     </section>
   </Fragment>
@@ -52,33 +80,133 @@ const start = c.authorById['arne-naess'];
 <style>
   .hero {
     display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-6) var(--space-16);
-    align-items: flex-end;
-    padding: 72px var(--gutter) 0;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-6);
+    padding: 88px var(--gutter) var(--space-12);
+    text-align: center;
   }
   .hero h1 {
-    flex: 1 1 520px;
-    max-width: 680px;
+    max-width: 15em;
   }
-  .hero-text {
-    flex: 1 1 420px;
-    max-width: 560px;
+  .hero .t-lede {
+    max-width: 36em;
+  }
+  .hero .row {
+    justify-content: center;
+  }
+  .tree-scene {
+    position: relative;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .note {
+    position: absolute;
+    bottom: var(--space-6);
+    width: 264px;
+    font-size: 15px;
+    line-height: 23px;
+    color: var(--ink-muted);
+  }
+  .note .link {
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .note.left {
+    left: var(--gutter);
+  }
+  .note.right {
+    right: var(--gutter);
+    width: 220px;
+  }
+  .roots-note {
+    max-width: 34em;
+    margin: 0 auto;
+    padding: var(--space-6) var(--gutter) 72px;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .herbier {
+    padding: 72px var(--gutter);
+    background: var(--paper);
+  }
+  .herbier-head {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    align-items: center;
+    gap: var(--space-2);
+    text-align: center;
   }
-  .principles {
+  .herbier-head .link {
+    margin-top: var(--space-2);
+  }
+  .herbier ul {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--space-4);
+    max-width: 1312px;
+    margin: var(--space-8) auto 0;
+    padding: 0;
+    list-style: none;
+  }
+  .herbier li a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    text-align: center;
+    font: 600 18px/24px var(--font-display);
+  }
+  .notes {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-    gap: var(--space-8);
-    margin: 0 var(--gutter);
-    padding: var(--space-8) 0 var(--space-12);
-    border-top: 1px solid var(--line);
+    gap: var(--space-8) var(--space-16);
+    max-width: 1312px;
+    margin: 0 auto;
+    padding: 72px var(--gutter) var(--space-16);
   }
-  .principles div {
+  .notes div {
     display: flex;
     flex-direction: column;
     gap: var(--space-2);
+  }
+  @media (max-width: 1120px) {
+    .tree-scene {
+      display: flex;
+      flex-direction: column;
+    }
+    .note,
+    .note.right {
+      position: static;
+      width: auto;
+      order: -1;
+      max-width: 36em;
+      margin: 0 auto;
+      padding: 0 var(--gutter);
+      text-align: center;
+    }
+    .note.right {
+      padding-bottom: var(--space-8);
+    }
+  }
+  @media (max-width: 900px) {
+    .hero {
+      align-items: flex-start;
+      padding-top: 56px;
+      padding-bottom: var(--space-8);
+      text-align: left;
+    }
+    .hero .row {
+      justify-content: flex-start;
+      gap: var(--space-2) var(--space-6);
+    }
+    .herbier ul {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-6) var(--space-3);
+    }
+    .herbier li a {
+      font-size: 16px;
+      line-height: 21px;
+    }
   }
 </style>

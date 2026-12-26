@@ -3,7 +3,7 @@
 // warnings list what is still missing.
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadCorpus, loadClearing, loadClaims, loadQuestions, loadPortraits, loadCanopy, CANOPY_AXES, loadTranscript, LINK_TYPES, LAYERS, WORK_KINDS } from '../src/lib/corpus.mjs';
+import { loadCorpus, loadClearing, loadClaims, loadQuestions, loadPortraits, loadCanopy, loadHerbier, CANOPY_AXES, loadTranscript, LINK_TYPES, LAYERS, WORK_KINDS } from '../src/lib/corpus.mjs';
 import { wordCount } from '../src/lib/text.mjs';
 
 const c = loadCorpus();
@@ -23,7 +23,8 @@ for (const b of c.branches) {
   bilingual(b.name, `branch ${b.id}.name`);
   bilingual(b.full, `branch ${b.id}.full`);
   bilingual(b.summary, `branch ${b.id}.summary`);
-  if (b.authors.length < 3) err(`branch ${b.id}: the tree shows three leaves, found ${b.authors.length}`);
+  if (!fs.existsSync(`public/herbier/school-${b.id}.webp`)) warn(`branch ${b.id}: no drawing yet (public/herbier/school-${b.id}.webp)`);
+  if (b.authors.length < 3) err(`branch ${b.id}: a school needs three authors, found ${b.authors.length}`);
 }
 for (const g of c.rootGroups) {
   bilingual(g.name, `root group ${g.id}.name`);
@@ -94,6 +95,17 @@ for (const a of c.authors) {
   if (!a.wikidata) warn(`${a.name}: no Wikidata QID yet`);
   if (a.born == null) warn(`${a.name}: no dates yet (left off the Rings view)`);
   if (a.place?.lat == null) warn(`${a.name}: no coordinates yet (left off the Terrain view)`);
+}
+
+// Le Petit Herbier: each sheet has an author with a book to read, a question
+// in both languages, and its three paintings.
+for (const s of loadHerbier()) {
+  const st = `herbier.yaml ${s.author}`;
+  if (!s.a) { err(`${st}: unknown author`); continue; }
+  if (!s.work) err(`${st}: the author has no book to read`);
+  bilingual(s.question, `${st}.question`);
+  for (const f of [s.object, `portrait-${s.author}`, `book-${s.author}`])
+    if (!fs.existsSync(`public/herbier/${f}.webp`)) err(`${st}: public/herbier/${f}.webp is missing`);
 }
 
 // Every cited source must exist

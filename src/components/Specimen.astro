@@ -1,0 +1,24 @@
+---
+// One painted object on its wash, as in the films: a single subject, a white
+// paper margin, a pale stain behind it. The art comes from Le Petit Herbier
+// (public/herbier). Decorative unless `alt` is given.
+import fs from 'node:fs';
+import path from 'node:path';
+import { imageSize } from '../lib/images.mjs';
+import { withBase } from '../lib/site.mjs';
+
+const { art, token = 'mycelium', wash = 'round', alt = '', size, title, eager = false } = Astro.props;
+const file = path.join(process.cwd(), 'public/herbier', `${art}.webp`);
+const dim = fs.existsSync(file) ? await imageSize(file) : null;
+---
+
+{
+  dim && (
+    <span class:list={['specimen', { book: title }]} style={`--tint: var(--${token}); --wash: url(${withBase(`/herbier/wash-${wash}.webp`)});${size ? ` --size: ${size}px;` : ''}${title ? ` --ratio: ${dim.width} / ${dim.height};` : ''}`}>
+      <span class="object">
+        <img src={withBase(`/herbier/${art}.webp`)} width={dim.width} height={dim.height} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+        {title && <span class="on-label" aria-hidden="true">{title}</span>}
+      </span>
+    </span>
+  )
+}

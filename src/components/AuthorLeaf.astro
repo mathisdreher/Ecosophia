@@ -1,28 +1,25 @@
 ---
-// AuthorLeaf: the author card. Leaf cut on two corners, a branch line on top,
-// up to three seeds, the primary chip and any secondary chips, and the
-// generated pencil portrait (or the leaf placeholder).
-import AuthorChips from './AuthorChips.astro';
+// An author in a list of their school: the drawing, the name, up to three ideas.
+import BranchChip from './BranchChip.astro';
+import Face from './Face.astro';
 import { L } from '../lib/text.mjs';
 import { href } from '../lib/site.mjs';
-import { withBase } from '../lib/site.mjs';
-import { lifespan, placeLabel, loadCorpus, portraitOf } from '../lib/corpus.mjs';
+import { lifespan, placeLabel, loadCorpus } from '../lib/corpus.mjs';
 
-const { author, lang, heading = 'h3' } = Astro.props;
+const { author, lang, heading = 'h3', chips = true } = Astro.props;
 const c = loadCorpus();
 const H = heading;
-const face = portraitOf(author);
 const meta = [lifespan(author, lang), placeLabel(author, lang)].filter(Boolean).join(' · ');
 ---
 
 <article class="eco-leaf" style={`--chip: var(--${author.token})`}>
-  <div class="leaf-head">
-    {face.src && <img class="face" src={withBase(face.src)} alt="" width="76" height="76" loading="lazy" />}
-    <div>
-      <H class="leaf-name"><a href={href(lang, 'author', author.id)}>{author.name}</a></H>
-      {meta && <div class="eco-meta">{meta}</div>}
-    </div>
-  </div>
+  <a class="leaf-head" href={href(lang, 'author', author.id)}>
+    <Face author={author} lang={lang} small />
+    <span>
+      <H class="leaf-name">{author.name}</H>
+      {meta && <span class="meta">{meta}</span>}
+    </span>
+  </a>
   {
     author.seeds.length > 0 && (
       <ul>
@@ -34,7 +31,7 @@ const meta = [lifespan(author, lang), placeLabel(author, lang)].filter(Boolean).
       </ul>
     )
   }
-  <div class="eco-chips"><AuthorChips author={author} lang={lang} link={false} /></div>
+  {chips && author.also.length > 0 && <div class="eco-chips">{author.also.map((b) => <BranchChip branch={c.branchById[b]} lang={lang} />)}</div>}
 </article>
 
 <style>
@@ -43,28 +40,33 @@ const meta = [lifespan(author, lang), placeLabel(author, lang)].filter(Boolean).
     align-items: center;
     gap: var(--space-4);
   }
-  .face {
-    width: 76px;
-    height: 76px;
-    flex: none;
-    object-fit: cover;
-    object-position: 50% 30%;
-    border-radius: 0 20px 0 20px;
-    border: 2px solid var(--chip);
-    background: var(--paper);
-  }
   .leaf-name {
-    font: 600 24px/30px var(--font-display);
+    font: 600 22px/27px var(--font-display);
     letter-spacing: -0.01em;
-    margin: 0;
+    text-wrap: balance;
   }
-  .leaf-name a:hover {
-    color: var(--chip, var(--moss));
+  .leaf-head:hover .leaf-name {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
   }
-  ul:empty {
-    display: none;
+  .meta {
+    display: block;
+    margin-top: 2px;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--ink-muted);
   }
-  .eco-leaf > .eco-chips {
-    padding-top: var(--space-4);
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: 0;
+    list-style: none;
+    font-size: 15px;
+    line-height: 23px;
+  }
+  b {
+    font-weight: 600;
   }
 </style>

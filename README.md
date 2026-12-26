@@ -81,7 +81,8 @@ The portraits are illustrations, not documents: the site labels each one as a ge
 
 | View | Address (en / fr) | What it shows |
 |---|---|---|
-| Tree | `/en/` · `/fr/` | The branches and their leaves, the trunk, the root groups below the ground line |
+| Tree | `/en/` · `/fr/` | The painted tree, one leaf per author, its roots below the ground line, and the first sheets of Le Petit Herbier |
+| Herbier | `/en/herbier/` · `/fr/herbier/` | Le Petit Herbier, the films: a question, an object, an author, a book |
 | Author | `/en/authors/<id>/` · `/fr/auteurs/<id>/` | Portrait, seeds, a sourced quotation, who they read, who answered, numbered sources |
 | Branch | `/en/branches/<id>/` | The leaves of a school and the threads that cross it |
 | Mycelium | `/en/mycelium/` | The influence graph as a ring of schools, threads through the centre, with filters and a table of every link and its source |
@@ -106,6 +107,7 @@ data/
   trunk.yaml           the founding texts
   sources.yaml         secondary sources cited as evidence
   portraits.yaml       which portraits are drawn
+  herbier.yaml         the sheets of Le Petit Herbier: author, object, question
   canopy.yaml          Canopy placements: author, axis, score, work, reason
   clearing/            specimen.yaml, claims.yaml, questions.yaml, runs/
 ```
@@ -146,6 +148,20 @@ A link:
 ```
 
 The validator (`npm run validate`, run before every build) refuses: an unknown reference, a text missing in one language, a seed or a link without a source, a quotation over twenty-five words or without a citation, more than three seeds, a simulated line in quotation marks, a Clearing run that names a withdrawn agent. It lists as warnings what is still missing: dates, coordinates, Wikidata IDs, authors without any link.
+
+A sheet of Le Petit Herbier, in `data/herbier.yaml`. It needs an author with a `read` entry, and three paintings in `public/herbier/`: the object, `portrait-<author>.webp` and `book-<author>.webp`. From then on the author is shown in colour across the site.
+
+```yaml
+- author: ivan-illich
+  object: object-illich
+  question: {en: "How fast does your car really go?", fr: "À quelle vitesse va vraiment votre voiture ?"}
+```
+
+When the film is online, add its id to the author's record; the sheet and the author's page then show it:
+
+```yaml
+  film: {youtube: xxxxxxxxxxx}
+```
 
 A Canopy placement:
 

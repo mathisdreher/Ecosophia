@@ -1,5 +1,5 @@
 ---
-// The page frame: header (rooted logo, six view tabs, search, language and
+// The page frame: header (rooted logo, five tabs, search, language and
 // theme), the content above ground, the page's one ground line, and what lies
 // below it: evidence first, then the footer links.
 import '@fontsource-variable/fraunces/opsz.css';
@@ -13,7 +13,7 @@ import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import Search from '../components/Search.astro';
 import { useUi } from '../i18n/ui.mjs';
-import { TABS, TAB_VIEW, tabOf, pathFor, LANGS } from '../i18n/routes.mjs';
+import { TABS, TAB_VIEW, MAPS, tabOf, pathFor, LANGS } from '../i18n/routes.mjs';
 import { href, withBase, absolute } from '../lib/site.mjs';
 import { SITE } from '../site.config.mjs';
 
@@ -71,7 +71,7 @@ const suggestUrl = `${SITE.repoUrl}/issues/new?template=author.yml&title=${encod
         {
           TABS.map((tab) => (
             <a
-              class:list={['eco-tab', { 'is-active': tab === activeTab, clearing: tab === 'clearing' }]}
+              class:list={['eco-tab', { 'is-active': tab === activeTab }]}
               href={href(lang, TAB_VIEW[tab])}
               aria-current={tab === activeTab && (view === TAB_VIEW[tab]) ? 'page' : undefined}
             >
@@ -93,6 +93,17 @@ const suggestUrl = `${SITE.repoUrl}/issues/new?template=author.yml&title=${encod
     </header>
 
     <main id="content">
+      {
+        activeTab === 'maps' && (
+          <nav class="map-tabs" aria-label={t('tabs.maps')}>
+            {MAPS.map((m) => (
+              <a href={href(lang, m)} aria-current={m === view ? 'page' : undefined}>
+                <b>{t(`tabs.${m}`)}</b> <span>{t(`maps.${m}`)}</span>
+              </a>
+            ))}
+          </nav>
+        )
+      }
       <slot />
       <hr class="eco-ground" />
       {Astro.slots.has('below') && (
@@ -106,11 +117,11 @@ const suggestUrl = `${SITE.repoUrl}/issues/new?template=author.yml&title=${encod
       {Astro.slots.has('below') && <hr class="footer-rule" />}
       <div class="site-footer">
         <nav aria-label={lang === 'fr' ? 'Pied de page' : 'Footer'}>
+          <a class="link" href={href(lang, 'branches')}>{t('branch.all')}</a>
           <a class="link" href={href(lang, 'method')}>{t('footer.method')}</a>
           <a class="link" href={href(lang, 'data')}>{t('footer.data')}</a>
           <a class="link" href={href(lang, 'quiz')}>{t('footer.quiz')}</a>
           <a class="link" href={href(lang, 'brand')}>{t('footer.brand')}</a>
-          <a class="link" href={href(lang, 'authors')}>{t('footer.leaves')}</a>
           <a class="link" href={href(lang, 'seeds')}>{t('footer.seeds')}</a>
           <a class="link" href={href(lang, 'roots')}>{t('footer.roots')}</a>
           <a class="link" href={href(lang, 'trunk')}>{t('footer.trunk')}</a>

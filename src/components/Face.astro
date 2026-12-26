@@ -1,0 +1,29 @@
+---
+// The face of an author. In pencil for everyone; in colour once the author has
+// a sheet in Le Petit Herbier. `small` is the thumbnail used in lists.
+import { useUi } from '../i18n/ui.mjs';
+import { withBase } from '../lib/site.mjs';
+import { portraitOf } from '../lib/corpus.mjs';
+import Specimen from './Specimen.astro';
+
+const { author, lang, small = false } = Astro.props;
+const { t } = useUi(lang);
+const p = portraitOf(author);
+const alt = p.drawn ? t('author.portraitAlt', { name: author.name }) : '';
+---
+
+{
+  small
+    ? p.src && (
+        <span class="face" style={`--tint: var(--${author.token}); --wash: url(${withBase('/herbier/wash-round.webp')})`}>
+          <img src={withBase(p.small)} width="192" height="192" alt="" loading="lazy" decoding="async" />
+        </span>
+      )
+    : p.colour
+      ? <Specimen art={`portrait-${author.id}`} token={author.token} alt={alt} eager />
+      : p.src && (
+          <span class="face large" style={`--tint: var(--${author.token}); --wash: url(${withBase('/herbier/wash-round.webp')})`}>
+            <img src={withBase(p.src)} width="960" height="640" alt={alt} decoding="async" />
+          </span>
+        )
+}

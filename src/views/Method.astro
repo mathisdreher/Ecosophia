@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Specimen from '../components/Specimen.astro';
 import { href } from '../lib/site.mjs';
 import { typo } from '../lib/text.mjs';
 import { loadCorpus, loadClearing } from '../lib/corpus.mjs';
@@ -20,6 +21,7 @@ const T = (s) => typo(s, lang);
     <nav class="toc t-small" aria-label={lang === 'fr' ? 'Sommaire' : 'Contents'}>
       {page.sections.map((s) => <a class="link" href={`#${s.id}`}>{T(s.h)}</a>)}
     </nav>
+    <Specimen art="page-method" token="branch-political-ecology" eager />
   </section>
   <section class="page-body">
     <div class="prose">

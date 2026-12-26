@@ -2,10 +2,11 @@
 // All leaves, A to Z. Also the fallback of the header search without JavaScript.
 import Base from '../layouts/Base.astro';
 import AuthorChips from '../components/AuthorChips.astro';
+import Face from '../components/Face.astro';
 import { useUi } from '../i18n/ui.mjs';
-import { href, withBase } from '../lib/site.mjs';
+import { href } from '../lib/site.mjs';
 import { fold, L } from '../lib/text.mjs';
-import { loadCorpus, lifespan, placeLabel, portraitOf } from '../lib/corpus.mjs';
+import { loadCorpus, lifespan, placeLabel } from '../lib/corpus.mjs';
 
 const { lang } = Astro.props;
 const { t } = useUi(lang);
@@ -26,11 +27,6 @@ for (const a of c.authorsByName) {
 
 <Base lang={lang} view="authors" title={t('authors.title')} description={t('authors.lede', { n: c.authors.length })}>
   <section class="page-head">
-    <nav class="crumbs" aria-label={lang === 'fr' ? 'Fil d’Ariane' : 'Breadcrumb'}>
-      <a href={href(lang, 'home')}>{t('tabs.tree')}</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">{t('authors.title')}</span>
-    </nav>
     <h1 class="t-title">{t('authors.title')}</h1>
     <p class="t-lede">{t('authors.lede', { n: c.authors.length })}</p>
   </section>
@@ -47,7 +43,7 @@ for (const a of c.authorsByName) {
           {filterGroups.map((g) => <option value={g.id}>{g.label}</option>)}
         </select>
       </label>
-      <span class="eco-meta count" data-count>{c.authors.length}</span>
+      <span class="t-muted count"><span data-count>{c.authors.length}</span> {lang === 'fr' ? 'auteurs' : 'authors'}</span>
     </div>
     <div class="index">
       {
@@ -55,27 +51,24 @@ for (const a of c.authorsByName) {
           <section data-letter>
             <h2 class="t-heading">{letter}</h2>
             <ul class="cards">
-              {list.map((a) => {
-                const face = portraitOf(a);
-                return (
+              {list.map((a) => (
                   <li style={`--chip: var(--${a.token})`} data-group={groupOf(a)} data-text={fold(`${a.name} ${placeLabel(a, lang)}`).toLowerCase()}>
                     <a class="card" href={href(lang, 'author', a.id)}>
-                      {face.src && <img class="face" src={withBase(face.src)} alt="" width="64" height="64" loading="lazy" />}
+                      <Face author={a} lang={lang} small />
                       <span class="txt">
                         <span class="name">{a.name}</span>
-                        <span class="eco-meta">{[lifespan(a, lang), placeLabel(a, lang)].filter(Boolean).join(' · ')}</span>
+                        <span class="meta">{[lifespan(a, lang), placeLabel(a, lang)].filter(Boolean).join(' · ')}</span>
+                        <AuthorChips author={{ ...a, also: [] }} lang={lang} link={false} />
                       </span>
                     </a>
-                    <span class="eco-chips"><AuthorChips author={{ ...a, also: [] }} lang={lang} link={false} /></span>
                   </li>
-                );
-              })}
+              ))}
             </ul>
           </section>
         ))
       }
     </div>
-    <p class="t-small t-muted empty" data-empty hidden>{lang === 'fr' ? 'Aucune feuille ne correspond.' : 'No leaf matches.'}</p>
+    <p class="t-small t-muted empty" data-empty hidden>{lang === 'fr' ? 'Aucun auteur ne correspond.' : 'No author matches.'}</p>
   </section>
 </Base>
 
@@ -137,29 +130,27 @@ for (const a of c.authorsByName) {
   }
   .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
-    gap: var(--space-3) var(--space-6);
+    grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+    gap: var(--space-6) var(--space-8);
   }
   .card {
     display: flex;
     align-items: center;
-    gap: var(--space-3);
-    color: inherit;
-    text-decoration: none;
+    gap: var(--space-4);
   }
   .card:hover .name {
     color: var(--chip);
     text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
   }
-  .face {
-    width: 64px;
-    height: 64px;
-    flex: none;
-    object-fit: cover;
-    object-position: 50% 30%;
-    border-radius: 0 16px 0 16px;
-    border: 2px solid var(--chip);
-    background: var(--paper);
+  .meta {
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--ink-muted);
+  }
+  .txt :global(.eco-chip) {
+    white-space: normal;
   }
   .txt {
     display: flex;
@@ -169,26 +160,17 @@ for (const a of c.authorsByName) {
   .name {
     font: 600 18px/22px var(--font-display);
   }
-  section {
-    padding-bottom: var(--space-6);
+  [data-letter] {
+    padding-bottom: var(--space-8);
   }
   h2 {
+    margin-bottom: var(--space-4);
     color: var(--ink-muted);
-    padding-bottom: var(--space-1);
-    border-bottom: 1px solid var(--line);
   }
   ul {
     list-style: none;
     margin: 0;
     padding: 0;
-  }
-  li {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-2);
-    padding: var(--space-3) 0;
-    border-bottom: 1px solid var(--line);
   }
   li[hidden],
   section[hidden] {

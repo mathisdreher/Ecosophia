@@ -1,0 +1,23 @@
+# Le Petit Herbier: the sheets of the film series, in the order of release.
+# One author, one book, two minutes. The book is the `read` entry of the
+# author's record; the film is embedded once `film.youtube` is set there.
+#   object    a painting in public/herbier, the one the film is built around
+#   question  the question the film opens with
+- author: ivan-illich
+  object: object-illich
+  question: {en: "How fast does your car really go?", fr: "À quelle vitesse va vraiment votre voiture ?"}
+- author: rachel-carson
+  object: object-carson
+  question: {en: "Would you eat an egg from your neighbour's garden?", fr: "Mangeriez-vous un œuf du jardin de votre voisin ?"}
+- author: andre-gorz
+  object: object-gorz
+  question: {en: "When a machine does half your work, who gets the time?", fr: "Quand une machine fait la moitié de votre travail, qui récupère le temps ?"}
+- author: francoise-deaubonne
+  object: object-deaubonne
+  question: {en: "Who decides how many children to have?", fr: "Qui décide du nombre d'enfants ?"}
+- author: nicholas-georgescu-roegen
+  object: object-georgescu
+  question: {en: "How much of an old phone comes back when it is recycled?", fr: "Que récupère-t-on d'un vieux téléphone quand on le recycle ?"}
+- author: arne-naess
+  object: object-naess
+  question: {en: "Is an electric car good for the planet?", fr: "Une voiture électrique est-elle bonne pour la planète ?"}

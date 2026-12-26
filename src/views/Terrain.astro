@@ -274,13 +274,13 @@ const countries = [...countryMap]
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    min-height: 30px;
-    padding: 0 var(--space-3);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-pill);
-    background: var(--paper-raised);
+    min-height: 32px;
+    padding: 0 var(--space-2);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    background: none;
     color: var(--ink);
-    font: 600 13px/1 var(--font-sans);
+    font: 500 14px/1 var(--font-sans);
     cursor: pointer;
   }
   .key .dot {
@@ -290,8 +290,7 @@ const countries = [...countryMap]
     background: var(--chip);
   }
   .key.is-on {
-    border-color: var(--ink);
-    box-shadow: inset 0 0 0 1px var(--ink);
+    background: var(--moss-soft);
   }
   .maps.filtered .marker:not(.match) {
     opacity: 0.15;

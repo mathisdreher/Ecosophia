@@ -1,0 +1,64 @@
+---
+// Where the schools stood in a run, from against (left) to for (right).
+import { useUi } from '../i18n/ui.mjs';
+import { L } from '../lib/text.mjs';
+import { loadCorpus } from '../lib/corpus.mjs';
+
+const { run, lang } = Astro.props;
+const { t } = useUi(lang);
+const c = loadCorpus();
+const dots = [...run.positions].sort((a, b) => a.score - b.score).map((p) => ({ ...p, b: c.branchById[p.branch] })).filter((p) => p.b);
+const label = dots.map((p) => `${L(p.b.name, lang)} ${p.score}`).join(', ');
+---
+
+<div class="strip" role="img" aria-label={`${t('clearing.standTitle')} : ${label}`}>
+  <span class="axis"></span>
+  {dots.map((p) => <span class="dot" style={`left: ${p.score}%; --chip: var(--${p.b.token})`} title={`${L(p.b.name, lang)} · ${p.score}`}></span>)}
+  <span class="end left">{t('clearing.oppose')}</span>
+  <span class="end right">{t('clearing.endorse')}</span>
+</div>
+
+<style>
+  .strip {
+    position: relative;
+    height: 42px;
+    margin: 0 6px;
+  }
+  .axis {
+    position: absolute;
+    inset: 11px 0 auto;
+    border-top: 1px solid var(--ink-muted);
+    opacity: 0.5;
+  }
+  .axis::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -6px;
+    height: 11px;
+    border-left: 1px solid var(--ink-muted);
+  }
+  .dot {
+    position: absolute;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+    border-radius: 50%;
+    background: var(--chip);
+    opacity: 0.85;
+  }
+  .end {
+    position: absolute;
+    top: 22px;
+    font-size: 13px;
+    line-height: 18px;
+    color: var(--ink-muted);
+  }
+  .left {
+    left: -6px;
+  }
+  .right {
+    right: -6px;
+  }
+</style>

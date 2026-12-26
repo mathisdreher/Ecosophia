@@ -1,0 +1,190 @@
+---
+// The tree above ground: one leaf per author, in the pigment of the school,
+// over washes that run into each other, wet in wet. The grafted schools are
+// bound to the trunk with a strip of herbarium tape. Names are the links; the
+// leaves are a shortcut for the pointer, so they stay out of the keyboard's way.
+import { useUi } from '../i18n/ui.mjs';
+import { href } from '../lib/site.mjs';
+import { L } from '../lib/text.mjs';
+import { loadCorpus } from '../lib/corpus.mjs';
+import { growCrown, CROWN } from '../lib/tree.mjs';
+
+const { lang } = Astro.props;
+const { t } = useUi(lang);
+const c = loadCorpus();
+const { wood, stains, boughs, shoots } = growCrown(c.treeBranches, c.graftBranches);
+const all = [...boughs, ...shoots];
+---
+
+<figure class="tree" data-tree>
+  <svg viewBox={`0 0 ${CROWN.w} ${CROWN.h}`} role="group" aria-label={t('home.treeLabel', { n: boughs.length, m: c.rootGroups.length })}>
+    <defs>
+      <filter id="wet" filterUnits="userSpaceOnUse" x="0" y="-40" width={CROWN.w} height={CROWN.h + 40} color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="13" result="soft" />
+        <feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="4" result="t" />
+        <feDisplacementMap in="soft" in2="t" scale="74" xChannelSelector="R" yChannelSelector="G" result="d0" />
+        <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="5" result="t2" />
+        <feDisplacementMap in="d0" in2="t2" scale="9" xChannelSelector="R" yChannelSelector="G" result="d1" />
+        <feComponentTransfer in="d1" result="body"><feFuncA type="table" tableValues="0 0 .05 .5 .62 .68 .72 .76 .8" /></feComponentTransfer>
+        <feComponentTransfer in="d1" result="ring"><feFuncA type="table" tableValues="0 0 0 .5 0 0 0 0 0 0" /></feComponentTransfer>
+        <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="4" seed="6" result="n" />
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.1 0 0 0 .32" result="grain" />
+        <feComposite in="body" in2="grain" operator="in" result="wash" />
+        <feMerge><feMergeNode in="wash" /><feMergeNode in="ring" /></feMerge>
+      </filter>
+      <filter id="brush" filterUnits="userSpaceOnUse" x="0" y="-20" width={CROWN.w} height={CROWN.h + 60} color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="8" result="t" />
+        <feDisplacementMap in="SourceGraphic" in2="t" scale="4" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <g id="wood"><g id="limbs">{wood.filter((l) => l.w > 5).map((l) => <path d={l.d} />)}</g>{wood.filter((l) => l.w <= 5).map((l) => <path d={l.d} />)}</g>
+      <clipPath id="above"><rect x="-20" y="-40" width={CROWN.w + 40} height={CROWN.h + 41} /></clipPath>
+    </defs>
+    <g class="stains" filter="url(#wet)" aria-hidden="true">{stains.map((q) => <circle cx={q.x} cy={q.y} r={q.r} fill={q.tint} />)}</g>
+    <g clip-path="url(#above)"><g class="drawing" filter="url(#brush)" aria-hidden="true">
+      <use class="outline" href="#wood" />
+      <use class="wood" href="#wood" />
+      <use class="sheen" href="#limbs" />
+      {
+        all.map((g) => (
+          <g class="leaves" data-branch={g.b.id}>
+            {g.leaves.map((l) => (
+              <a href={href(lang, 'author', l.author.id)} tabindex="-1" data-name={l.author.name} data-x={l.cx} data-y={l.cy}>
+                <path d={l.blade} fill={l.fill} stroke={l.line} />
+                <path d={l.half} fill={l.shade} class="half" />
+                <path d={l.rib} class="rib" stroke={l.line} />
+              </a>
+            ))}
+          </g>
+        ))
+      }
+      <g class="tapes">
+        {shoots.map((s) => <rect x={s.tape.x - 25} y={s.tape.y - 8} width="50" height="16" transform={`rotate(${s.tape.rot} ${s.tape.x} ${s.tape.y})`} />)}
+      </g>
+    </g></g>
+    <g class="names">
+      {
+        all.map((g) => (
+          <a href={href(lang, 'branch', g.b.id)} style={`--chip: var(--${g.b.token})`} data-of={g.b.id}>
+            <text x={g.label.x} y={g.label.y} text-anchor={g.side}>
+              {L(g.b.name, lang)}
+            </text>
+          </a>
+        ))
+      }
+    </g>
+  </svg>
+  <span class="who" aria-hidden="true" hidden></span>
+</figure>
+
+<script>
+  // The name of an author appears next to the leaf under the pointer.
+  document.querySelectorAll<HTMLElement>('[data-tree]').forEach((tree) => {
+    const svg = tree.querySelector('svg')!;
+    const who = tree.querySelector<HTMLElement>('.who')!;
+    const box = svg.viewBox.baseVal;
+    tree.addEventListener('pointerover', (e) => {
+      const leaf = (e.target as Element).closest<SVGAElement>('.leaves a');
+      who.hidden = !leaf;
+      if (!leaf) return;
+      const r = svg.getBoundingClientRect();
+      const o = tree.getBoundingClientRect();
+      who.textContent = leaf.dataset.name!;
+      who.style.left = `${r.left - o.left + (Number(leaf.dataset.x) / box.width) * r.width}px`;
+      who.style.top = `${r.top - o.top + (Number(leaf.dataset.y) / box.height) * r.height}px`;
+    });
+    tree.addEventListener('pointerleave', () => (who.hidden = true));
+  });
+</script>
+
+<style>
+  .tree {
+    position: relative;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-inline: var(--space-4);
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  .stains {
+    opacity: 0.42;
+  }
+  .outline {
+    fill: #4a3422;
+    stroke: #4a3422;
+    stroke-width: 1.7;
+    stroke-linejoin: round;
+  }
+  .wood {
+    fill: #9a7650;
+  }
+  .sheen {
+    fill: #c9a67a;
+    opacity: 0.3;
+    transform: translate(-1.8px, -0.6px);
+  }
+  .leaves path {
+    stroke-width: 1.1;
+    stroke-linejoin: round;
+  }
+  .leaves .half {
+    stroke: none;
+    opacity: 0.45;
+  }
+  .leaves .rib {
+    fill: none;
+    stroke-width: 0.8;
+    stroke-linecap: round;
+  }
+  .tapes rect {
+    fill: #efe0c6;
+    stroke: #b7a27f;
+    stroke-width: 0.8;
+  }
+  .names text {
+    font: 500 17px/1 var(--font-sans);
+    fill: var(--chip);
+  }
+  .names a:hover text {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .who {
+    position: absolute;
+    transform: translate(-50%, calc(-100% - 18px));
+    padding: 2px var(--space-2);
+    border-radius: var(--radius-sm);
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 14px;
+    line-height: 20px;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+  .who[hidden] {
+    display: none;
+  }
+  @media (max-width: 1180px) {
+    .names text {
+      font-size: 19px;
+    }
+  }
+  @media (max-width: 900px) {
+    .tree {
+      overflow: hidden;
+      padding: 0;
+    }
+    svg {
+      width: 128%;
+      max-width: none;
+      margin-left: -14%;
+    }
+    .names {
+      display: none;
+    }
+  }
+</style>

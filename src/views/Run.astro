@@ -79,6 +79,7 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
       {run.runId} · {meta}
     </span>
     {run.claimSource && <ClaimSource source={run.claimSource} lang={lang} />}
+    {run.question?.kind === 'axiom' && run.question.note && <p class="t-small t-muted">{L(run.question.note, lang)}</p>}
     {run.question && <QuestionPositions measures={runMeasures(run)} lang={lang} open />}
     {
       draft && (

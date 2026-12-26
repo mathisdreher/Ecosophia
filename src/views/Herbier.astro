@@ -1,0 +1,132 @@
+---
+// Le Petit Herbier: one sheet per film. A question, the object it starts from,
+// the author, the book; the film itself once it is online (film.youtube in the
+// author's record).
+import Base from '../layouts/Base.astro';
+import Specimen from '../components/Specimen.astro';
+import BranchChip from '../components/BranchChip.astro';
+import { useUi } from '../i18n/ui.mjs';
+import { href } from '../lib/site.mjs';
+import { L, typo, yearLabel } from '../lib/text.mjs';
+import { loadCorpus, loadHerbier, lifespan } from '../lib/corpus.mjs';
+
+const { lang } = Astro.props;
+const { t } = useUi(lang);
+const c = loadCorpus();
+const sheets = loadHerbier();
+---
+
+<Base lang={lang} view="herbier" title={t('herbier.title')} description={`${t('herbier.line')}. ${t('herbier.lede')}`}>
+  <section class="page-head">
+    <h1 class="t-display">{t('herbier.title')}</h1>
+    <p class="line">{t('herbier.line')}</p>
+    <p class="t-lede">{t('herbier.lede')}</p>
+    <Specimen art="page-herbier" token="branch-technocritique" eager />
+  </section>
+
+  <ol class="sheets">
+    {
+      sheets.map((s, i) => (
+        <li class:list={['sheet', { flip: i % 2 === 1 }]} id={s.author}>
+          <Specimen art={s.object} token={s.a.token} wash="wide" />
+          <div class="text">
+            <h2>{L(s.question, lang)}</h2>
+            <div class="who">
+              <Specimen art={`portrait-${s.author}`} token={s.a.token} size={104} />
+              <Specimen art={`book-${s.author}`} token={s.a.token} size={104} title={s.work.title} />
+              <p>
+                <b>{s.a.name}</b> <span class="t-muted">{lifespan(s.a, lang)}</span>
+                <br />
+                <cite lang={s.work.lang ?? 'en'}>{typo(s.work.title, s.work.lang ?? 'en')}</cite> <span class="t-muted">{yearLabel(s.work)}</span>
+                <br />
+                {s.a.branch && <BranchChip branch={c.branchById[s.a.branch]} lang={lang} />}
+              </p>
+            </div>
+            <p class="row gap-6">
+              {s.youtube ? <a class="eco-btn" href={href(lang, 'author', s.author, 'film')}>{t('herbier.watch')}</a> : <span class="t-muted">{t('herbier.soon')}</span>}
+              <a class="link" href={href(lang, 'author', s.author)}>{t('herbier.page')}</a>
+            </p>
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+
+  <p class="made" slot="below">{t('herbier.note')}</p>
+</Base>
+
+<style>
+  .line {
+    font: italic 400 24px/32px var(--font-display);
+  }
+  .sheets {
+    display: flex;
+    flex-direction: column;
+    gap: 88px;
+    max-width: calc(1312px + 2 * var(--gutter));
+    margin: 0 auto;
+    padding: var(--space-8) var(--gutter) 104px;
+    list-style: none;
+  }
+  .sheet {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-8) var(--space-16);
+    scroll-margin-top: var(--space-8);
+  }
+  .sheet > :global(.specimen) {
+    aspect-ratio: 3 / 2;
+  }
+  .sheet.flip > :global(.specimen) {
+    order: 2;
+  }
+  .text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+  h2 {
+    font: 600 clamp(28px, 3.2vw, 40px) / 1.15 var(--font-display);
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .who {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+  .who :global(.specimen) {
+    flex: none;
+  }
+  .who :global(.object) {
+    width: 92%;
+    height: 92%;
+  }
+  .who b {
+    font: 600 19px/26px var(--font-display);
+  }
+  .made {
+    max-width: 44em;
+    padding: var(--space-8) var(--gutter);
+    font-size: 14px;
+    line-height: 21px;
+    color: var(--ink-muted);
+  }
+  @media (max-width: 720px) {
+    .sheets {
+      gap: 72px;
+      padding-bottom: 72px;
+    }
+    .sheet {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-4);
+    }
+    .sheet.flip > :global(.specimen) {
+      order: 0;
+    }
+    .who {
+      flex-wrap: wrap;
+    }
+  }
+</style>
