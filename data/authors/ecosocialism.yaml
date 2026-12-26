@@ -106,8 +106,28 @@
   place: {city: {en: Mölndal, fr: Mölndal}, country: {en: Sweden, fr: Suède}, lat: 57.66, lon: 12.01}
   wikidata: Q5973460
   lede:
-    en: "Swedish historian at Lund University. Fossil Capital traces global warming back to the choice of steam over water power by British mill owners, a choice made to control labour rather than to save money."
-    fr: "Historien suédois à l'université de Lund. Fossil Capital fait remonter le réchauffement au choix de la vapeur plutôt que de l'énergie hydraulique par les filateurs britanniques, un choix fait pour contrôler le travail plus que pour économiser."
+    en: "Swedish scholar of human ecology at Lund University. Fossil Capital traces global warming back to the choice of steam over water power by British mill owners, a choice made, he argues, mainly to control labour, since water was cheaper."
+    fr: "Chercheur suédois en écologie humaine à l'université de Lund. Fossil Capital fait remonter le réchauffement au choix de la vapeur plutôt que de l'eau par les filateurs britanniques, un choix fait surtout, selon lui, pour contrôler le travail, puisque l'eau coûtait moins cher."
+  life:
+    - text:
+        en: "He was born in Mölndal, in the west of Sweden, in 1977. In 2014 he received his doctorate from Lund University, where Alf Hornborg supervised his thesis in human ecology on the rise of steam power in the British cotton industry between 1825 and 1848."
+        fr: "Il naît en 1977 à Mölndal, dans l'ouest de la Suède. En 2014, il obtient son doctorat à l'université de Lund, avec une thèse d'écologie humaine dirigée par Alf Hornborg, sur l'essor de la vapeur dans l'industrie cotonnière britannique entre 1825 et 1848."
+      sources: [ponte-malm, lund-malm-2014]
+    - text:
+        en: "The argument first came out in 2013, in the journal Historical Materialism. Verso published the book drawn from the thesis in 2016, and it received the Deutscher Memorial Prize the same year. He is associate professor and senior lecturer at Lund, in human ecology."
+        fr: "Il publie une première version de l'argument en 2013, dans la revue Historical Materialism. Le livre tiré de la thèse paraît chez Verso en 2016 et reçoit la même année le prix Deutscher. Il est maître de conférences à Lund, en écologie humaine."
+      sources: [malm-2013, malm-2016, deutscher-prize, lund-malm]
+  read:
+    work: malm-2016
+    text:
+      en: "Around 1830 British cotton mills began to leave the rivers for coal, and the river was the cheaper of the two. The engineer Robert Thom, who let artificial waterfalls at Greenock, reckoned in 1834 that steam in Glasgow cost nearly seven times as much, and about thirty of his falls had no tenant. Malm looks for what the owners were paying for. He calls water a flow: it costs little, but the mill has to go to it, often into a valley where there are no workers. Coal is a stock, which can be carted into town and burned at any hour. “Steam won because it augmented the power of some over others”, he writes (p. 267), and he names fossil capital the money that grows by burning coal, oil and gas. The strongest objection is a measurement. In 2024 Tara Jonell and three colleagues recalculated what the rivers could give: around Manchester some streams were used to the limit and beyond, so that scarcity probably pushed the mills towards steam. In the rest of the country water was plentiful, and they conclude that something else has to explain the change there."
+      fr: "Vers 1830, les filatures de coton britanniques commencent à quitter les rivières pour le charbon ; or la rivière était la moins chère des deux. L'ingénieur Robert Thom, qui louait des chutes d'eau artificielles à Greenock, estime en 1834 que la vapeur coûte à Glasgow près de sept fois le prix de l'eau, et une trentaine de ses chutes n'ont pas trouvé preneur. Malm cherche ce que les patrons payaient ainsi. Il appelle l'eau un flux : elle coûte peu, mais c'est à la filature d'aller vers elle, souvent dans une vallée sans ouvriers. Le charbon est un stock, que l'on transporte en ville et que l'on brûle à toute heure. La vapeur l'a emporté, écrit-il, parce qu'elle augmentait le pouvoir de quelques-uns sur les autres (p. 267), et il nomme capital fossile l'argent qui s'accroît en brûlant du charbon, du pétrole et du gaz. L'objection la plus forte est une mesure. En 2024, Tara Jonell et trois collègues ont recalculé ce que les rivières pouvaient donner : autour de Manchester, certaines étaient exploitées jusqu'à la limite et au-delà, si bien que la rareté a sans doute poussé les filatures vers la vapeur. Ailleurs dans le pays, l'eau abondait, et il faut, concluent-ils, chercher une autre explication. À notre connaissance, le livre n'est pas traduit en français ; L'Anthropocène contre l'histoire (La Fabrique, 2017) réunit des articles qui en reprennent la thèse."
+    sources: [malm-2013, jonell-2024, fabrique-malm-2017]
+  today:
+    text:
+      en: "Does the cheaper energy win? Sun and wind are flows, like the river, and they have become the cheap offer: in 2024 electricity from new large solar parks cost on average 41 per cent less than the cheapest fossil alternative. In 2025 sun and wind gave the European Union 30 per cent of its electricity, against 29 per cent for coal, oil and gas together, for the first time. In 2016 Malm wrote that one should not trust supply and demand to make the change, since investors would lose interest as the price fell. That hasn't happened yet on the scale he expected: new solar power in the EU grew every year from 2017 to 2024, then slipped by 0.7 per cent in 2025. His question remains useful for the cases where somebody still pays more. Sometimes the answer is plain, such as heat on a short winter day, when the sun gives little. The rest has to be looked at case by case."
+      fr: "L'énergie la moins chère gagne-t-elle ? Le soleil et le vent sont des flux, comme la rivière, et ce sont eux désormais qui coûtent le moins : en 2024, l'électricité des nouveaux grands parcs solaires revenait en moyenne 41 % moins cher que la moins chère des solutions fossiles. En 2025, le soleil et le vent ont fourni 30 % de l'électricité de l'Union européenne, contre 29 % pour le charbon, le pétrole et le gaz réunis, une première. En 2016, Malm écrivait qu'il ne fallait pas compter sur l'offre et la demande pour faire la transition, car les investisseurs se détourneraient à mesure que les prix baisseraient. Cela ne s'est pas produit, pour l'instant, à l'échelle qu'il prévoyait : dans l'Union européenne, les nouvelles installations solaires ont augmenté chaque année de 2017 à 2024, avant de reculer de 0,7 % en 2025. Sa question reste utile quand quelqu'un continue à payer plus cher. La réponse est parfois simple : se chauffer un jour d'hiver, quand le soleil donne peu. Le reste se regarde au cas par cas."
+    sources: [irena-2025, ember-2026, malm-2016, solarpower-europe-2025]
   seeds:
     - seed: fossil-capital
       text:
@@ -125,6 +145,7 @@
         fr: "Un mouvement qui s'interdit de s'en prendre aux biens renonce à une tactique que la plupart des mouvements passés ont employée."
       source: malm-2021
   works:
+    - {id: malm-2013, year: 2013, title: "The Origins of Fossil Capital: From Water to Steam in the British Cotton Industry", kind: article, in: "Historical Materialism 21(1), pp. 15-68", url: "https://geosci.uchicago.edu/~moyer/GEOS24705/Readings/From_water_to_steam.pdf", key: false}
     - id: malm-2014
       year: 2014
       title: "The Geology of Mankind? A Critique of the Anthropocene Narrative"

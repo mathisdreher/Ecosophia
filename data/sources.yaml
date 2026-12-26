@@ -1175,3 +1175,444 @@
   title: "German Public Electricity Generation in 2025: Wind and Solar Power Take the Lead"
   in: "press release, January 2026"
   url: https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/german-public-electricity-generation-in-2025-wind-and-solar-power-take-the-lead.html
+
+- id: muecke-2024
+  by: {en: "Stephen Muecke", fr: "Stephen Muecke"}
+  short: "Muecke"
+  year: 2024
+  kind: article
+  title: "Bruno Latour, 1947-2022"
+  in: "Royal Anthropological Institute, obituaries"
+  url: https://therai.org.uk/archives-and-manuscripts/obituaries/bruno-latour
+
+- id: shapin-2024
+  by: {en: "Steven Shapin", fr: "Steven Shapin"}
+  short: "Shapin"
+  year: 2024
+  kind: article
+  title: "A Serious Man"
+  in: "Journal of the History of Ideas Blog, 28 October 2024"
+  url: https://www.jhiblog.org/2024/10/28/a-serious-man/
+
+- id: nation-2022
+  by: {en: "The Nation", fr: "The Nation"}
+  short: "The Nation"
+  year: 2022
+  kind: article
+  title: "The Uncategorizable Bruno Latour (1947–2022)"
+  in: "The Nation, 18 October 2022"
+  url: https://www.thenation.com/article/society/bruno-latour-obituary-science/
+
+- id: s-composition-2022
+  by: {en: "S-composition", fr: "S-composition"}
+  short: "S-composition"
+  year: 2022
+  kind: report
+  title: "Le projet « Où atterrir ? »"
+  in: "presentation of the pilot project"
+  url: https://s-composition.eu/wp-content/uploads/2023/06/Ou%CC%80AtterrirDossier22.pdf
+
+- id: soc-2020
+  by: {en: "SOC, cartographers of the project", fr: "SOC, cartographes du projet"}
+  short: "SOC"
+  year: 2020
+  kind: article
+  title: "Où atterrir ? Les Nouveaux Cahiers de Doléances"
+  in: "s-o-c.fr"
+  url: http://s-o-c.fr/index.php/ncd/
+
+- id: lordon-2021
+  by: {en: "Frédéric Lordon", fr: "Frédéric Lordon"}
+  short: "Lordon"
+  year: 2021
+  kind: article
+  title: "Pleurnicher le vivant"
+  in: "Les blogs du Monde diplomatique, 29 September 2021"
+  url: https://blog.mondediplo.net/pleurnicher-le-vivant
+
+- id: stamenkovic-2019
+  by: {en: "Philippe Stamenkovic", fr: "Philippe Stamenkovic"}
+  short: "Stamenkovic"
+  year: 2019
+  kind: article
+  title: "Y a-t-il un pilote dans l'avion ? Sur le dernier opus « atterrant » de Bruno Latour"
+  in: "HAL, hal-02274505"
+  url: https://hal.science/hal-02274505v1
+
+- id: oekolandbau-2026
+  by: {en: "oekolandbau.de, German information site on organic farming", fr: "oekolandbau.de, site allemand d'information sur l'agriculture biologique"}
+  short: "oekolandbau.de"
+  year: 2026
+  kind: article
+  title: "Wasserschutz durch Ökolandbau: Initiative \"Ökobauern\" im Mangfalltal"
+  in: "28 August 2026"
+  url: https://www.oekolandbau.de/umwelt-und-gesellschaft/umweltleistungen-der-landwirtschaft/wasserschutz/wasserschutz-durch-oeko-landbau-im-mangfalltal/
+
+- id: grueneliga-2007
+  by: {en: "Grüne Liga", fr: "Grüne Liga"}
+  short: "Grüne Liga"
+  year: 2007
+  kind: report
+  title: "Wasserversorgung München im Mangfalltal"
+  in: "fact sheet, December 2007"
+  url: https://www.grueneliga.de/images/Wasser/Steckbriefe/wrrl_steckbrief_mangfall.pdf
+
+- id: barataud-2013
+  by: {en: "Fabienne Barataud et al.", fr: "Fabienne Barataud et al."}
+  short: "Barataud et al."
+  year: 2013
+  kind: article
+  title: "L'agriculture biologique pour préserver la qualité de l'eau ? Comparaison de trois cas emblématiques, en France et en Allemagne"
+  in: "Innovations Agronomiques 32"
+  url: https://orgprints.org/id/eprint/26018/1/Barataud_2013_CIAG_Vol32.pdf
+
+- id: apis-2025
+  by: {en: "Belgium, Cyprus, France, Greece, Hungary, Italy, Malta, Portugal, Romania, Spain", fr: "Belgique, Chypre, France, Grèce, Hongrie, Italie, Malte, Portugal, Roumanie, Espagne"}
+  short: "Ten European governments"
+  year: 2025
+  kind: report
+  title: "Manifesto towards an ambitious Critical Medicines Act to address shortages in the European Union"
+  in: "French Ministry of the Economy"
+  url: https://www.entreprises.gouv.fr/files/files/presse/2025/2025-0059%20Manifesto%20on%20Critical%20Medicines%20Act%20CMA.pdf
+
+- id: ohear-2020
+  by: {en: "Anthony O'Hear", fr: "Anthony O'Hear"}
+  short: "O'Hear"
+  year: 2020
+  kind: article
+  title: "Roger Scruton, 27 February 1944 – 12 January 2020"
+  in: "Biographical Memoirs of Fellows of the British Academy XIX, pp. 447-465"
+  url: https://www.thebritishacademy.ac.uk/documents/2740/19-Memoirs-21-Scruton.pdf
+
+- id: scruton-rsa-2012
+  by: {en: "Roger Scruton", fr: "Roger Scruton"}
+  short: "Scruton"
+  year: 2012
+  kind: article
+  title: "Green Philosophy"
+  in: "talk at the RSA, London, 28 February 2012, video"
+  url: https://archive.org/details/Green_Philosophy
+
+- id: desjardins-2013
+  by: {en: "Joe DesJardins", fr: "Joe DesJardins"}
+  short: "DesJardins"
+  year: 2013
+  kind: article
+  title: "How to Think Seriously About the Planet: The Case for an Environmental Conservatism"
+  in: "Notre Dame Philosophical Reviews, 1 February 2013"
+  url: https://ndpr.nd.edu/reviews/how-to-think-seriously-about-the-planet-the-case-for-an-environmental-conservatism/
+
+- id: keeling-2013
+  by: {en: "Paul Keeling", fr: "Paul Keeling"}
+  short: "Keeling"
+  year: 2013
+  kind: article
+  title: "Green Philosophy by Roger Scruton"
+  in: "Philosophy Now 98"
+  url: https://philosophynow.org/issues/98/Green_Philosophy_by_Roger_Scruton
+
+- id: byrne-2020
+  by: {en: "William F. Byrne", fr: "William F. Byrne"}
+  short: "Byrne"
+  year: 2020
+  kind: article
+  title: "Roger Scruton on How to Think Seriously About the Planet"
+  in: "The Imaginative Conservative, July 2020"
+  url: https://theimaginativeconservative.org/2020/07/how-to-think-seriously-about-the-planet-environmental-conservatism-roger-scruton-2020-william-f-byrne.html
+
+- id: kirk-2013
+  by: {en: "The University Bookman", fr: "The University Bookman"}
+  short: "University Bookman"
+  year: 2013
+  kind: article
+  title: "Think Local, Act Local"
+  in: "The Russell Kirk Center, 10 February 2013"
+  url: https://kirkcenter.org/reviews/think-local-act-local/
+
+- id: allitt-2015
+  by: {en: "Patrick Allitt", fr: "Patrick Allitt"}
+  short: "Allitt"
+  year: 2015
+  kind: article
+  title: "The Conservationism You Can Believe In"
+  in: "Law & Liberty, 16 March 2015"
+  url: https://www.lawliberty.org/2015/03/16/the-conservationism-you-can-believe-in/
+
+- id: dunn-2013
+  by: {en: "Graham Dunn", fr: "Graham Dunn"}
+  short: "Dunn"
+  year: 2013
+  kind: article
+  title: "A Critique of Roger Scruton's ‘Green Philosophy’: Conservationist conservatism or contradictory conservatism?"
+  in: "Queen's Political Review 1, pp. 69-80"
+  url: https://queenspoliticalreview.wordpress.com/wp-content/uploads/2013/10/qpr-1-2013-a-critique-of-roger-scruton_s-green-philosophy-g-dunn.pdf
+
+- id: baggini-2011
+  by: {en: "Julian Baggini", fr: "Julian Baggini"}
+  short: "Baggini"
+  year: 2011
+  kind: article
+  title: "Shades of green"
+  in: "Financial Times, December 2011, on the author's site"
+  url: https://julianbaggini.com/shades-of-green
+
+- id: hannis-2012
+  by: {en: "Mike Hannis", fr: "Mike Hannis"}
+  short: "Hannis"
+  year: 2012
+  kind: article
+  title: "Green Conservatism"
+  in: "The Land 13, winter 2012-13"
+  url: https://www.thelandmagazine.org.uk/articles/green-conservatism
+
+- id: ree-2011
+  by: {en: "Jonathan Rée", fr: "Jonathan Rée"}
+  short: "Rée"
+  year: 2011
+  kind: article
+  title: "Green Philosophy by Roger Scruton, review"
+  in: "The Guardian, 28 December 2011"
+  url: https://www.theguardian.com/books/2011/dec/28/green-philosophy-roger-scruton-review
+
+- id: standish-2013
+  by: {en: "Dominic Standish", fr: "Dominic Standish"}
+  short: "Standish"
+  year: 2013
+  kind: article
+  title: "Green, but not very philosophical"
+  in: "review for the Manchester Salon, 22 April 2013"
+  url: https://dstandish.com/2013/04/22/book-review-of-roger-scrutons-green-philosophy-weaknesses-in-thinking-seriously-about-the-planet/
+
+- id: lse-2026
+  by: {en: "Grace Parker", fr: "Grace Parker"}
+  short: "Parker"
+  year: 2026
+  kind: article
+  title: "Women and environmental activism: the National Federation of Women's Institutes"
+  in: "LSE History, 22 July 2026"
+  url: https://blogs.lse.ac.uk/lsehistory/2026/07/22/women-and-environmental-activism-the-national-federation-of-womens-institutes/
+
+- id: kbt-2012
+  by: {en: "Keep Britain Tidy", fr: "Keep Britain Tidy"}
+  short: "Keep Britain Tidy"
+  year: 2012
+  kind: report
+  title: "The Little Book of Litter: An Essential Guide"
+  in: "Wigan, pp. 8-9"
+  url: https://www.greenflagaward.org/media/1868/little-book-of-litter.pdf
+
+- id: rijksoverheid-statiegeld
+  by: {en: "Government of the Netherlands", fr: "Gouvernement des Pays-Bas"}
+  short: "Rijksoverheid"
+  year: 2026
+  kind: article
+  title: "Verpakkingen en verpakkingsafval"
+  in: "rijksoverheid.nl, read in December 2026"
+  url: https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/afval/verpakkingen-en-verpakkingsafval
+
+- id: rws-2025
+  by: {en: "Rijkswaterstaat", fr: "Rijkswaterstaat"}
+  short: "Rijkswaterstaat"
+  year: 2025
+  kind: report
+  title: "Monitoring drankverpakkingen in het zwerfafval"
+  in: "memo to the Dutch Parliament, 6 March 2025"
+  url: https://www.tweedekamer.nl/downloads/document?id=2025D16737
+
+- id: cedelft-2025
+  by: {en: "CE Delft", fr: "CE Delft"}
+  short: "CE Delft"
+  year: 2025
+  kind: report
+  title: "Evaluatie statiegeld"
+  in: "February 2025"
+  url: https://ce.nl/wp-content/uploads/2025/04/CE_Delft_240379_Evaluatie_statiegeld_Def-1.pdf
+
+- id: greendreamer-2022
+  by: {en: "Catriona Sandilands, interviewed by Kamea Chayne", fr: "Catriona Sandilands, entretien avec Kamea Chayne"}
+  short: "Sandilands, Green Dreamer"
+  year: 2022
+  kind: article
+  title: "Botanical colonialism and biocultural histories"
+  in: "Green Dreamer, episode 362, 27 June 2022"
+  url: https://www.greendreamer.com/podcast/catriona-sandilands-queer-ecologies
+
+- id: loe-2023
+  by: {en: "Catriona Sandilands, interviewed by Aynsley O'Neill", fr: "Catriona Sandilands, entretien avec Aynsley O'Neill"}
+  short: "Sandilands, Living on Earth"
+  year: 2023
+  kind: article
+  title: "An Introduction to Queer Ecology"
+  in: "Living on Earth, 23 June 2023, transcript"
+  url: https://www.yorku.ca/euc/news-story/an-introduction-to-queer-ecology/
+
+- id: york-2026
+  by: {en: "York University, Toronto", fr: "Université York, Toronto"}
+  short: "York University"
+  year: 2026
+  kind: article
+  title: "Catriona Sandilands"
+  in: "faculty page, read in December 2026"
+  url: https://www.yorku.ca/euc/faculty/catriona-a-h-sandilands/
+
+- id: york-2010
+  by: {en: "Sandra McLean", fr: "Sandra McLean"}
+  short: "McLean"
+  year: 2010
+  kind: article
+  title: "SSHRC-funded book challenges notions about 'normal' sex and the environment"
+  in: "York University, 28 June 2010"
+  url: https://www.yorku.ca/research/2010/06/28/sshrc-funded-book-challenges-notions-about-normal-sex-and-the-environment-2/
+
+- id: trudeau-2016
+  by: {en: "Pierre Elliott Trudeau Foundation", fr: "Fondation Pierre Elliott Trudeau"}
+  short: "Trudeau Foundation"
+  year: 2016
+  kind: article
+  title: "Catriona Sandilands"
+  in: "page of the 2016 Fellow, read in December 2026"
+  url: https://www.trudeaufoundation.ca/member/catriona-sandilands
+
+- id: gaard-2020
+  by: {en: "Greta Gaard", fr: "Greta Gaard"}
+  short: "Gaard"
+  year: 2020
+  kind: chapter
+  title: "Preface"
+  in: "Douglas A. Vakoch (ed.), Transecology, Routledge; it quotes p. 5 of Queer Ecologies"
+  url: https://doi.org/10.4324/9780429023811
+
+- id: seymour-2020
+  by: {en: "Nicole Seymour", fr: "Nicole Seymour"}
+  short: "Seymour"
+  year: 2020
+  kind: article
+  title: "Black Lives, Black Birds, and the Unfinished Work of Queer Ecologies"
+  in: "NiCHE, 30 June 2020"
+  url: https://niche-canada.org/2020/06/30/black-lives-black-birds-and-the-unfinished-work-of-queer-ecologies/
+
+- id: garrard-2010
+  by: {en: "Greg Garrard", fr: "Greg Garrard"}
+  short: "Garrard"
+  year: 2010
+  kind: article
+  title: "How Queer Is Green?"
+  in: "Configurations 18(1-2), abstract"
+  url: https://researchspace.bathspa.ac.uk/669
+
+- id: mccray-2011
+  by: {en: "Brigitte McCray", fr: "Brigitte McCray"}
+  short: "McCray"
+  year: 2011
+  kind: article
+  title: "Book Review: Queer Ecologies"
+  in: "Ecozon@ 2(2)"
+  url: https://ecozona.eu/article/download/440/458/787
+
+- id: qwien-2024
+  by: {en: "QWIEN, for the Austrian Ministry of Justice", fr: "QWIEN, pour le ministère autrichien de la Justice"}
+  short: "QWIEN"
+  year: 2024
+  kind: report
+  title: "Befreiter Regenbogen. Die Beseitigung von Verfolgung und Diskriminierung in Österreich 1945-2024"
+  in: "Vienna, June 2024"
+  url: https://bmj.gv.at/dam/jcr:21cd4f18-9e49-4e76-bfbc-e53ffe6bccb5/Befreiter%20Regenbogen_Studie%20Zentrum%20QWIEN.pdf
+
+- id: wien-2026
+  by: {en: "City of Vienna", fr: "Ville de Vienne"}
+  short: "City of Vienna"
+  year: 2026
+  kind: article
+  title: "Diversity-themed traffic lights in Vienna"
+  in: "page updated on 19 June 2026"
+  url: https://www.wien.gv.at/en/transportation/diversity-themed-traffic-lights
+
+- id: orf-2025
+  by: {en: "ORF Wien", fr: "ORF Wien"}
+  short: "ORF Wien"
+  year: 2025
+  kind: article
+  title: "Ampelpärchen leuchten seit zehn Jahren"
+  in: "11 May 2025"
+  url: https://wien.orf.at/stories/3303434/
+
+- id: ponte-malm
+  by: {en: "Ponte alle Grazie", fr: "Ponte alle Grazie"}
+  short: "Ponte alle Grazie"
+  year: 2026
+  kind: article
+  title: "Andreas Malm"
+  in: "his Italian publisher's page"
+  url: https://www.ponteallegrazie.it/autore/andreas-malm.html
+
+- id: lund-malm-2014
+  by: {en: "Lund University", fr: "Université de Lund"}
+  short: "Lund University"
+  year: 2014
+  kind: article
+  title: "Fossil Capital: The Rise of Steam-Power in the British Cotton Industry, c. 1825-1848, and the Roots of Global Warming (thesis record)"
+  in: "Lund University Publications"
+  url: https://lup.lub.lu.se/record/4250823
+
+- id: lund-malm
+  by: {en: "Lund University", fr: "Université de Lund"}
+  short: "Lund University"
+  year: 2026
+  kind: article
+  title: "Andreas Malm"
+  in: "Department of Human Geography and Human Ecology"
+  url: https://www.keg.lu.se/en/andreas-malm
+
+- id: deutscher-prize
+  by: {en: "Deutscher Memorial Prize", fr: "Prix Deutscher"}
+  short: "Deutscher Memorial Prize"
+  year: 2026
+  kind: article
+  title: "Past Recipients"
+  in: "deutscherprize.org.uk"
+  url: http://www.deutscherprize.org.uk/wp/past-recipients/
+
+- id: jonell-2024
+  by: {en: "Tara N. Jonell, Peter Jones, Adam Lucas and Simon Naylor", fr: "Tara N. Jonell, Peter Jones, Adam Lucas et Simon Naylor"}
+  short: "Jonell et al."
+  year: 2024
+  kind: article
+  title: "Limited waterpower contributed to rise of steam power in British “Cottonopolis”"
+  in: "PNAS Nexus, 16 July 2024"
+  url: https://doi.org/10.1093/pnasnexus/pgae251
+
+- id: fabrique-malm-2017
+  by: {en: "La Fabrique", fr: "La Fabrique"}
+  short: "La Fabrique"
+  year: 2017
+  kind: article
+  title: "L'anthropocène contre l'histoire"
+  in: "publisher's page"
+  url: https://lafabrique.fr/lanthropocene-contre-lhistoire/
+
+- id: irena-2025
+  by: {en: "International Renewable Energy Agency", fr: "Agence internationale pour les énergies renouvelables"}
+  short: "IRENA"
+  year: 2025
+  kind: report
+  title: "Renewable Power Generation Costs in 2024"
+  in: "IRENA, July 2025"
+  url: https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024
+
+- id: solarpower-europe-2025
+  by: {en: "SolarPower Europe", fr: "SolarPower Europe"}
+  short: "SolarPower Europe"
+  year: 2025
+  kind: article
+  title: "New report: EU hits 2025 solar target but market contraction puts 2030 goal at risk"
+  in: "press release, December 2025"
+  url: https://www.solarpowereurope.org/press-releases/new-report-eu-hits-2025-solar-target-but-market-contraction-puts-2030-goal-at-risk
+
+- id: ember-2026
+  by: {en: "Ember", fr: "Ember"}
+  short: "Ember"
+  year: 2026
+  kind: report
+  title: "European Electricity Review 2026"
+  in: "Ember, January 2026"
+  url: https://ember-energy.org/latest-insights/european-electricity-review-2026/2025-at-a-glance/
