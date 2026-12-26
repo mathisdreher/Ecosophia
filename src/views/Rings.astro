@@ -73,7 +73,7 @@ const trunkTo = 1975;
         <div class="axis" aria-hidden="true">
           <span class="axis-name eco-meta">{t('rings.axis')}</span>
           <div class="axis-track">
-            {ticks.map((y) => <span class="eco-meta" style={`left: ${pct(y)}%`}>{y}</span>)}
+            {ticks.map((y) => <span class:list={['eco-meta', { half: y % 100 !== 0 }]} style={`left: ${pct(y)}%`}>{y}</span>)}
           </div>
         </div>
         <ol class="rows">
@@ -96,7 +96,7 @@ const trunkTo = 1975;
                   <span class="who">
                     <a class="name" href={href(lang, 'author', r.a.id)}>{r.a.name}</a>
                     <span class="eco-meta">
-                      {lifespan(r.a, lang)} · {groupLabel(r.a)}
+                      {lifespan(r.a, lang)}<span class="wide"> · {groupLabel(r.a)}</span>
                     </span>
                   </span>
                   <span class="track" aria-hidden="true">
@@ -369,7 +369,33 @@ const trunkTo = 1975;
   }
   @media (max-width: 720px) {
     .chart {
-      --name-w: 150px;
+      --name-w: 128px;
+      min-width: 0;
+    }
+    .scroller {
+      overflow: visible;
+    }
+    .axis {
+      top: 43px;
+    }
+    .half,
+    .wide {
+      display: none;
+    }
+    .track .dot {
+      width: 7px;
+      height: 7px;
+      box-shadow: 0 0 0 1px var(--paper);
+    }
+    .legend {
+      gap: 0 var(--space-4);
+    }
+    .order label {
+      min-height: 44px;
+      font-size: 16px;
+    }
+    .name {
+      font-size: 15px;
     }
   }
 </style>

@@ -295,7 +295,7 @@ export function dataPage(lang, s) {
           id: 'privacy',
           h: 'Vie privée',
           p: [
-            "Ce site ne dépose aucun cookie et ne charge rien depuis un tiers, ni police distante ni mesure d'audience. Vos choix de thème et de langue sont enregistrés dans votre navigateur, et nulle part ailleurs.",
+            "Ce site ne dépose aucun cookie et ne charge rien depuis un tiers, ni police distante ni mesure d'audience. Seule exception, les films : ils viennent de YouTube, et rien n'en est chargé avant que vous ne lanciez la lecture. Vos choix de thème et de langue sont enregistrés dans votre navigateur, et nulle part ailleurs.",
           ],
         },
         {
@@ -337,7 +337,7 @@ export function dataPage(lang, s) {
         id: 'privacy',
         h: 'Privacy',
         p: [
-          'This site sets no cookie and loads nothing from a third party, neither remote fonts nor analytics. Your choices of theme and language are stored in your browser and nowhere else.',
+          'This site sets no cookie and loads nothing from a third party, neither remote fonts nor analytics. The one exception is the films, which come from YouTube, and nothing of them is loaded until you press play. Your choices of theme and language are stored in your browser and nowhere else.',
         ],
       },
       {

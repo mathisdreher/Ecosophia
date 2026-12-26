@@ -168,6 +168,10 @@ const countries = [...countryMap]
       }
     </div>
 
+    <div class="place" data-place aria-live="polite">
+      <p class="t-small t-muted">{lang === 'fr' ? 'Choisissez un point sur une carte pour lire qui y est né.' : 'Choose a marker on a map to read who was born there.'}</p>
+    </div>
+
     <div class="stack gap-3 regions">
       <div class="stack gap-1">
         <h2 class="t-heading">{t('terrain.regionsTitle')}</h2>
@@ -191,6 +195,8 @@ const countries = [...countryMap]
         <h2 class="t-heading">{t('terrain.byCountry')}</h2>
         <p class="t-small t-muted">{t('terrain.countryNote')}</p>
       </div>
+      <details data-fold open>
+      <summary>{lang === 'fr' ? `Voir les ${countries.length} pays` : `See the ${countries.length} countries`}</summary>
       <div class="countries">
         {
           countries.map((country) => (
@@ -216,6 +222,7 @@ const countries = [...countryMap]
           ))
         }
       </div>
+      </details>
     </div>
 
     {
@@ -241,6 +248,33 @@ const countries = [...countryMap]
 <script>
   const legend = document.querySelector<HTMLElement>('[data-terrain-legend]');
   const maps = document.querySelector<HTMLElement>('[data-terrain-maps]');
+  const place = document.querySelector<HTMLElement>('[data-place]');
+  // A marker opens its town under the maps. Towns lie close together, so the
+  // nearest marker to the pointer or the finger is the one that answers.
+  maps?.querySelectorAll('svg').forEach((svg) =>
+    svg.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      const r = svg.getBoundingClientRect();
+      const k = r.width / svg.viewBox.baseVal.width;
+      const at = (m: SVGElement) => {
+        const c = m.querySelector<SVGCircleElement>('.disc')!;
+        return Math.hypot(r.left + c.cx.baseVal.value * k - e.clientX, r.top + c.cy.baseVal.value * k - e.clientY);
+      };
+      const all = [...svg.querySelectorAll<SVGElement>('.marker')].filter((m) => !maps.classList.contains('filtered') || m.classList.contains('match'));
+      if (!all.length || !place) return;
+      const near = all.reduce((a, b) => (at(b) < at(a) ? b : a));
+      if (at(near) > 40) return;
+      const town = document.getElementById(near.getAttribute('href')!.slice(1));
+      if (!town) return;
+      e.preventDefault();
+      maps.querySelectorAll('.marker').forEach((m) => m.classList.toggle('is-chosen', m === near));
+      const copy = document.createElement('div');
+      copy.className = 'town';
+      copy.append(...[...town.childNodes].map((n) => n.cloneNode(true)));
+      place.replaceChildren(copy);
+      place.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }),
+  );
   if (legend && maps) {
     const keys = [...legend.querySelectorAll<HTMLButtonElement>('button')];
     legend.addEventListener('click', (e) => {
@@ -396,6 +430,20 @@ const countries = [...countryMap]
     paint-order: stroke;
     pointer-events: none;
   }
+  .place {
+    min-height: 44px;
+    scroll-margin: 72px 0 24px;
+  }
+  .place :global(.town) {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+  .place :global(.city) {
+    font: 600 20px/26px var(--font-display);
+    color: var(--ink);
+  }
+  .marker.is-chosen .disc,
   .marker:hover .disc,
   .marker:focus-visible .disc {
     stroke: var(--ink);
@@ -451,6 +499,21 @@ const countries = [...countryMap]
   @media (max-width: 900px) {
     .maps {
       grid-template-columns: minmax(0, 1fr);
+    }
+    .legend {
+      flex-wrap: nowrap;
+      margin-inline: calc(-1 * var(--gutter));
+      padding-inline: var(--gutter);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .key {
+      flex: none;
+      min-height: 44px;
+      font-size: 15px;
+    }
+    .map.world text {
+      display: none;
     }
   }
 </style>

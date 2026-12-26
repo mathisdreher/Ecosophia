@@ -405,16 +405,31 @@ body > footer {
 }
 
 @media (max-width: 860px) {
+  html {
+    scroll-padding-top: 64px;
+  }
+  h1,
+  h2,
+  h3 {
+    hyphens: auto;
+    overflow-wrap: break-word;
+    hyphenate-limit-chars: 12 5 4;
+  }
+  /* The tabs stay in reach while the logo scrolls away. */
   .site-header {
+    position: sticky;
+    top: -78px;
+    z-index: 20;
     padding-top: var(--space-2);
     gap: 0 var(--space-4);
+    background: var(--paper);
   }
   .site-logo {
-    margin-bottom: -20px;
+    margin-bottom: -22px;
   }
   .site-logo svg {
-    width: 140px;
-    height: 77px;
+    width: 124px;
+    height: 68px;
   }
   .header-tools {
     margin-bottom: 0;
@@ -426,11 +441,20 @@ body > footer {
     flex-wrap: nowrap;
     justify-content: space-between;
     gap: 0;
-    margin-top: 22px;
+    margin-top: 24px;
   }
   .eco-tab {
     padding: 0 2px;
     font-size: 15px;
+  }
+  /* iOS zooms into any field set below 16px */
+  input,
+  select {
+    font-size: 16px !important;
+  }
+  main select,
+  main input[type="search"] {
+    min-height: 44px !important;
   }
   .map-tabs {
     padding-left: var(--gutter);
@@ -909,14 +933,27 @@ a.eco-seed:hover {
   .page-head {
     padding-top: var(--space-12);
   }
+  .map-tabs ~ .page-head {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-6);
+  }
+  /* Title and drawing share the first row, the text takes the full width. */
   .page-head:has(> .specimen) {
-    display: flex;
+    grid-template-columns: minmax(0, 1fr) 112px;
+    align-items: center;
+    column-gap: var(--space-4);
+    padding-top: var(--space-8);
+  }
+  .page-head:has(> .specimen) > * {
+    grid-column: 1 / -1;
+  }
+  .page-head:has(> .specimen) > h1 {
+    grid-column: 1;
+    grid-row: 1;
   }
   .page-head > .specimen {
-    order: -1;
-    align-self: flex-start;
-    width: 168px;
-    margin-left: -10px;
+    grid-column: 2;
+    grid-row: 1;
   }
 }
 .page-body {
@@ -965,6 +1002,17 @@ a.eco-seed:hover {
 }
 .eco-table td.nowrap {
   white-space: nowrap;
+}
+/* Folded on a phone, open on a wide screen (script in Base.astro) */
+details[data-fold] > summary {
+  cursor: pointer;
+  padding: 10px 0;
+  font-weight: 500;
+}
+@media (min-width: 861px) {
+  details[data-fold] > summary {
+    display: none;
+  }
 }
 details.table-view > summary {
   cursor: pointer;

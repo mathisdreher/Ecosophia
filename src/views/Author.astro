@@ -71,6 +71,10 @@ const jsonLd = {
   ...(a.wikidata ? { sameAs: [`https://www.wikidata.org/wiki/${a.wikidata}`] } : {}),
 };
 const reportUrl = `${SITE.repoUrl}/issues/new?template=correction.yml&title=${encodeURIComponent(`${a.name}: `)}&page=${encodeURIComponent(a.name)}`;
+// Where to go next: the authors this one is tied to, then the same school.
+const tied = [...a.inLinks, ...a.outLinks].filter((l) => l.status !== 'to-verify').map((l) => (l.from === a.id ? l.to : l.from));
+const around = a.layer === 'leaf' ? c.branchById[a.branch].authors : a.layer === 'root' ? c.rootGroupById[a.root].authors : c.authors.filter((x) => x.layer === 'trunk');
+const next = [...new Set([...tied, ...around.map((x) => x.id)])].filter((x) => x !== a.id).slice(0, 4).map((x) => c.authorById[x]);
 const seedsTitle = t(`author.seeds.${seeds.length}`);
 const portrait = portraitOf(a);
 const sheet = loadHerbier().find((s) => s.author === a.id);
@@ -111,15 +115,9 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
       {
         film && (
           <figure class="film" id="film">
-            <div class="film-frame">
-              <iframe
-                src={`https://www.youtube-nocookie.com/embed/${film.youtube}?rel=0`}
-                title={t('author.filmTitle', { name: a.name })}
-                loading="lazy"
-                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              />
+            <div class="film-frame" data-film={film.youtube} data-title={t('author.filmTitle', { name: a.name })}>
+              {sheet && <Specimen art={sheet.object} token={a.token} wash="wide" eager />}
+              <button type="button" class="eco-btn">{t('herbier.watch')}</button>
             </div>
             <figcaption class="eco-meta">{t('author.filmNote')}</figcaption>
           </figure>
@@ -227,6 +225,20 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
         )
       }
     </aside>
+
+    <nav class="next" aria-labelledby="next-title">
+      <h2 class="t-heading" id="next-title">{t('author.next')}</h2>
+      <ul>
+        {next.map((x) => (
+          <li>
+            <a href={href(lang, 'author', x.id)}>
+              <Face author={x} lang={lang} small />
+              <span>{x.name}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
   </section>
 
   <div class="below-grid" slot="below">
@@ -308,6 +320,22 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
   </div>
 </Base>
 
+<script>
+  // The film comes from YouTube only once the reader asks for it.
+  document.querySelectorAll<HTMLElement>('[data-film]').forEach((box) => {
+    box.querySelector('button')?.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.film}?rel=0&autoplay=1`;
+      f.title = box.dataset.title ?? '';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
+      f.focus();
+    });
+  });
+</script>
+
 <style>
   .leaf-page {
     display: grid;
@@ -366,6 +394,29 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
     font-family: var(--font-display);
     font-size: 1.35rem;
   }
+  .next {
+    grid-column: 1 / -1;
+    margin-top: var(--space-12);
+  }
+  .next ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    gap: var(--space-4) var(--space-6);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .next a {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    font: 600 19px/24px var(--font-display);
+  }
+  .next a:hover span:last-child {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
   .film {
     margin: 12px 0 0;
     display: flex;
@@ -376,6 +427,16 @@ const runs = loadClearing().published.filter((r) => r.voices.some((v) => v.autho
     position: relative;
     aspect-ratio: 16 / 9;
     background: var(--paper-raised);
+  }
+  .film-frame > :global(.specimen) {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .film-frame .eco-btn {
+    position: absolute;
+    left: 50%;
+    bottom: var(--space-6);
+    transform: translateX(-50%);
   }
   .film-frame iframe {
     position: absolute;

@@ -73,26 +73,43 @@ const all = [...boughs, ...shoots];
       }
     </g>
   </svg>
-  <span class="who" aria-hidden="true" hidden></span>
+  <a class="who" aria-hidden="true" tabindex="-1" hidden></a>
 </figure>
 
 <script>
   // The name of an author appears next to the leaf under the pointer.
   document.querySelectorAll<HTMLElement>('[data-tree]').forEach((tree) => {
     const svg = tree.querySelector('svg')!;
-    const who = tree.querySelector<HTMLElement>('.who')!;
+    const who = tree.querySelector<HTMLAnchorElement>('.who')!;
     const box = svg.viewBox.baseVal;
-    tree.addEventListener('pointerover', (e) => {
-      const leaf = (e.target as Element).closest<SVGAElement>('.leaves a');
+    const leaves = [...tree.querySelectorAll<SVGAElement>('.leaves a')];
+    const show = (leaf: SVGAElement | null | undefined) => {
       who.hidden = !leaf;
       if (!leaf) return;
       const r = svg.getBoundingClientRect();
       const o = tree.getBoundingClientRect();
       who.textContent = leaf.dataset.name!;
-      who.style.left = `${r.left - o.left + (Number(leaf.dataset.x) / box.width) * r.width}px`;
+      who.href = leaf.getAttribute('href')!;
+      const x = r.left - o.left + (Number(leaf.dataset.x) / box.width) * r.width;
+      const half = who.offsetWidth / 2 + 8;
+      who.style.left = `${Math.max(half, Math.min(o.width - half, x))}px`;
       who.style.top = `${r.top - o.top + (Number(leaf.dataset.y) / box.height) * r.height}px`;
-    });
-    tree.addEventListener('pointerleave', () => (who.hidden = true));
+    };
+    if (matchMedia('(hover: hover)').matches) {
+      tree.addEventListener('pointerover', (e) => show((e.target as Element).closest<SVGAElement>('.leaves a')));
+      tree.addEventListener('pointerleave', () => show(null));
+    } else {
+      // A finger is wider than a leaf: the first tap names the nearest author,
+      // and the name is the link.
+      svg.addEventListener('click', (e) => {
+        if ((e.target as Element).closest('.names a')) return;
+        e.preventDefault();
+        const r = svg.getBoundingClientRect();
+        const at = (l: SVGAElement) => Math.hypot(r.left + (Number(l.dataset.x) / box.width) * r.width - e.clientX, r.top + (Number(l.dataset.y) / box.height) * r.height - e.clientY);
+        const near = leaves.reduce((a, b) => (at(b) < at(a) ? b : a));
+        show(at(near) < 44 ? near : null);
+      });
+    }
   });
 </script>
 
@@ -164,6 +181,17 @@ const all = [...boughs, ...shoots];
     line-height: 20px;
     white-space: nowrap;
     pointer-events: none;
+  }
+  @media (hover: none) {
+    .who {
+      padding: 10px var(--space-4);
+      border-radius: var(--radius-md);
+      font-size: 16px;
+      pointer-events: auto;
+    }
+    .who::after {
+      content: " →";
+    }
   }
   .who[hidden] {
     display: none;

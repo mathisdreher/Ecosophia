@@ -46,7 +46,7 @@ const points = [...byAuthor.entries()].map(([id, scores]) => {
     url: href(lang, 'author', id),
     scores: Object.fromEntries(CANOPY_AXES.map((axis) => [axis, scores[axis]?.score ?? null])),
     medians: branchMedian[b.id],
-    face: portraitOf(a).src ? withBase(portraitOf(a).src) : null,
+    face: portraitOf(a).small ? withBase(portraitOf(a).small) : null,
     dates: lifespan(a, lang),
     readings: Object.fromEntries(
       CANOPY_AXES.filter((axis) => scores[axis]).map((axis) => [axis, { note: L(scores[axis].note, lang), work: citeText(c.sources.get(scores[axis].source), lang, { withAuthor: false }) }]),
@@ -152,39 +152,33 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
   <div slot="below" class="below-grid">
     <div class="below-col wide">
       <div class="below-head">
-        <span class="label humus">{t('canopy.readingsLabel')}</span>
         <h2 class="t-heading">{t('canopy.readingsTitle')}</h2>
       </div>
       <p class="text">{t('canopy.readings')}</p>
-      <div class="table-wrap">
-        <table class="eco-table readings">
-          <thead>
-            <tr>
-              <th scope="col">{t('canopy.author')}</th>
-              <th scope="col">{t('canopy.axis')}</th>
-              <th scope="col">{t('canopy.score')}</th>
-              <th scope="col">{t('canopy.reading')}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((p) => (
-              <tr id={`reading-${p.author}-${p.axis}`}>
-                <th scope="row">
-                  <a class="strong-link" href={href(lang, 'author', p.author)}>{c.authorById[p.author].name}</a>
-                </th>
-                <td>{axes[p.axis].name}</td>
-                <td class="num">{p.score}</td>
-                <td>
-                  {L(p.note, lang)}{' '}
-                  <span class="eco-meta">
-                    <Fragment set:html={citeHtml(c.sources.get(p.source), lang)} />
-                  </span>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      {
+        branchesShown.map((b) => (
+          <details class="school">
+            <summary>
+              <BranchChip branch={b} lang={lang} link={false} />
+            </summary>
+            <div class="people">
+              {b.authors.filter((a) => rows.some((p) => p.author === a.id)).map((a) => (
+                <div id={`reading-${a.id}`}>
+                  <h3><a href={href(lang, 'author', a.id)}>{a.name}</a></h3>
+                  <dl>
+                    {rows.filter((p) => p.author === a.id).map((p) => (
+                      <>
+                        <dt>{axes[p.axis].name} <span class="num">{p.score}</span></dt>
+                        <dd>{L(p.note, lang)} <span class="t-muted" set:html={citeHtml(c.sources.get(p.source), lang)} /></dd>
+                      </>
+                    ))}
+                  </dl>
+                </div>
+              ))}
+            </div>
+          </details>
+        ))
+      }
     </div>
   </div>
 </Base>
@@ -203,6 +197,19 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
     const hint = hover.textContent;
     const filterWord = thirdLabel.textContent;
     const NS = 'http://www.w3.org/2000/svg';
+    // On a phone the drawing shrinks by half, so its type and markers grow.
+    const small = matchMedia('(max-width: 720px)').matches;
+    const [R, CH, UP] = small ? [11, 11.6, 21] : [7, 6.4, 11];
+    if (small) {
+      // Room above and below the frame for the ends of the vertical axis.
+      svg.setAttribute('viewBox', '0 -14 680 600');
+      const put = (sel: string, y: number) => svg.querySelector(sel)!.setAttribute('y', String(y));
+      put('[data-y-high]', 10);
+      put('[data-y-low]', 503);
+      put('[data-x-low]', 540);
+      put('[data-x-high]', 540);
+      put('[data-x-name]', 572);
+    }
     const X = (v: number) => 70 + (v / 100) * 580;
     const Y = (v: number) => 480 - (v / 100) * 460;
     const set = (sel: string, text: string) => (svg.querySelector(sel)!.textContent = text);
@@ -216,7 +223,6 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
       const face = card.querySelector<HTMLImageElement>('[data-card-face]')!;
       face.hidden = !p.face;
       if (p.face) face.src = p.face;
-      face.style.borderColor = `var(--${p.token})`;
       const link = card.querySelector<HTMLAnchorElement>('[data-card-link]')!;
       link.textContent = p.name;
       link.href = p.url;
@@ -235,6 +241,7 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
       card.hidden = false;
       hover.hidden = true;
       draw();
+      if (small) card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     };
     find.addEventListener('change', () => {
       const p = data.points.find((x: any) => x.name.toLowerCase() === find.value.trim().toLowerCase());
@@ -270,7 +277,7 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
         shown.push({ p, cx: X(xv), cy: Y(yv), filled: p.scores[xa] != null && p.scores[ya] != null });
       }
       shown.sort((a, b) => Number(b.filled) - Number(a.filled));
-      const boxes: number[][] = shown.map(({ cx, cy }) => [cx - 8, cy - 8, cx + 8, cy + 8]);
+      const boxes: number[][] = shown.map(({ cx, cy }) => [cx - R - 1, cy - R - 1, cx + R + 1, cy + R + 1]);
       const free = (bx: number[]) => bx[0] >= 72 && bx[2] <= 648 && bx[1] >= 22 && bx[3] <= 478 && !boxes.some((o) => bx[0] < o[2] && bx[2] > o[0] && bx[1] < o[3] && bx[3] > o[1]);
       const nodes = shown.map(({ p, cx, cy, filled }) => {
         const a = document.createElementNS(NS, 'a');
@@ -282,18 +289,18 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
         const circle = document.createElementNS(NS, 'circle');
         circle.setAttribute('cx', String(cx));
         circle.setAttribute('cy', String(cy));
-        circle.setAttribute('r', '7');
+        circle.setAttribute('r', String(R));
         a.append(title, circle);
-        const w = p.short.length * 6.4;
+        const w = p.short.length * CH;
         const spots: [number, number, string][] = [
-          [cx + 10, cy + 4, 'start'],
-          [cx - 10, cy + 4, 'end'],
-          [cx, cy - 12, 'middle'],
-          [cx, cy + 20, 'middle'],
+          [cx + R + 3, cy + UP * 0.36, 'start'],
+          [cx - R - 3, cy + UP * 0.36, 'end'],
+          [cx, cy - R - 5, 'middle'],
+          [cx, cy + R + UP + 1, 'middle'],
         ];
         for (const [tx, ty, anchor] of spots) {
           const x0 = anchor === 'start' ? tx : anchor === 'end' ? tx - w : tx - w / 2;
-          const bx = [x0, ty - 10, x0 + w, ty + 3];
+          const bx = [x0, ty - UP * 0.9, x0 + w, ty + UP * 0.28];
           if (!free(bx)) continue;
           const label = document.createElementNS(NS, 'text');
           label.setAttribute('x', String(tx));
@@ -319,6 +326,19 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
       // Hollow markers underneath, filled ones on top.
       g.append(...nodes.reverse());
     };
+    if (small)
+      svg.addEventListener('click', (ev) => {
+        if ((ev.target as Element).closest('.pt')) return;
+        const r = svg.getBoundingClientRect();
+        const k = r.width / svg.viewBox.baseVal.width;
+        const pts = [...g.querySelectorAll<SVGAElement>('.pt')];
+        const at = (a: SVGAElement) => {
+          const c = a.querySelector('circle')!;
+          return Math.hypot(r.left + c.cx.baseVal.value * k - ev.clientX, r.top + c.cy.baseVal.value * k - ev.clientY);
+        };
+        const near = pts.reduce((a, b) => (at(b) < at(a) ? b : a));
+        if (at(near) < 36) near.dispatchEvent(new MouseEvent('click', { cancelable: true, bubbles: false }));
+      });
     [xSel, ySel, fSel].forEach((s) => s.addEventListener('change', draw));
     draw();
   }
@@ -430,7 +450,7 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
     object-fit: cover;
     object-position: 50% 30%;
     border-radius: 0 18px 0 18px;
-    border: 2px solid var(--line);
+    background: var(--sheet);
     flex: none;
   }
   .card-head > div {
@@ -494,19 +514,72 @@ const data = { points, axes: Object.fromEntries(CANOPY_AXES.map((id) => [id, { n
   .below-col.wide {
     grid-column: 1 / -1;
   }
-  .readings td,
-  .readings th {
-    vertical-align: top;
-    font-size: 14px;
-    line-height: 20px;
+  .school {
+    border-top: 1px solid var(--line);
   }
-  .readings .num {
-    text-align: right;
-    font-family: var(--font-mono);
+  .school summary {
+    cursor: pointer;
+    padding: 12px 0;
+  }
+  .people {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(360px, 100%), 1fr));
+    gap: var(--space-8) var(--space-12);
+    padding: var(--space-4) 0 var(--space-8);
+  }
+  .people h3 {
+    font: 600 19px/26px var(--font-display);
+  }
+  .people h3 a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .people dl {
+    margin: 0;
+    font-size: 15px;
+    line-height: 22px;
+  }
+  .people dt {
+    margin-top: var(--space-2);
+    font-weight: 500;
+  }
+  .people .num {
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .people dd {
+    margin: 0;
   }
   @media (max-width: 900px) {
     .plot-wrap {
       grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 720px) {
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-3);
+    }
+    .controls label {
+      justify-content: flex-end;
+    }
+    .plot {
+      width: calc(100% + 12px);
+      margin-left: -12px;
+    }
+    .end {
+      font-size: 20px;
+    }
+    .axis-name {
+      font-size: 22px;
+    }
+    .plot :global(.pt text) {
+      font-size: 21px;
+      stroke-width: 5px;
+    }
+    .legend {
+      display: none;
     }
   }
 </style>

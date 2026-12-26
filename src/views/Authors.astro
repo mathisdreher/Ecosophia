@@ -172,6 +172,15 @@ for (const a of c.authorsByName) {
     margin: 0;
     padding: 0;
   }
+  @media (max-width: 720px) {
+    .cards {
+      gap: var(--space-4);
+    }
+    .card :global(.face) {
+      width: 68px;
+      height: 68px;
+    }
+  }
   li[hidden],
   section[hidden] {
     display: none;

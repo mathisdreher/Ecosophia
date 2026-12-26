@@ -131,6 +131,27 @@ const suggestUrl = `${SITE.repoUrl}/issues/new?template=author.yml&title=${encod
       </div>
     </footer>
 
+    <script is:inline>
+      // Long tools and lists start folded on a phone; a link to something inside opens it.
+      (function () {
+        if (matchMedia('(max-width: 860px)').matches)
+          document.querySelectorAll('details[data-fold], details[data-seed]').forEach(function (d) {
+            d.open = false;
+            var s = d.querySelector('summary');
+            if (s) s.removeAttribute('tabindex');
+          });
+        function reveal() {
+          var t = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (!t) return;
+          var inner = t.querySelector(':scope > details');
+          if (inner) inner.open = true;
+          for (var p = t.closest('details'); p; p = p.parentElement && p.parentElement.closest('details')) p.open = true;
+          t.scrollIntoView();
+        }
+        addEventListener('hashchange', reveal);
+        reveal();
+      })();
+    </script>
     <script>
       const btn = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
       if (btn) {

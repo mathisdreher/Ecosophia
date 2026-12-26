@@ -48,6 +48,14 @@ const sub = t('mycelium.sub', { n: c.authors.length, m: c.sourcedLinks.length })
         <h1 class="t-title">{t('mycelium.title')}</h1>
         <p class="t-small t-muted">{sub}</p>
       </div>
+      <label class="find">
+        <span class="label t-muted">{lang === 'fr' ? 'Trouver un auteur' : 'Find an author'}</span>
+        <input type="search" list="myc-names" data-find placeholder={lang === 'fr' ? 'Nom…' : 'Name…'} />
+        <datalist id="myc-names">{c.authors.map((a) => <option value={a.name} />)}</datalist>
+      </label>
+      <details data-fold open>
+      <summary>{lang === 'fr' ? 'Filtrer les fils et les écoles' : 'Filter threads and schools'}</summary>
+      <div class="boxes">
       <fieldset>
         <legend class="label t-muted">{t('mycelium.threads')}</legend>
         {
@@ -76,12 +84,14 @@ const sub = t('mycelium.sub', { n: c.authors.length, m: c.sourcedLinks.length })
           <button type="button" class="text-btn" data-filter-all="0">{t('mycelium.none')}</button>
         </div>
       </fieldset>
+      </div>
+      </details>
       <p class="note t-muted">{t('mycelium.note')}</p>
     </aside>
 
     <div class="stage">
       <p class="scroll-hint t-small t-muted">{t('mycelium.scroll')}</p>
-      <div class="scroller">
+      <div class="ring">
         <svg class="graph" viewBox={`0 0 ${size} ${size}`} role="group" aria-label={t('mycelium.graphLabel')}>
           <defs>
             <marker id="myc-head" orient="auto-start-reverse" markerWidth="8" markerHeight="8" refX="1" refY="4" markerUnits="userSpaceOnUse">
@@ -162,7 +172,7 @@ const sub = t('mycelium.sub', { n: c.authors.length, m: c.sourcedLinks.length })
                   {g.rows.map(({ l, who }) => (
                     <div class="item">
                       <span class="text">
-                        <button type="button" class="who" data-select={who.id}>{who.name}</button>: {L(l.note, lang)}
+                        <button type="button" class="who" data-select={who.id}>{who.name}</button>{lang === 'fr' ? '\u00a0: ' : ': '}{L(l.note, lang)}
                       </span>
                       <span class="eco-meta" set:html={citeHtml(c.sources.get(l.source), lang)} />
                     </div>
@@ -180,35 +190,24 @@ const sub = t('mycelium.sub', { n: c.authors.length, m: c.sourcedLinks.length })
   <div class="below-grid" slot="below">
     <div class="below-col table-col">
       <div class="below-head">
-        <span class="label humus">{t('author.evidenceLabel')}</span>
         <h2 class="t-heading">{t('mycelium.table')}</h2>
       </div>
-      <div class="table-wrap">
-        <table class="eco-table">
-          <thead>
-            <tr>
-              <th scope="col">{t('mycelium.from')}</th>
-              <th scope="col">{t('mycelium.relation')}</th>
-              <th scope="col">{t('mycelium.to')}</th>
-              <th scope="col">{t('mycelium.note2')}</th>
-              <th scope="col">{t('mycelium.source')}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {
-              c.sourcedLinks.map((l) => (
-                <tr>
-                  <td class="nowrap"><a class="strong-link" href={href(lang, 'author', l.from)}>{c.authorById[l.from].name}</a></td>
-                  <td class="nowrap">{rel[l.type]}</td>
-                  <td class="nowrap"><a class="strong-link" href={href(lang, 'author', l.to)}>{c.authorById[l.to].name}</a></td>
-                  <td>{L(l.note, lang)}</td>
-                  <td class="eco-meta" set:html={citeHtml(c.sources.get(l.source), lang)} />
-                </tr>
-              ))
-            }
-          </tbody>
-        </table>
-      </div>
+      <details class="all">
+        <summary>{sub}</summary>
+        <ol class="threads">
+          {
+            c.sourcedLinks.map((l) => (
+              <li>
+                <p>
+                  <a class="strong-link" href={href(lang, 'author', l.from)}>{c.authorById[l.from].name}</a> {rel[l.type]} <a class="strong-link" href={href(lang, 'author', l.to)}>{c.authorById[l.to].name}</a>
+                </p>
+                <p>{L(l.note, lang)}</p>
+                <p class="eco-meta" set:html={citeHtml(c.sources.get(l.source), lang)} />
+              </li>
+            ))
+          }
+        </ol>
+      </details>
     </div>
   </div>
 </Base>
@@ -293,6 +292,25 @@ const sub = t('mycelium.sub', { n: c.authors.length, m: c.sourcedLinks.length })
     });
     for (const b of [...typeBoxes, ...groupBoxes]) b.addEventListener('change', applyFilters);
 
+    const find = root.querySelector<HTMLInputElement>('[data-find]')!;
+    find.addEventListener('change', () => {
+      const q = find.value.trim().toLowerCase();
+      const n = q && nodes.find((x) => x.querySelector('title')!.textContent!.toLowerCase().includes(q));
+      if (n) select(n.dataset.id!);
+    });
+    // A finger is wider than a node: a tap anywhere picks the nearest author.
+    svg.addEventListener('click', (ev) => {
+      if ((ev.target as Element).closest('.node')) return;
+      const r = svg.getBoundingClientRect();
+      const k = r.width / svg.viewBox.baseVal.width;
+      const at = (n: SVGAElement) => {
+        const d = n.querySelector<SVGCircleElement>('.disc')!;
+        return Math.hypot(r.left + d.cx.baseVal.value * k - ev.clientX, r.top + d.cy.baseVal.value * k - ev.clientY);
+      };
+      const near = nodes.filter((n) => !n.classList.contains('is-hidden')).reduce((a, b) => (at(b) < at(a) ? b : a));
+      if (at(near) < 40) select(near.dataset.id!);
+    });
+
     const wanted = new URL(window.location.href).searchParams.get('focus');
     select(wanted && groupOfId.has(wanted) ? wanted : root.dataset.default!, false);
     if (wanted) {
@@ -329,6 +347,44 @@ const sub = t('mycelium.sub', { n: c.authors.length, m: c.sourcedLinks.length })
   }
   .filters > .stack {
     flex: 0 0 220px;
+  }
+  .find {
+    flex: 0 0 220px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-1);
+  }
+  .find input {
+    min-height: 40px;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--paper-raised);
+    color: var(--ink);
+    font: 400 15px/1 var(--font-sans);
+  }
+  details[data-fold] {
+    flex: 1 1 720px;
+  }
+  .boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4) var(--space-12);
+  }
+  .all summary {
+    cursor: pointer;
+    padding: 10px 0;
+    font-weight: 500;
+  }
+  .threads {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(380px, 100%), 1fr));
+    gap: var(--space-6) var(--space-12);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 15px;
+    line-height: 23px;
   }
   fieldset {
     margin: 0;
@@ -403,7 +459,6 @@ const sub = t('mycelium.sub', { n: c.authors.length, m: c.sourcedLinks.length })
     display: block;
     width: 100%;
     max-width: 960px;
-    min-width: 720px;
     height: auto;
     margin: 0 auto;
   }
@@ -585,6 +640,51 @@ const sub = t('mycelium.sub', { n: c.authors.length, m: c.sourcedLinks.length })
     }
     .scroll-hint {
       display: block;
+      padding-inline: var(--gutter);
+    }
+    .stage {
+      padding-inline: 0;
+    }
+    .find,
+    details[data-fold] {
+      flex: 1 1 100%;
+    }
+    .filters {
+      padding-top: var(--space-6);
+      gap: var(--space-3);
+    }
+    label:not(.find) {
+      min-height: 44px;
+      font-size: 16px;
+    }
+    /* At this size the names cannot be read: the ring shows the shape, a tap
+       names the author, and the card below gives the threads. */
+    .arc-label,
+    .node text {
+      display: none;
+    }
+    .ring {
+      overflow: hidden;
+    }
+    .graph {
+      width: 134%;
+      max-width: none;
+      margin: -14% -17%;
+    }
+    .node .disc {
+      stroke-width: 1;
+    }
+    .edge {
+      stroke-width: 2;
+    }
+    .graph.has-selection .edge.is-on {
+      stroke-width: 3.4;
+    }
+    .node.is-selected .disc {
+      stroke-width: 7;
+    }
+    .panel-name {
+      font-size: 28px;
     }
   }
 </style>

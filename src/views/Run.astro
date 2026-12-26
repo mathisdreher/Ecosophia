@@ -1,16 +1,16 @@
 ---
 // One Clearing run. Above the ground line: the claim, where the schools
 // stand, who stood with whom, and the closing line of every agent. Below it,
-// the evidence: how the run was made, what each agent was told, and
-// everything the agents wrote. Nothing here is set as a quotation.
+// the evidence: how the run was made and what each agent was told. Nothing here is set as a quotation.
 import Base from '../layouts/Base.astro';
 import RunBoard from '../components/RunBoard.astro';
-import VoiceCard from '../components/VoiceCard.astro';
 import ClaimSource from '../components/ClaimSource.astro';
 import QuestionPositions from '../components/QuestionPositions.astro';
 import { useUi } from '../i18n/ui.mjs';
 import { href, withBase } from '../lib/site.mjs';
-import { L, typo } from '../lib/text.mjs';
+import { L, typo, titleHtml, yearLabel } from '../lib/text.mjs';
+import { SITE } from '../site.config.mjs';
+import Face from '../components/Face.astro';
 import { loadCorpus, loadClearing, loadTranscript, runMeasures, portraitOf } from '../lib/corpus.mjs';
 import { runDate } from '../lib/clearing.mjs';
 
@@ -35,8 +35,7 @@ const engineText = t('clearing.engine', {
 });
 const name = (authorId) => c.authorById[authorId]?.short ?? authorId;
 const transcript = record?.transcript ?? [];
-const rounds = [...new Set(transcript.map((e) => e.round))].sort((a, b) => a - b);
-const lines = (round) => transcript.filter((e) => e.round === round && ['post', 'comment', 'like', 'dislike'].includes(e.type));
+const withdrawUrl = `${SITE.repoUrl}/issues/new?template=correction.yml&title=${encodeURIComponent(lang === 'fr' ? 'Retrait d’un agent : ' : 'Withdraw an agent: ')}`;
 const prompts = record?.prompts ?? null;
 const T = (en, fr) => typo(lang === 'fr' ? fr : en, lang);
 // The debate as the agents saw it on the simulated forum: every comment with
@@ -56,8 +55,14 @@ const names = (ids) => ids.map(name).join(', ');
 const face = (id) => {
   const a = c.authorById[id];
   const p = a ? portraitOf(a) : null;
-  return p?.src ? withBase(p.src) : null;
+  return p?.small ? withBase(p.small) : null;
 };
+// Every agent's closing line, grouped by where it ended.
+const groups = [
+  { title: T('Against', 'Contre'), list: run.voices.filter((v) => v.position <= 40) },
+  { title: T('In between', 'Partagés'), list: run.voices.filter((v) => v.position > 40 && v.position < 60) },
+  { title: T('For', 'Pour'), list: run.voices.filter((v) => v.position >= 60) },
+].filter((g) => g.list.length > 0);
 const branchName = (id) => {
   const a = c.authorById[id];
   return a ? L(c.branchById[a.branch]?.name ?? (a.layer === 'root' ? { en: 'Precursor', fr: 'Précurseur' } : { en: 'Trunk', fr: 'Tronc' }), lang) : '';
@@ -96,14 +101,46 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
   </section>
 
   <section class="voices wrap">
-    <h2 class="t-heading">{t('clearing.voicesAll')}</h2>
-    <div class="voice-grid">
-      {run.voices.map((v) => <VoiceCard voice={v} run={run} lang={lang} />)}
+    <div class="feed-head">
+      <h2 class="t-heading">{T('What each agent concluded', 'Ce que chaque agent a conclu')}</h2>
+      <p>
+        <span class="eco-mark simulated">{t('common.simulated')}</span>
+        {T('Written by agents. None of these lines is a statement by the person named.', 'Écrit par des agents. Aucune de ces lignes n’est une déclaration de la personne nommée.')}
+        {SITE.repoPublic && <a class="link" href={withdrawUrl} rel="noopener">{t('clearing.withdraw')}</a>}
+      </p>
     </div>
+    {
+      groups.map((g) => (
+        <div class="camp">
+          <h3>{g.title} <span class="t-muted">{g.list.length}</span></h3>
+          <ul>
+            {g.list.map((v) => {
+              const a = c.authorById[v.author];
+              const w = v.work ? c.sources.get(v.work) : null;
+              return (
+                <li>
+                  <Face author={a} lang={lang} small />
+                  <div>
+                    <p class="agent">
+                      <a href={href(lang, 'author', a.id)}>{t('clearing.agentPrompt', { name: a.name })}</a> <span class="score">{v.position}</span>
+                    </p>
+                    <p>{L(v.text, lang)}</p>
+                    <p class="t-small t-muted">
+                      {w && <Fragment set:html={`${T('From', 'D’après')} ${titleHtml(w, lang)} (${yearLabel(w)})`} />}
+                      {a.living && `${w ? ' · ' : ''}${t('clearing.livingNotice')}`}
+                    </p>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ))
+    }
     {
       run.silent?.length > 0 && (
         <p class="t-small t-muted">
-          {t('clearing.silent')} {run.silent.map((s) => t('clearing.agentPrompt', { name: name(s) })).join(', ')}.
+          {t('clearing.silent')} {run.silent.map((id) => t('clearing.agentPrompt', { name: name(id) })).join(', ')}.
         </p>
       )
     }
@@ -113,9 +150,11 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
     comments.length > 0 && (
       <section class="feed wrap">
         <div class="feed-head">
-          <span class="eco-mark simulated">{t('common.simulated')}</span>
-          <h2 class="t-heading">{T('The thread of the debate', 'Le fil du débat')}</h2>
-          <p class="t-small t-muted">{T('The forum the agents debated on, as the OASIS engine recorded it: each comment, round by round, with the agents who approved (▲) or disapproved (▼) of it. Written by agents, never by the authors named.', 'Le forum sur lequel les agents ont débattu, tel que le moteur OASIS l’a enregistré : chaque commentaire, tour par tour, avec les agents qui l’ont approuvé (▲) ou désapprouvé (▼). Écrit par des agents, jamais par les auteurs nommés.')}</p>
+          <h2 class="t-heading">{T('How the debate went', 'Comment le débat s’est déroulé')}</h2>
+          <p>
+            <span class="eco-mark simulated">{t('common.simulated')}</span>
+            {T('Every comment, round by round, in English as written, with the agents who approved (▲) or disapproved (▼).', 'Tous les commentaires, tour par tour, en anglais comme ils ont été écrits, avec les agents qui ont approuvé (▲) ou désapprouvé (▼).')}
+          </p>
         </div>
         <div class="highlights">
           {[[T('Most approved', 'Les plus approuvés'), mostLiked], [T('Most contested', 'Les plus contestés'), mostContested]].map(([title, list]) =>
@@ -153,8 +192,8 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
           )}
         </div>
         {feedRounds.map((r) => (
-          <details class="round" open={r === feedRounds[0]}>
-            <summary class="t-heading">{t('clearing.round', { n: r })} <span class="eco-meta">· {comments.filter((cm) => cm.round === r).length} {T('comments', 'commentaires')}</span></summary>
+          <details class="round">
+            <summary class="t-heading">{t('clearing.round', { n: r })} <span class="eco-meta">{comments.filter((cm) => cm.round === r).length} {T('comments', 'commentaires')}</span></summary>
             <ol class="thread">
               {comments.filter((cm) => cm.round === r).map((cm) => (
                 <li class="cm" style={`--chip: var(--${tokenOf(cm.author)})`}>
@@ -182,7 +221,6 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
   <div class="below-grid evidence" slot="below">
     <div class="below-col">
       <div class="below-head">
-        <span class="label humus">{t('clearing.engineLabel')}</span>
         <h2 class="t-heading">{t('clearing.engineTitle')}</h2>
       </div>
       <p class="text">{engineText}</p>
@@ -197,7 +235,6 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
       run.plan && (
         <div class="below-col">
           <div class="below-head">
-            <span class="label humus">{t('clearing.engineLabel')}</span>
             <h2 class="t-heading">{t('clearing.planTitle')}</h2>
           </div>
           <p class="text">
@@ -217,7 +254,6 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
       prompts && (
         <div class="below-col">
           <div class="below-head">
-            <span class="label humus">{t('clearing.promptsLabel')}</span>
             <h2 class="t-heading">{t('clearing.promptsTitle')}</h2>
           </div>
           <p class="text">{t('clearing.prompts')}</p>
@@ -246,36 +282,6 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
       )
     }
 
-    {
-      transcript.length > 0 && (
-        <div class="below-col wide">
-          <div class="below-head">
-            <span class="label humus">{t('clearing.transcriptLabel')}</span>
-            <h2 class="t-heading">{t('clearing.transcriptTitle')}</h2>
-          </div>
-          <p class="text">{t('clearing.transcript')}</p>
-          {rounds.map((r) => (
-            <details>
-              <summary>
-                {r === 0 ? t('clearing.opening') : t('clearing.round', { n: r })} <span class="eco-meta">({lines(r).length})</span>
-              </summary>
-              <ol class="lines">
-                {lines(r).map((e) => (
-                  <li>
-                    <b>{e.author ? t('clearing.agentPrompt', { name: name(e.author) }) : t('clearing.moderator')}</b>
-                    {e.type === 'post' || e.type === 'comment' ? (
-                      <span lang="en">{e.text}</span>
-                    ) : (
-                      <span class="t-muted">{t(e.type === 'like' ? 'clearing.liked' : 'clearing.disliked', { name: e.to ? name(e.to) : '?' })}</span>
-                    )}
-                  </li>
-                ))}
-              </ol>
-            </details>
-          ))}
-        </div>
-      )
-    }
   </div>
 </Base>
 
@@ -310,12 +316,9 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
   .cm {
     display: flex;
     flex-direction: column;
-    gap: var(--space-1);
-    padding: var(--space-3) var(--space-4);
-    border: var(--stroke-thread) dashed var(--lichen-ink);
-    border-left: 3px solid var(--chip);
-    border-radius: var(--radius-md);
-    background: var(--paper-raised);
+    gap: var(--space-2);
+    padding: var(--space-4) 0;
+    border-top: 1px solid var(--line);
   }
   .cm p {
     margin: 0;
@@ -325,7 +328,7 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
     display: flex;
     align-items: center;
     gap: var(--space-2);
-    font: 600 13px/18px var(--font-sans);
+    font: 600 15px/20px var(--font-sans);
   }
   .dot {
     width: 9px;
@@ -334,20 +337,15 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
     background: var(--chip);
   }
   .face {
-    width: 72px;
-    height: 72px;
-    object-fit: cover;
-    object-position: 50% 30%;
-    border-radius: 0 18px 0 18px;
-    border: 2px solid var(--chip);
-    background: var(--paper);
+    width: 64px;
+    height: 64px;
     flex: none;
+    background: var(--sheet);
+    border-radius: 0 28% 0 28%;
   }
   .face.small {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    border-width: 2px;
+    width: 40px;
+    height: 40px;
   }
   .face-row {
     display: flex;
@@ -384,9 +382,8 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
     border-radius: 50%;
     object-fit: cover;
     object-position: 50% 30%;
-    border: 2px solid var(--paper-raised);
     margin-left: -7px;
-    background: var(--paper);
+    background: var(--sheet);
   }
   .stack-faces img:first-child {
     margin-left: 0;
@@ -427,10 +424,53 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
     gap: 20px;
     padding-bottom: 72px;
   }
-  .voice-grid {
+  .feed-head p .eco-mark {
+    margin-right: var(--space-2);
+  }
+  .camp {
+    padding: var(--space-6) 0 var(--space-4);
+    border-top: var(--stroke-thread) dashed var(--lichen-ink);
+  }
+  .camp h3 {
+    font: 600 20px/28px var(--font-display);
+  }
+  .camp ul {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(min(480px, 100%), 1fr));
+    gap: var(--space-8) var(--space-12);
+    margin: var(--space-6) 0 var(--space-8);
+    padding: 0;
+    list-style: none;
+  }
+  .camp li {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+  .camp li :global(.face) {
+    width: 72px;
+    height: 72px;
+  }
+  .camp li div {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+  .agent {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-4);
+    font: 600 18px/24px var(--font-display);
+  }
+  .agent a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+  .score {
+    font: 500 16px/24px var(--font-sans);
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-muted);
   }
   .evidence .text {
     font-size: 15px;
@@ -475,31 +515,9 @@ const agentPrompts = Object.entries(prompts?.agents ?? {}).filter(([, text]) => 
     border-radius: var(--radius-sm);
     font: 400 13px/20px var(--font-mono);
   }
-  .lines {
-    list-style: none;
-    margin: var(--space-2) 0 var(--space-3);
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-3);
-  }
-  .lines li {
-    display: grid;
-    grid-template-columns: minmax(0, 170px) minmax(0, 1fr);
-    gap: var(--space-4);
-    font-size: 15px;
-    line-height: 23px;
-  }
-  .lines b {
-    font-size: 14px;
-  }
   @media (max-width: 720px) {
     .head {
       padding-top: var(--space-12);
-    }
-    .lines li {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 2px;
     }
   }
 </style>
