@@ -301,3 +301,188 @@
   title: "Conférence de presse du 16 janvier 2024"
   in: "vie-publique.fr"
   url: https://www.vie-publique.fr/discours/292703-emmanuel-macron-16012024-politique-gouvernementale
+
+# Murray Bookchin, Carolyn Merchant, Jacques Ellul, Ramachandra Guha
+
+- id: guardian-2006-bookchin
+  by: {en: "Mike Small", fr: "Mike Small"}
+  short: "Small"
+  year: 2006
+  kind: article
+  title: "Murray Bookchin"
+  in: "The Guardian, 8 August 2006"
+  url: https://www.theguardian.com/news/2006/aug/08/guardianobituaries.usa
+
+- id: biehl-1997
+  by: {en: "Janet Biehl (ed.)", fr: "Janet Biehl (dir.)"}
+  short: "Biehl"
+  year: 1997
+  kind: book
+  title: "The Murray Bookchin Reader"
+  url: https://theanarchistlibrary.org/library/murray-bookchin-janet-biehl-the-murray-bookchin-reader
+
+- id: price-2012
+  by: {en: "Andy Price", fr: "Andy Price"}
+  short: "Price"
+  year: 2012
+  kind: book
+  title: "Recovering Bookchin: Social Ecology and the Crises of Our Time"
+  url: https://theanarchistlibrary.org/library/andy-price-recovering-bookchin
+
+- id: swissinfo-glarus
+  by: {en: "Swissinfo", fr: "Swissinfo"}
+  short: "Swissinfo"
+  year: 2025
+  kind: article
+  title: "Demokratie als Event: Besuch einer Landsgemeinde in der Schweiz"
+  in: "swissinfo.ch"
+  url: https://www.swissinfo.ch/ger/demokratie/demokratie-als-event-besuch-einer-landsgemeinde-in-der-schweiz/89270211
+
+- id: bge-1990
+  by: {en: "Swiss Federal Supreme Court", fr: "Tribunal fédéral suisse"}
+  short: "Swiss Federal Court"
+  year: 1990
+  kind: report
+  title: "BGE 116 Ia 359, 27 November 1990"
+  url: https://servat.unibe.ch/dfr/bge/a1116359.html
+
+- id: berkeley-merchant
+  by: {en: "UC Berkeley", fr: "UC Berkeley"}
+  short: "UC Berkeley"
+  year: 2026
+  kind: article
+  title: "Carolyn Merchant"
+  in: "Department of Environmental Science, Policy, and Management"
+  url: https://ourenvironment.berkeley.edu/people/carolyn-merchant
+
+- id: berkeley-merchant-2023
+  by: {en: "UC Berkeley Library", fr: "UC Berkeley Library"}
+  short: "UC Berkeley Library"
+  year: 2023
+  kind: article
+  title: "Carolyn Merchant: My Life Exploring Science, Environment, and Ethics, oral history release"
+  in: "UC Berkeley Library Update, 5 September 2023"
+  url: https://update.lib.berkeley.edu/2023/09/05/carolyn-merchant-my-life-exploring-science-environment-and-ethics-oral-history-release/
+
+- id: ley-19-2022
+  by: {en: "Kingdom of Spain", fr: "Royaume d’Espagne"}
+  short: "Law 19/2022"
+  year: 2022
+  kind: report
+  title: "Ley 19/2022, de 30 de septiembre, para el reconocimiento de personalidad jurídica a la laguna del Mar Menor y su cuenca"
+  in: "Boletín Oficial del Estado"
+  url: https://www.boe.es/buscar/act.php?id=BOE-A-2022-16019
+
+- id: tc-142-2024
+  by: {en: "Constitutional Court of Spain", fr: "Tribunal constitutionnel d’Espagne"}
+  short: "Constitutional Court of Spain"
+  year: 2024
+  kind: report
+  title: "Sentencia 142/2024, de 20 de noviembre"
+  url: https://hj.tribunalconstitucional.es/es/Resolucion/GetDocumentResolucion/31317
+
+- id: mar-menor-2026
+  by: {en: "Eco Jurisprudence Monitor", fr: "Eco Jurisprudence Monitor"}
+  short: "Eco Jurisprudence Monitor"
+  year: 2026
+  kind: article
+  title: "Spain criminal court case: industrial agriculture and the pollution of the Mar Menor"
+  in: "ecojurisprudence.org"
+  url: https://ecojurisprudence.org/initiatives/spain-criminal-court-case-industrial-agriculture-and-the-pollution-of-the-mar-menor/
+
+- id: musee-protestant-ellul
+  by: {en: "Musée protestant", fr: "Musée protestant"}
+  short: "Musée protestant"
+  year: 2026
+  kind: article
+  title: "Jacques Ellul (1912-1994)"
+  in: "museeprotestant.org"
+  url: https://museeprotestant.org/en/notice/jacques-ellul-1912-1994-2/
+
+- id: cerezuelle-ellul
+  by: {en: "Daniel Cérézuelle", fr: "Daniel Cérézuelle"}
+  short: "Cérézuelle"
+  year: 2026
+  kind: article
+  title: "Ellul’s Social and Political Commitments"
+  in: "International Jacques Ellul Society"
+  url: https://ellul.org/themes/social-commitments/
+
+- id: feenberg-1991
+  by: {en: "Andrew Feenberg", fr: "Andrew Feenberg"}
+  short: "Feenberg"
+  year: 1991
+  kind: book
+  title: "Critical Theory of Technology"
+  url: https://www.sfu.ca/~andrewf/books/critical_theory_of_technology.pdf
+
+- id: feenberg-1992
+  by: {en: "Andrew Feenberg", fr: "Andrew Feenberg"}
+  short: "Feenberg"
+  year: 1992
+  kind: article
+  title: "Subversive Rationalization: Technology, Power and Democracy"
+  in: "Inquiry"
+  url: https://www.sfu.ca/~andrewf/books/Subversive_Rationalization_Technology_Power_Democracy_old.pdf
+
+- id: senat-1998
+  by: {en: "French Senate", fr: "Sénat"}
+  short: "French Senate"
+  year: 1998
+  kind: report
+  title: "Rapport n° 417 (1997-1998), Jean-Pierre Raffarin"
+  url: https://www.senat.fr/rap/l97-417/l97-417_mono.html
+
+- id: loi-boulanger-1998
+  by: {en: "French Republic", fr: "République française"}
+  short: "Law 98-405"
+  year: 1998
+  kind: report
+  title: "Loi n° 98-405 du 25 mai 1998 déterminant les conditions juridiques de l’exercice de la profession d’artisan boulanger"
+  in: "Confédération nationale de la boulangerie-pâtisserie française"
+  url: https://boulangerie.org/reglementation/appellations/
+
+- id: brown-guha
+  by: {en: "Brown University", fr: "Brown University"}
+  short: "Brown University"
+  year: 2026
+  kind: article
+  title: "Ramachandra Guha"
+  in: "Saxena Center for Contemporary South Asia"
+  url: https://saxena.watson.brown.edu/people/ramachandra-guha
+
+- id: guha-chipko-intro
+  by: {en: "Ramachandra Guha", fr: "Ramachandra Guha"}
+  short: "Guha"
+  year: 2021
+  kind: chapter
+  title: "A Man to Match His Mountains"
+  in: "introduction to Shekhar Pathak, The Chipko Movement"
+  url: https://ramachandraguha.in/archives/a-man-to-match-his-mountains-introduction-to-the-chipko-movement-by-shekhar-pathak.html
+
+- id: guha-yale-2025
+  by: {en: "Ramachandra Guha", fr: "Ramachandra Guha"}
+  short: "Guha"
+  year: 2025
+  kind: article
+  title: "My Debt to the American University"
+  in: "The Telegraph, 31 May 2025"
+  url: https://ramachandraguha.in/archives/my-debt-to-the-american-university-the-telegraph.html
+
+- id: who-2025
+  by: {en: "World Health Organization", fr: "Organisation mondiale de la santé"}
+  short: "WHO"
+  year: 2025
+  kind: article
+  title: "Household air pollution"
+  in: "WHO fact sheet, 16 December 2025"
+  url: https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health
+
+- id: owid-co2
+  by: {en: "Our World in Data", fr: "Our World in Data"}
+  short: "Our World in Data"
+  year: 2026
+  kind: article
+  title: "Per capita CO₂ emissions"
+  in: "ourworldindata.org"
+  url: https://ourworldindata.org/grapher/co-emissions-per-capita

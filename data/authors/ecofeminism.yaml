@@ -137,6 +137,30 @@
   lede:
     en: "American historian of science at Berkeley. The Death of Nature shows how the scientific revolution replaced the image of a living, female earth with that of a machine, and how the change licensed both mining and the subordination of women."
     fr: "Historienne des sciences américaine à Berkeley. La Mort de la nature montre comment la révolution scientifique a remplacé l'image d'une terre vivante et féminine par celle d'une machine, et comment ce changement a autorisé à la fois l'exploitation minière et la subordination des femmes."
+  life:
+    - text:
+        en: "She was born in 1936 in Rochester, New York, and raised with her sister by her mother, grandmother and aunt. She studied chemistry at Vassar College, then the history of science at the University of Wisconsin, where she took her doctorate in 1967 with a thesis on the quarrel over a “living force” in nature, from Leibniz to D'Alembert."
+        fr: "Elle naît en 1936 à Rochester, dans l'État de New York, et grandit avec sa sœur auprès de sa mère, de sa grand-mère et de sa tante. Elle étudie la chimie à Vassar College, puis l'histoire des sciences à l'université du Wisconsin, où elle soutient en 1967 une thèse sur la querelle de la « force vive » dans la nature, de Leibniz à D'Alembert."
+      sources: [berkeley-merchant-2023, berkeley-merchant]
+    - text:
+        en: "In Wisconsin she helped burn prairies to bring back native plants, and read Betty Friedan and Rachel Carson. In the 1970s she raised two sons in Berkeley, living at first on temporary teaching posts, and was active in the feminist, environmental and anti-war movements; The Death of Nature comes out of those years."
+        fr: "Dans le Wisconsin, elle participe à des brûlages de prairies pour y ramener les plantes indigènes, et lit Betty Friedan et Rachel Carson. Dans les années 1970, elle élève deux fils à Berkeley, vit d'abord de postes temporaires et s'engage dans les mouvements féministe, écologiste et contre la guerre ; La Mort de la nature est issu de ces années."
+      sources: [berkeley-merchant-2023]
+    - text:
+        en: "The University of California, Berkeley, hired her in 1979, after women students had lobbied for a woman; the book appeared the next year. She taught environmental history, philosophy and ethics there. In Earthcare (1996) she proposed a partnership ethic, in which nature is no longer a mother but an actor in its own right."
+        fr: "L'université de Californie à Berkeley la recrute en 1979, après que des étudiantes ont fait campagne pour qu'une femme soit choisie ; le livre paraît l'année suivante. Elle y enseigne l'histoire, la philosophie et l'éthique de l'environnement. Dans Earthcare (1996), elle propose une éthique du partenariat, où la nature n'est plus une mère, mais un acteur à part entière."
+      sources: [berkeley-merchant-2023, berkeley-merchant, merchant-1996]
+  read:
+    work: merchant-1980
+    text:
+      en: "In the sixteenth century, Merchant argues, Europeans still saw the earth as a living being and a nurturing mother, and the image held them back: “One does not readily slay a mother, dig into her entrails for gold or mutilate her body”. Commerce and mining first wore the image down. She tells a German tale of the 1490s in which the earth, in a torn green robe, has a miner tried for matricide, and he answers that she is only a wicked stepmother who hides her metals. Then Descartes and others described the world as a machine whose parts can be repaired or replaced, and the last restraint went. That is the death of the title. The book does not ask for the mother back: that role weighs on women as much as on nature, and both, she writes, need to be freed from it."
+      fr: "Au XVIe siècle, soutient Merchant, les Européens voient encore la terre comme un être vivant et une mère nourricière, et cette image les retient : on ne tue pas volontiers une mère, on ne fouille pas ses entrailles pour y chercher de l'or. Le commerce et la mine l'usent d'abord. Elle raconte un conte allemand des années 1490 où la terre, en robe verte déchirée, fait juger un mineur pour matricide ; il répond qu'elle n'est qu'une méchante marâtre qui cache ses métaux. Puis Descartes et d'autres décrivent le monde comme une machine dont on peut réparer ou remplacer les pièces, et la dernière retenue disparaît. C'est la mort du titre. Le livre ne demande pas le retour de la mère : ce rôle pèse sur les femmes autant que sur la nature, et il faut, écrit-elle, en libérer l'une et les autres."
+    sources: [merchant-1980]
+  today:
+    text:
+      en: "Can a lagoon go to court? In 2022 Spain made the Mar Menor, a polluted lagoon near Murcia, a person in the eyes of the law. It has the right to exist, and anyone may act in its name. The Constitutional Court upheld the law in 2024, with five judges dissenting. In May 2026 its lawyers appeared in a pollution case and asked for the damages to be paid to the lagoon itself. The trial was put off; no judgment had been found by December 2026. Merchant's book is forty-two years older than the law and says nothing of it, but the question is hers: what does a name allow us to do?"
+      fr: "Une lagune peut-elle aller au tribunal ? En 2022, l'Espagne a fait de la Mar Menor, une lagune polluée près de Murcie, une personne aux yeux de la loi. Elle a le droit d'exister, et chacun peut agir en son nom. Le Tribunal constitutionnel a validé la loi en 2024, cinq juges étant d'un avis contraire. En mai 2026, ses avocats se sont présentés dans une affaire de pollution et ont demandé que les dommages soient versés à la lagune elle-même. Le procès a été reporté ; aucun jugement n'avait été trouvé en décembre 2026. Le livre de Merchant a quarante-deux ans de plus que la loi et n'en dit rien, mais la question est la sienne : qu'est-ce qu'un nom nous autorise à faire ?"
+    sources: [ley-19-2022, tc-142-2024, mar-menor-2026, merchant-1980]
   seeds:
     - seed: death-of-nature
       text:

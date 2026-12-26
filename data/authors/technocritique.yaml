@@ -12,6 +12,30 @@
   lede:
     en: "French historian of law, sociologist and Protestant theologian, professor in Bordeaux. He describes technique as a system that grows by its own logic of efficiency, and to which politics, the economy and morals adapt."
     fr: "Historien du droit, sociologue et théologien protestant français, professeur à Bordeaux. Il décrit la technique comme un système qui croît selon sa propre logique d'efficacité, et auquel s'adaptent la politique, l'économie et la morale."
+  life:
+    - text:
+        en: "He was born on 6 January 1912 and studied law in Bordeaux. There he met Bernard Charbonneau, a friend for life; together they ran discussion groups on what technical progress was doing to the world, and in 1935 wrote a personalist manifesto."
+        fr: "Il naît le 6 janvier 1912 et étudie le droit à Bordeaux. Il y rencontre Bernard Charbonneau, l'ami de toute une vie ; ensemble, ils animent des groupes de discussion sur ce que le progrès technique fait au monde et rédigent, en 1935, un manifeste personnaliste."
+      sources: [musee-protestant-ellul, ellul-1935]
+    - text:
+        en: "In 1940 the Vichy government dismissed him from his post as a law teacher, as the son of a foreigner. He went to live on a farm at Martres, forty kilometres from Bordeaux, where he hid people on the run, among them Jews, found them false papers and helped them reach the free zone. He was named Righteous Among the Nations after his death."
+        fr: "En 1940, le gouvernement de Vichy le révoque de son poste d'enseignant en droit, comme fils d'étranger. Il s'installe dans une ferme à Martres, à quarante kilomètres de Bordeaux, où il cache des fugitifs, dont des Juifs, leur procure de faux papiers et les aide à gagner la zone libre. Il est reconnu Juste parmi les nations après sa mort."
+      sources: [musee-protestant-ellul, cerezuelle-ellul]
+    - text:
+        en: "After a few months on the city council of liberated Bordeaux, he concluded that elected politicians had little hold on an administration that follows its own technical logic. He taught in Bordeaux until 1980, was active in the Reformed Church, and from the 1970s fought with Charbonneau against the plan to develop the Aquitaine coast for mass tourism. He died in 1994. France had come to read him partly because the United States did."
+        fr: "Après quelques mois dans la municipalité de Bordeaux libérée, il conclut que les élus ont peu de prise sur une administration qui suit sa propre logique technique. Il enseigne à Bordeaux jusqu'en 1980, s'engage dans l'Église réformée et, à partir des années 1970, combat avec Charbonneau le plan d'aménagement touristique de la côte aquitaine. Il meurt en 1994. La France l'a découvert en partie grâce à ses lecteurs des États-Unis."
+      sources: [musee-protestant-ellul, cerezuelle-ellul]
+  read:
+    work: ellul-1954
+    text:
+      en: "Ellul does not mean machines. Technique is “the totality of methods rationally arrived at and having absolute efficiency” in every field, from the office to the kitchen. Once methods can be measured, he argues, the best one wins and there is nothing left to choose. His example is bread. Dough is alive and did not suit big machines, so the bread was changed to fit them, and people came to like it. “Man is stripped of his faculty of choice and he is satisfied.” In the foreword to the American edition of 1964 he wrote that his forecast would be proved wrong if enough people saw what was happening and asserted their freedom. The philosopher Andrew Feenberg answers that technology does not drift on its own: users can bend it, as the French did when they turned the Minitel, built to consult data, into a way of talking to one another."
+      fr: "Ellul ne parle pas des machines. La technique est pour lui l'ensemble des méthodes choisies par la raison pour leur efficacité, dans tous les domaines, du bureau à la cuisine. Dès que les méthodes se mesurent, soutient-il, la meilleure s'impose et il n'y a plus rien à choisir. Son exemple est le pain. La pâte est vivante et se prêtait mal aux grandes machines ; on a donc changé le pain pour qu'il leur convienne, et les gens ont fini par l'aimer. L'homme est dépossédé de sa faculté de choisir, et il en est satisfait. Dans l'avant-propos de l'édition américaine de 1964, il écrit que sa prévision serait démentie si assez de gens voyaient ce qui se passe et affirmaient leur liberté. Le philosophe Andrew Feenberg lui répond que la technique ne dérive pas toute seule : ses usagers peuvent la détourner, comme les Français l'ont fait du Minitel, conçu pour consulter des données et devenu un moyen de se parler."
+    sources: [ellul-1954, feenberg-1991, feenberg-1992]
+  today:
+    text:
+      en: "Who decided that every slice of bread should be the same? Ellul would say nobody: one factory sells its loaf a few cents cheaper, and the next has to follow. In France the bakers answered. Shops were baking frozen factory dough and calling themselves bakeries. A minister forbade it, the Conseil d'État annulled his order, and in 1998 parliament passed a law: a bakery has to knead, shape and bake on the spot. The law protects only a word over a door, and the factory loaf still sells. But a buyer can tell one from the other, and so choose."
+      fr: "Qui a décidé que toutes les tranches de pain seraient pareilles ? Personne, dirait Ellul : une usine vend son pain quelques centimes de moins, et la suivante doit s'aligner. En France, les boulangers ont répondu. Des magasins cuisaient de la pâte industrielle surgelée et s'appelaient boulangeries. Un ministre l'interdit, le Conseil d'État annule son arrêté et, en 1998, le Parlement vote une loi : une boulangerie doit pétrir, façonner et cuire sur place. La loi ne protège qu'un mot au-dessus d'une porte, et le pain d'usine se vend toujours. Mais l'acheteur distingue l'un de l'autre, et peut donc choisir."
+    sources: [ellul-1954, senat-1998, loi-boulanger-1998]
   seeds:
     - seed: technique
       text:

@@ -43,6 +43,30 @@
   lede:
     en: "Indian historian. The Unquiet Woods is a history of peasant resistance in the Himalayan forests up to the Chipko movement; the same year he criticised deep ecology and wilderness protection as luxuries that displace the rural poor when exported to India."
     fr: "Historien indien. The Unquiet Woods retrace la résistance paysanne dans les forêts de l'Himalaya jusqu'au mouvement Chipko ; la même année, il critique l'écologie profonde et la protection de la nature sauvage comme des luxes qui, exportés en Inde, déplacent les ruraux pauvres."
+  life:
+    - text:
+        en: "He was born in Dehradun, at the foot of the Himalaya, in 1958, and was finishing high school there in 1973, the year the Chipko movement began in the mountains above. He studied economics in Delhi, then took a doctorate in sociology in Calcutta with a thesis on the history and prehistory of Chipko, which became The Unquiet Woods."
+        fr: "Il naît en 1958 à Dehradun, au pied de l'Himalaya, et y termine le lycée en 1973, l'année où le mouvement Chipko commence dans les montagnes voisines. Il étudie l'économie à Delhi, puis soutient à Calcutta une thèse de sociologie sur l'histoire et la préhistoire de Chipko, qui deviendra The Unquiet Woods."
+      sources: [brown-guha, guha-chipko-intro]
+    - text:
+        en: "In 1986 and 1987 he taught at Yale and met the American historians of the environment. In 1989 he published his critique of American deep ecology, which had nature reserves in India moving villagers out. With the ecologist Madhav Gadgil, and then with the economist Joan Martínez-Alier, he described another environmentalism, that of people who defend a forest because they live from it."
+        fr: "En 1986 et 1987, il enseigne à Yale et y rencontre les historiens américains de l'environnement. En 1989, il publie sa critique de l'écologie profonde américaine : au nom de la nature, des réserves déplacent des villageois en Inde. Avec l'écologue Madhav Gadgil, puis avec l'économiste Joan Martínez-Alier, il décrit un autre écologisme, celui de gens qui défendent une forêt parce qu'ils en vivent."
+      sources: [guha-yale-2025, guha-1989b, guha-1995, guha-1997]
+    - text:
+        en: "He lives in Bangalore and writes full time: a history of independent India, a biography of Gandhi, a social history of cricket, and newspaper columns."
+        fr: "Il vit à Bangalore et se consacre à l'écriture : une histoire de l'Inde indépendante, une biographie de Gandhi, une histoire sociale du cricket et des chroniques dans la presse."
+      sources: [brown-guha]
+  read:
+    work: guha-2006
+    text:
+      en: "The book compares environmentalism in India and in the United States and ends on the question of its title. Guha takes up two words. Omnivores can draw on the resources of a whole country, sometimes of the whole earth; ecosystem people live mostly on what grows within a hundred square kilometres or so. He refuses two easy answers: that the poor should wait for growth, and that they should stay as they are. It is, he writes, “equally a fallacy that ecosystem people want to remain as they are”: moving from dung to gas for cooking is more comfort and more freedom. That step, he says after Martínez-Alier, could be paid for by a tax on oil in rich countries, “a very moderate sacrifice by the rich”. For carbon dioxide he gives a figure: shared fairly, what the air and the oceans absorb came to about 2.3 tonnes a year each."
+      fr: "Le livre compare l'écologisme en Inde et aux États-Unis et se termine sur la question de son titre. Guha y reprend deux mots. Les omnivores peuvent puiser dans les ressources de tout un pays, parfois de la terre entière ; les gens des écosystèmes vivent surtout de ce qui pousse sur une centaine de kilomètres carrés. Il refuse deux réponses faciles : que les pauvres attendent la croissance, et qu'ils restent comme ils sont. Passer de la bouse au gaz pour cuisiner, c'est plus de confort et plus de liberté. Ce pas, dit-il après Martínez-Alier, une taxe sur le pétrole des pays riches pourrait le payer, un sacrifice très modéré de leur part. Pour le dioxyde de carbone, il donne un chiffre : partagé équitablement, ce que l'air et les océans absorbent faisait environ 2,3 tonnes par an et par personne."
+    sources: [guha-2006]
+  today:
+    text:
+      en: "How much is too much? About 2.1 billion people still cook on open fires or smoky stoves, and Guha wanted them to have a gas flame. His fair share of carbon dioxide, 2.3 tonnes a year, supposed fewer than six billion of us. Divide the same total among today's eight billion people and it falls to about 1.6. In 2025 the average German emitted 6.8 tonnes and the average Indian 2.2: there is less room left than when he did the sum, and more than one country has to move."
+      fr: "À partir de quand est-ce trop ? Environ 2,1 milliards de personnes cuisinent encore sur des feux ouverts ou des fourneaux qui fument, et Guha voulait pour elles une flamme de gaz. Sa part équitable de dioxyde de carbone, 2,3 tonnes par an, supposait moins de six milliards d'humains. Divisé entre les huit milliards d'habitants d'aujourd'hui, le même total donne environ 1,6 tonne. En 2025, un Allemand émettait en moyenne 6,8 tonnes et un Indien 2,2 : il reste moins de place qu'au moment du calcul, et plus d'un pays doit bouger."
+    sources: [guha-2006, who-2025, owid-co2]
   seeds:
     - seed: wilderness-critique
       text:
@@ -74,6 +98,7 @@
       by: {en: Guha and Martínez-Alier, fr: Guha et Martínez-Alier}
       note: {en: with Joan Martínez-Alier, fr: avec Joan Martínez-Alier}
     - {id: guha-2000, year: 2000, title: "Environmentalism: A Global History"}
+    - {id: guha-2006, year: 2006, title: "How Much Should a Person Consume? Environmentalism in India and the United States"}
 
 - id: robert-bullard
   name: Robert D. Bullard

@@ -12,6 +12,30 @@
   lede:
     en: "American libertarian socialist, a foundry and car worker turned self-taught theorist. His social ecology holds that the domination of nature stems from the domination of human by human, and that the remedy is the directly democratic municipality."
     fr: "Socialiste libertaire américain, ouvrier de fonderie et de l'automobile devenu théoricien autodidacte. Son écologie sociale soutient que la domination de la nature découle de la domination de l'humain par l'humain, et que le remède est la commune en démocratie directe."
+  life:
+    - text:
+        en: "He was born in the Bronx on 14 January 1921, to parents who had come from southern Russia. At nine he joined the communist Young Pioneers; he left the party's youth league, came back at the time of the Spanish civil war, and left again. After high school he worked in a foundry, then, after the war, at General Motors until 1950, and took part in the 1946 strike."
+        fr: "Il naît dans le Bronx le 14 janvier 1921, de parents venus du sud de la Russie. À neuf ans, il entre chez les Jeunes Pionniers communistes ; il quitte la jeunesse du parti, y revient au moment de la guerre d'Espagne, puis repart. Après le lycée, il travaille dans une fonderie puis, après la guerre, chez General Motors jusqu'en 1950, et participe à la grève de 1946."
+      sources: [guardian-2006-bookchin]
+    - text:
+        en: "In 1952 he published an article on chemicals in food under the name Lewis Herber. Our Synthetic Environment, signed with the same name ten years later, came out nearly six months before Rachel Carson's Silent Spring and dealt with pesticides, cancer and energy."
+        fr: "En 1952, il publie sous le nom de Lewis Herber un article sur les produits chimiques dans l'alimentation. Our Synthetic Environment, signé du même nom dix ans plus tard, paraît près de six mois avant Printemps silencieux de Rachel Carson et traite des pesticides, du cancer et de l'énergie."
+      sources: [guardian-2006-bookchin, bookchin-1962]
+    - text:
+        en: "In the early 1970s he co-founded the Institute for Social Ecology in Vermont, where he taught until 2004, and he joined the Clamshell Alliance against nuclear power. Late in life he broke with anarchism and called his politics communalism. He died on 30 July 2006."
+        fr: "Au début des années 1970, il cofonde dans le Vermont l'Institute for Social Ecology, où il enseigne jusqu'en 2004, et rejoint la Clamshell Alliance contre le nucléaire. À la fin de sa vie, il rompt avec l'anarchisme et donne à sa politique le nom de communalisme. Il meurt le 30 juillet 2006."
+      sources: [guardian-2006-bookchin]
+  read:
+    work: bookchin-1982
+    text:
+      en: "The book asks where the idea of ruling nature comes from. Bookchin's answer is that people first learned to rule one another. By hierarchy he means more than class or State: any system of command and obedience, beginning, he thinks, with the authority of the old over the young. Nature offers no model for it: an ecosystem is a web, “A ‘queen’ bee does not know she is a queen”, and the king of beasts is a title we made up. The remedy he draws is political: assemblies where people settle their affairs face to face. He names the flaw in his own examples, since the citizens of Athens were “alas, all males of Athenian ancestry”. Critics have found his history of early societies thin on evidence, and in the introduction to the 1991 edition he conceded that early hunters may have wiped out many large animals."
+      fr: "Le livre demande d'où vient l'idée de dominer la nature. Réponse de Bookchin : les humains ont d'abord appris à se dominer entre eux. Par hiérarchie, il entend plus que la classe ou l'État : tout système de commandement et d'obéissance, à commencer, pense-t-il, par l'autorité des anciens sur les jeunes. La nature n'en offre aucun modèle : un écosystème est un réseau, une « reine » des abeilles ne sait pas qu'elle est reine, et le roi des animaux est un titre de notre invention. Le remède qu'il en tire est politique : des assemblées où l'on règle ses affaires face à face. Il nomme lui-même le défaut de ses exemples, puisque les citoyens d'Athènes étaient tous des hommes de souche athénienne. Des critiques ont jugé son histoire des premières sociétés pauvre en preuves et, dans l'introduction de l'édition de 1991, il admet que les premiers chasseurs ont pu exterminer beaucoup de grands animaux."
+    sources: [bookchin-1982, biehl-1997, price-2012]
+  today:
+    text:
+      en: "A notice on a street tree says it will be felled on Monday. Is there anywhere to answer? Bookchin wanted towns run by assemblies of their inhabitants. Something like it exists: once a year, in the Swiss canton of Glarus, citizens stand in a ring and vote on their laws by raising a hand. A ring can also leave people out. In 1990 the men of Appenzell Innerrhoden voted to keep women out of theirs, and it took the Federal Court to let them in."
+      fr: "Une affiche sur un arbre de la rue annonce qu'il sera abattu lundi. Où peut-on répondre ? Bookchin voulait des communes gouvernées par l'assemblée de leurs habitants. Quelque chose d'approchant existe : une fois par an, dans le canton suisse de Glaris, les citoyens se tiennent en cercle et votent leurs lois à main levée. Un cercle peut aussi exclure. En 1990, les hommes d'Appenzell Rhodes-Intérieures ont voté pour en tenir les femmes à l'écart, et il a fallu le Tribunal fédéral pour qu'elles y entrent."
+    sources: [bookchin-1982, swissinfo-glarus, bge-1990]
   seeds:
     - seed: social-ecology
       text:
