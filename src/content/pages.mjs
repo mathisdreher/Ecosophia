@@ -12,6 +12,7 @@ export function corpusStats(c, clearing) {
     trunk,
     leaves,
     branches: c.treeBranches.length,
+    grafts: c.graftBranches.length,
     rootGroups: c.rootGroups.length,
     seeds: Object.values(c.seeds).filter((s) => s.carriers.length > 0).length,
     links: c.sourcedLinks.length,
@@ -44,7 +45,7 @@ export function methodPage(lang, s, { repoPublic }) {
           id: 'corpus',
           h: 'Le corpus',
           p: [
-            `Le corpus compte ${s.authors} auteurs : ${s.roots} précurseurs répartis en ${s.rootGroups} groupes de racines, ${s.trunk} auteurs de textes fondateurs qui ne siègent sur aucune branche, et ${s.leaves} feuilles sur ${s.branches} branches, auxquelles s'ajoute une greffe de contrepoints.`,
+            `Le corpus compte ${s.authors} auteurs : ${s.roots} précurseurs répartis en ${s.rootGroups} groupes de racines, ${s.trunk} auteurs de textes fondateurs qui ne siègent sur aucune branche, et ${s.leaves} feuilles réparties sur ${s.branches} branches et ${s.grafts} greffes.`,
             "C'est une première sélection, non un canon. Elle penche vers les auteurs qui ont écrit en français et en anglais, et vers l'Europe et l'Amérique du Nord : la vue Terrain rend ce biais visible. L'objectif est que chaque auteur soit relié aux autres par au moins un lien sourcé.",
             `À ce jour, ${s.isolated} auteurs ne le sont pas encore.`,
           ],
@@ -76,7 +77,7 @@ export function methodPage(lang, s, { repoPublic }) {
           h: 'Trois sortes de fils',
           list: [
             "Influence, en trait plein : le fil va de celui qui a influencé vers celui qui a reçu.",
-            'Critique, en tirets : le fil va de celui qui critique vers celui qui est critiqué.',
+            'Critique, en petites croix : le fil va de celui qui critique vers celui qui est critiqué.',
             "Dialogue, en pointillés : les deux se sont répondu, ou ont écrit ensemble.",
           ],
           p2: [
@@ -105,7 +106,7 @@ export function methodPage(lang, s, { repoPublic }) {
           h: 'Portraits et couleurs',
           p: [
             "Les portraits sont des dessins au crayon générés par un modèle d'image à partir de ce qu'il connaît des photographies publiques de l'auteur. Ce sont des illustrations, non des documents : chacun est signalé comme tel, tous reçoivent le même traitement pour former une série homogène, et la ressemblance n'est pas garantie. Quand le modèle refuse ou qu'un auteur ou ses ayants droit le demandent, une image de feuille tient lieu de portrait.",
-            "Les couleurs de branche identifient les écoles et ne paraissent jamais sans le nom de la branche : douze teintes ne se distinguent pas par la couleur seule. Les noms, les pastilles et les tableaux portent la même information.",
+            `Les couleurs de branche identifient les écoles et ne paraissent jamais sans le nom de la branche : ${s.branches + s.grafts} teintes ne se distinguent pas par la couleur seule. Les noms, les pastilles et les tableaux portent la même information.`,
           ],
         },
         {
@@ -121,10 +122,10 @@ export function methodPage(lang, s, { repoPublic }) {
           id: 'next',
           h: "Ce qui n'y est pas encore",
           list: [
-            'Les placements de la Canopée pour les autres feuilles, et les pages précises des premières lectures.',
-                        "Les lieux de travail et d'exil sur le Terrain.",
+            'Dans la Canopée, les axes où un auteur n\'a pas encore de lecture, et les pages précises des lectures publiées.',
+            "Les lieux de travail et d'exil sur le Terrain.",
             'Les références à la page pour chaque graine et chaque lien.',
-            'Les capsules vidéo de quatre-vingt-dix secondes.',
+            'Les courts films sur les auteurs.',
             ...(s.runs > 0 ? [] : ['Les premières simulations de la Clairière.']),
           ],
         },
@@ -147,7 +148,7 @@ export function methodPage(lang, s, { repoPublic }) {
         id: 'corpus',
         h: 'The corpus',
         p: [
-          `The corpus holds ${s.authors} authors: ${s.roots} precursors in ${s.rootGroups} root groups, ${s.trunk} authors of founding texts who sit on no branch, and ${s.leaves} leaves on ${s.branches} branches, plus one graft of counterpoints.`,
+          `The corpus holds ${s.authors} authors: ${s.roots} precursors in ${s.rootGroups} root groups, ${s.trunk} authors of founding texts who sit on no branch, and ${s.leaves} leaves on ${s.branches} branches and ${s.grafts} grafts.`,
           'It is a first selection, not a canon. It leans toward authors who wrote in French and English, and toward Europe and North America: the Terrain view makes that bias visible. The aim is that every author be tied to the others by at least one sourced link.',
           `To date, ${s.isolated} authors are not yet.`,
         ],
@@ -179,7 +180,7 @@ export function methodPage(lang, s, { repoPublic }) {
         h: 'Three kinds of thread',
         list: [
           'Influence, a solid line: the thread runs from the one who influenced to the one who received.',
-          'Critique, a dashed line: the thread runs from the critic to the one criticised.',
+          'Critique, a row of small crosses: the thread runs from the critic to the one criticised.',
           'Dialogue, a dotted line: the two answered each other, or wrote together.',
         ],
         p2: [
@@ -208,7 +209,7 @@ export function methodPage(lang, s, { repoPublic }) {
         h: 'Portraits and colour',
         p: [
           "Portraits are pencil drawings generated by an image model from what it knows of the author's public photographs. They are illustrations, not documents: each is labelled as such, all receive the same treatment so that they form one series, and the likeness is not guaranteed. When the model declines, or when an author or their estate asks, a drawing of a leaf stands in for the portrait.",
-          'Branch colours identify schools and never appear without the name of the branch: twelve hues cannot be told apart by colour alone. Names, chips and tables carry the same information.',
+          `Branch colours identify schools and never appear without the name of the branch: ${s.branches + s.grafts} hues cannot be told apart by colour alone. Names, chips and tables carry the same information.`,
         ],
       },
       {
@@ -224,10 +225,10 @@ export function methodPage(lang, s, { repoPublic }) {
         id: 'next',
         h: 'What is not there yet',
         list: [
-          'Canopy placements for the other leaves, and page references for the first readings.',
+          'In the Canopy, the axes on which an author has no reading yet, and page references for the published readings.',
           'Places of work and exile on the Terrain.',
           'Page references for every seed and every link.',
-          'The ninety-second video capsules.',
+          'The short films on the authors.',
           ...(s.runs > 0 ? [] : ['The first runs of the Clearing.']),
         ],
       },

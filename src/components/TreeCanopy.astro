@@ -1,5 +1,5 @@
 ---
-// The tree above ground: trunk, eleven branches, three leaves each.
+// The tree above ground: trunk, one line per branch, three leaves each.
 // Wide screens get the drawn tree; narrow screens get the same tree stacked
 // along a vertical trunk. Positions are computed from the branch order in
 // data/branches.yaml, so adding a branch redraws the tree.
@@ -36,7 +36,7 @@ const trunkYears = `${Math.min(...c.trunk.map((tk) => tk.source.year >= 1962 ? t
 const grafts = c.graftBranches;
 ---
 
-<div class="tree-wide" role="group" aria-label={t('home.treeLabel')}>
+<div class="tree-wide" role="group" aria-label={t('home.treeLabel', { n: branches.length, m: c.rootGroups.length })}>
   <div class="canopy" style={`--cols: ${n}`}>
     <svg class="lines" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true">
       {drawOrder.map((col) => <path d={col.path} style={`stroke: var(--${col.b.token})`} />)}
