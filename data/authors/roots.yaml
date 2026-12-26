@@ -16,8 +16,8 @@
   seeds:
     - seed: net-product
       text:
-        en: "Only agriculture yields more than it consumes: wealth begins in the soil."
-        fr: "Seule l'agriculture rend plus qu'elle ne consomme : la richesse commence dans le sol."
+        en: "Wealth begins in the soil, as only agriculture yields more than it consumes."
+        fr: "La richesse commence dans le sol, car seule l'agriculture rend plus qu'elle ne consomme."
       source: quesnay-1758
   works:
     - {id: quesnay-1758, year: 1758, title: Tableau économique}
@@ -32,13 +32,13 @@
   place: {city: {en: Paris, fr: Paris}, country: {en: France, fr: France}, lat: 48.857, lon: 2.352}
   wikidata: Q221303
   lede:
-    en: "Economist and minister of Louis XVI, close to the physiocrats without joining them. He stated the law of diminishing returns in agriculture: past a certain point, more work on the same land yields less and less."
-    fr: "Économiste et ministre de Louis XVI, proche des physiocrates sans s'y rallier. Il énonce la loi des rendements décroissants en agriculture : passé un certain point, davantage de travail sur la même terre rapporte de moins en moins."
+    en: "Economist and minister of Louis XVI, close to the physiocrats without joining them. He stated the law of diminishing returns in agriculture, by which more work on the same land, past a certain point, yields less and less."
+    fr: "Économiste et ministre de Louis XVI, proche des physiocrates sans s'y rallier. Il énonce la loi des rendements décroissants en agriculture, selon laquelle, passé un certain point, davantage de travail sur la même terre rapporte de moins en moins."
   seeds:
     - seed: diminishing-returns
       text:
-        en: "The soil does not answer effort in proportion: each further advance returns less."
-        fr: "Le sol ne répond pas à l'effort en proportion : chaque avance supplémentaire rend moins."
+        en: "The soil does not repay effort in proportion. Each further advance returns less."
+        fr: "Le sol ne répond pas à l'effort en proportion, et chaque avance supplémentaire rend moins."
       source: turgot-1767
   works:
     - {id: turgot-1766, year: 1766, title: Réflexions sur la formation et la distribution des richesses}
@@ -59,8 +59,8 @@
   seeds:
     - seed: unity-of-nature
       text:
-        en: "Nothing in nature stands alone: to describe a plant is to describe its altitude, its climate and its neighbours."
-        fr: "Rien dans la nature n'est isolé : décrire une plante, c'est décrire son altitude, son climat et ses voisines."
+        en: "Nothing in nature stands alone. To describe a plant is to describe its altitude, its climate and its neighbours."
+        fr: "Rien dans la nature n'est isolé. Décrire une plante, c'est décrire son altitude, son climat et ses voisines."
       source: humboldt-1845
   works:
     - {id: humboldt-1807, year: 1807, title: Essai sur la géographie des plantes, note: {en: with Aimé Bonpland, fr: avec Aimé Bonpland}}
@@ -82,8 +82,8 @@
   seeds:
     - seed: ecology-word
       text:
-        en: "A name for a science: the household of nature, studied as a set of relations."
-        fr: "Un nom pour une science : l'économie de la nature, étudiée comme un ensemble de relations."
+        en: "The name of a science that studies the household of nature as a set of relations."
+        fr: "Le nom d'une science qui étudie l'économie de la nature comme un ensemble de relations."
       source: haeckel-1866
   works:
     - {id: haeckel-1866, year: 1866, title: Generelle Morphologie der Organismen, tr: {en: General Morphology of Organisms, fr: Morphologie générale des organismes}}
@@ -147,8 +147,8 @@
   seeds:
     - seed: wildness
       text:
-        en: "Not wilderness as a place but wildness as a quality, which a society needs in order to stay alive."
-        fr: "Non pas la nature sauvage comme lieu, mais le sauvage comme qualité, dont une société a besoin pour rester vivante."
+        en: "A quality that a society needs in order to stay alive. Wilderness, by contrast, is a place."
+        fr: "Une qualité dont une société a besoin pour rester vivante. La nature sauvage, elle, est un lieu."
       source: thoreau-1862
     - seed: voluntary-simplicity
       text:
@@ -186,7 +186,7 @@
     - seed: preservation
       text:
         en: "Wild land has a worth apart from the timber, water and pasture it can supply."
-        fr: "La terre sauvage vaut indépendamment du bois, de l'eau et des pâturages qu'elle peut fournir."
+        fr: "La terre sauvage vaut par elle-même, indépendamment du bois, de l'eau et des pâturages qu'elle peut fournir."
       source: muir-1901
   quote:
     text: "When we try to pick out anything by itself, we find it hitched to everything else in the Universe."
@@ -212,8 +212,8 @@
   seeds:
     - seed: deus-sive-natura
       text:
-        en: "God and Nature are two names for one substance: nothing stands outside it."
-        fr: "Dieu et la Nature sont deux noms d'une même substance : rien ne lui est extérieur."
+        en: "God and Nature are two names for one substance, and nothing stands outside it."
+        fr: "Dieu et la Nature sont deux noms d'une même substance, hors de laquelle il n'y a rien."
       source: spinoza-1677
     - seed: conatus
       text:
@@ -239,13 +239,13 @@
   seeds:
     - seed: non-violence
       text:
-        en: "Ahimsa: to refuse harm is a force, not a weakness, and it applies to all that lives."
-        fr: "Ahimsa : refuser de nuire est une force, non une faiblesse, et vaut pour tout ce qui vit."
+        en: "Ahimsa, the refusal to harm, is a force and applies to all that lives."
+        fr: "L'ahimsa, le refus de nuire, est une force et vaut pour tout ce qui vit."
       source: gandhi-1927
     - seed: swaraj
       text:
-        en: "Self-rule: independence means governing oneself, village by village, not copying the rulers."
-        fr: "Autonomie : l'indépendance consiste à se gouverner soi-même, village par village, non à imiter les maîtres."
+        en: "Independence understood as self-rule, village by village, without copying the rulers."
+        fr: "L'indépendance comprise comme le gouvernement de soi, village par village, sans imiter les maîtres."
       source: gandhi-1909
   works:
     - {id: gandhi-1907, year: 1907, title: Duty of Disobeying Laws, kind: article, in: Indian Opinion, key: false}
@@ -289,8 +289,8 @@
   seeds:
     - seed: useful-work
       text:
-        en: "Most industrial labour is useless toil: it makes things nobody needs and wears out those who make them."
-        fr: "L'essentiel du travail industriel est une peine inutile : il fabrique ce dont personne n'a besoin et use ceux qui le fabriquent."
+        en: "Most industrial labour is useless toil, which makes things nobody needs and wears out those who make them."
+        fr: "L'essentiel du travail industriel est une peine inutile, qui fabrique ce dont personne n'a besoin et use ceux qui le fabriquent."
       source: morris-1884
   works:
     - {id: morris-1884, year: 1884, title: Useful Work versus Useless Toil, kind: article}
@@ -306,13 +306,13 @@
   place: {city: {en: Sainte-Foy-la-Grande, fr: Sainte-Foy-la-Grande}, country: {en: France, fr: France}, lat: 44.84, lon: 0.22}
   wikidata: Q20951
   lede:
-    en: "French geographer and anarchist, exiled after the Paris Commune. His last work reads the history of societies through their rivers, soils and coasts, and opens with a sentence that sums up his geography."
-    fr: "Géographe et anarchiste français, exilé après la Commune de Paris. Son dernier ouvrage lit l'histoire des sociétés à travers leurs fleuves, leurs sols et leurs côtes, et s'ouvre sur une phrase qui résume sa géographie."
+    en: "French geographer and anarchist, exiled after the Paris Commune. His last work tells the history of societies through their rivers, soils and coasts, and opens with a sentence that sums up his geography."
+    fr: "Géographe et anarchiste français, exilé après la Commune de Paris. Son dernier ouvrage raconte l'histoire des sociétés à travers leurs fleuves, leurs sols et leurs côtes, et s'ouvre sur une phrase qui résume sa géographie."
   seeds:
     - seed: social-geography
       text:
-        en: "Societies and their environments make one another: geography is history in space."
-        fr: "Les sociétés et leurs milieux se font mutuellement : la géographie est l'histoire dans l'espace."
+        en: "Societies and their environments make one another, and in that sense geography is history in space."
+        fr: "Les sociétés et leurs milieux se font mutuellement, et en ce sens la géographie est l'histoire dans l'espace."
       source: reclus-1905
   quote:
     text: "L'homme est la nature prenant conscience d'elle-même."
@@ -339,8 +339,8 @@
   seeds:
     - seed: mutual-aid
       text:
-        en: "Species that cooperate fare better than those that compete: sociability is a law of nature."
-        fr: "Les espèces qui coopèrent s'en tirent mieux que celles qui rivalisent : la sociabilité est une loi de la nature."
+        en: "Species that cooperate fare better than those that compete, which makes sociability a law of nature."
+        fr: "Les espèces qui coopèrent s'en tirent mieux que celles qui rivalisent, ce qui fait de la sociabilité une loi de la nature."
       source: kropotkin-1902
     - seed: free-commune
       text:
@@ -363,13 +363,13 @@
   place: {country: {en: Ukraine, fr: Ukraine}}
   wikidata: Q2273334
   lede:
-    en: "Ukrainian physician and socialist. In 1880 he tried to join the labour theory of value to thermodynamics: human labour is what increases the solar energy stored on the surface of the Earth. Engels read the essay and was not convinced."
-    fr: "Médecin et socialiste ukrainien. En 1880, il tente d'unir la théorie de la valeur-travail à la thermodynamique : le travail humain est ce qui accroît l'énergie solaire accumulée à la surface de la Terre. Engels lit l'essai sans être convaincu."
+    en: "Ukrainian physician and socialist. In 1880 he tried to join the labour theory of value to thermodynamics, by treating human labour as what increases the solar energy stored on the surface of the Earth. Engels read the essay and was not convinced."
+    fr: "Médecin et socialiste ukrainien. En 1880, il tente d'unir la théorie de la valeur-travail à la thermodynamique, en voyant dans le travail humain ce qui accroît l'énergie solaire accumulée à la surface de la Terre. Engels lit l'essai sans être convaincu."
   seeds:
     - seed: labour-as-energy
       text:
-        en: "An economy can be audited in calories: how much solar energy does work fix, and how much does it scatter?"
-        fr: "Une économie peut se comptabiliser en calories : combien d'énergie solaire le travail fixe-t-il, et combien en disperse-t-il ?"
+        en: "An economy can be audited in calories, by counting how much solar energy work fixes and how much it scatters."
+        fr: "Une économie peut se comptabiliser en calories, en mesurant combien d'énergie solaire le travail fixe et combien il en disperse."
       source: podolinsky-1880
   works:
     - {id: podolinsky-1880, year: 1880, title: Le socialisme et l'unité des forces physiques, kind: article, in: La Revue socialiste}
@@ -384,13 +384,13 @@
   place: {city: {en: "Ballater, Scotland", fr: "Ballater (Écosse)"}, country: {en: United Kingdom, fr: Royaume-Uni}, lat: 57.05, lon: -3.04}
   wikidata: Q381848
   lede:
-    en: "Scottish biologist and town planner. He read the city as part of its region, from the mountain to the sea, and asked economists to count energy and materials rather than money."
-    fr: "Biologiste et urbaniste écossais. Il lit la ville comme une partie de sa région, de la montagne à la mer, et demande aux économistes de compter l'énergie et les matières plutôt que la monnaie."
+    en: "Scottish biologist and town planner. He studied the city as part of its region, from the mountain to the sea, and asked economists to count energy and materials rather than money."
+    fr: "Biologiste et urbaniste écossais. Il étudie la ville comme une partie de sa région, de la montagne à la mer, et demande aux économistes de compter l'énergie et les matières plutôt que la monnaie."
   seeds:
     - seed: regional-survey
       text:
-        en: "Survey before plan: a city is understood through the valley that feeds it."
-        fr: "Enquêter avant de planifier : une ville se comprend par la vallée qui la nourrit."
+        en: "Survey before you plan, because a city is understood through the valley that feeds it."
+        fr: "Enquêter avant de planifier, car une ville se comprend par la vallée qui la nourrit."
       source: geddes-1915
   works:
     - {id: geddes-1884, year: 1884, title: An Analysis of the Principles of Economics, kind: article, in: Proceedings of the Royal Society of Edinburgh}
@@ -411,8 +411,8 @@
   seeds:
     - seed: virtual-wealth
       text:
-        en: "Money and debt are claims on wealth, not wealth: they can grow without limit, energy cannot."
-        fr: "La monnaie et la dette sont des créances sur la richesse, non la richesse : elles peuvent croître sans limite, l'énergie non."
+        en: "Money and debt are only claims on wealth, and they can grow without limit while energy cannot."
+        fr: "La monnaie et la dette ne sont que des créances sur la richesse, et peuvent croître sans limite, à la différence de l'énergie."
       source: soddy-1926
   works:
     - {id: soddy-1922, year: 1922, title: "Cartesian Economics: The Bearing of Physical Science upon State Stewardship"}
@@ -428,8 +428,8 @@
   place: {city: {en: "San Saba, Texas", fr: "San Saba (Texas)"}, country: {en: United States, fr: États-Unis}, lat: 31.20, lon: -98.72}
   wikidata: Q383883
   lede:
-    en: "American geophysicist at Shell. In 1956 he predicted that oil production in the United States would peak around 1970, which it did: the bell-shaped Hubbert curve became the basis of every later argument about peak oil and the end of cheap energy."
-    fr: "Géophysicien américain chez Shell. En 1956, il prévoit que la production pétrolière des États-Unis culminera vers 1970, ce qui arrive : la courbe en cloche de Hubbert devient la base de tous les débats ultérieurs sur le pic pétrolier et la fin de l'énergie bon marché."
+    en: "American geophysicist at Shell. In 1956 he predicted that oil production in the United States would peak around 1970, which it did. The bell-shaped Hubbert curve became the basis of every later argument about peak oil and the end of cheap energy."
+    fr: "Géophysicien américain chez Shell. En 1956, il prévoit que la production pétrolière des États-Unis culminera vers 1970, ce qui arrive. La courbe en cloche de Hubbert devient la base de tous les débats ultérieurs sur le pic pétrolier et la fin de l'énergie bon marché."
   seeds:
     - seed: hubbert-peak
       text:
@@ -454,8 +454,8 @@
   seeds:
     - seed: can-they-suffer
       text:
-        en: "The capacity to suffer, not reason or speech, is what gives a being a claim to moral consideration."
-        fr: "La capacité de souffrir, non la raison ni la parole, est ce qui donne à un être un droit à la considération morale."
+        en: "The capacity to suffer is enough to give a being a claim to moral consideration, whether or not it can reason or speak."
+        fr: "La capacité de souffrir suffit à donner à un être un droit à la considération morale, qu'il sache ou non raisonner ou parler."
       source: bentham-1789
   works:
     - {id: bentham-1789, year: 1789, title: An Introduction to the Principles of Morals and Legislation}

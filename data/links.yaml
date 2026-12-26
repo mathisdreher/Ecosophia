@@ -60,8 +60,8 @@
   to: peter-kropotkin
   type: dialogue
   note:
-    en: "Friends and comrades in exile: Reclus edits and prefaces Kropotkin's first book."
-    fr: "Amis et camarades d'exil : Reclus édite et préface le premier livre de Kropotkine."
+    en: "Reclus, a friend and comrade in exile, edits and prefaces Kropotkin's first book."
+    fr: "Ami et camarade d'exil, Reclus édite et préface le premier livre de Kropotkine."
   source: kropotkin-1885
 
 - from: sergei-podolinsky
@@ -93,8 +93,8 @@
   to: arne-naess
   type: influenced
   note:
-    en: "Every being strives to persist and unfold: the ground of Ecosophy T."
-    fr: "Chaque être s'efforce de persévérer et de s'épanouir : le socle de l'Écosophie T."
+    en: "Ecosophy T rests on the idea that every being strives to persist and unfold."
+    fr: "L'Écosophie T repose sur l'idée que chaque être s'efforce de persévérer et de s'épanouir."
   source: naess-1975
 
 - from: mohandas-gandhi
@@ -111,7 +111,7 @@
   source: oap-naess
   note:
     en: "Silent Spring turns him toward the ecology movement."
-    fr: "Printemps silencieux le tourne vers le mouvement écologiste."
+    fr: "Printemps silencieux l'amène au mouvement écologiste."
 
 - from: arne-naess
   to: george-sessions
@@ -126,7 +126,7 @@
   type: influenced
   note:
     en: "Devall turns the distinction between shallow and deep into a programme for the movement."
-    fr: "Devall fait de la distinction entre superficiel et profond un programme pour le mouvement."
+    fr: "Devall tire de la distinction entre superficiel et profond un programme pour le mouvement."
   source: devall-1985
 
 - from: aldo-leopold
@@ -157,8 +157,8 @@
   to: baptiste-morizot
   type: influenced
   note:
-    en: "Naturalism as one ontology among others: the frame Morizot wants to leave."
-    fr: "Le naturalisme comme une ontologie parmi d'autres : le cadre dont Morizot veut sortir."
+    en: "Morizot wants to leave the frame of naturalism, which Descola describes as one ontology among others."
+    fr: "Morizot veut sortir du cadre du naturalisme, que Descola décrit comme une ontologie parmi d'autres."
   source: morizot-2020
 
 - from: felix-guattari
@@ -184,8 +184,8 @@
   to: george-sessions
   type: critiqued
   note:
-    en: "To blame humanity as a whole is to excuse the hierarchies and the firms that do the damage."
-    fr: "Accuser l'humanité entière, c'est excuser les hiérarchies et les entreprises qui causent les dégâts."
+    en: "Blaming humanity as a whole excuses the hierarchies and the firms that do the damage."
+    fr: "Accuser l'humanité entière revient à excuser les hiérarchies et les entreprises qui causent les dégâts."
   source: bookchin-1987
 
 - from: ramachandra-guha
@@ -266,8 +266,8 @@
   to: michael-lowy
   type: influenced
   note:
-    en: "A Marx to be kept for his critique of capital and corrected for his faith in the productive forces."
-    fr: "Un Marx à garder pour sa critique du capital et à corriger pour sa foi dans les forces productives."
+    en: "Löwy keeps Marx's critique of capital and corrects his faith in the productive forces."
+    fr: "Löwy garde de Marx la critique du capital et corrige sa foi dans les forces productives."
   source: lowy-2011
 
 - from: william-morris
@@ -283,15 +283,15 @@
   type: influenced
   note:
     en: "The metabolic rift, taken into the archive of Marx's notebooks."
-    fr: "La rupture métabolique, portée dans l'archive des cahiers de Marx."
+    fr: "La rupture métabolique, suivie dans les archives des cahiers de Marx."
   source: saito-2017
 
 - from: andreas-malm
   to: bruno-latour
   type: critiqued
   note:
-    en: "To fight warming one must tell society from nature, not dissolve the line between them."
-    fr: "Pour combattre le réchauffement, il faut distinguer la société de la nature, non dissoudre la frontière."
+    en: "Warming cannot be fought once the line between society and nature has been dissolved."
+    fr: "On ne peut pas combattre le réchauffement si l'on dissout la frontière entre la société et la nature."
   source: malm-2018
 
 - from: michael-lowy
@@ -307,16 +307,16 @@
   to: bernard-charbonneau
   type: dialogue
   note:
-    en: "Friends from their youth in Bordeaux: they write a personalist manifesto together in 1935."
-    fr: "Amis depuis leur jeunesse bordelaise : ils rédigent ensemble un manifeste personnaliste en 1935."
+    en: "Friends from their youth in Bordeaux, they write a personalist manifesto together in 1935."
+    fr: "Amis depuis leur jeunesse bordelaise, ils rédigent ensemble un manifeste personnaliste en 1935."
   source: ellul-1935
 
 - from: jacques-ellul
   to: lewis-mumford
   type: critiqued
   note:
-    en: "A history of machines is too narrow: technique is more than the machine."
-    fr: "Une histoire des machines est trop étroite : la technique est plus que la machine."
+    en: "A history of machines is too narrow, since technique is more than the machine."
+    fr: "Une histoire des machines est trop étroite, car la technique déborde la machine."
   source: ellul-1954
 
 - from: jacques-ellul
@@ -444,8 +444,8 @@
   to: joan-martinez-alier
   type: dialogue
   note:
-    en: "Environmental justice in the United States and the environmentalism of the poor: two names for one family of conflicts."
-    fr: "La justice environnementale aux États-Unis et l'écologisme des pauvres : deux noms pour une même famille de conflits."
+    en: "Environmental justice in the United States and the environmentalism of the poor are two names for one family of conflicts."
+    fr: "La justice environnementale aux États-Unis et l'écologisme des pauvres sont deux noms d'une même famille de conflits."
   source: martinez-alier-2002
 
 - from: serge-latouche
@@ -485,8 +485,8 @@
   to: vandana-shiva
   type: dialogue
   note:
-    en: "Co-authors: a view from the North and a view from the South on one system."
-    fr: "Coautrices : un regard du Nord et un regard du Sud sur un même système."
+    en: "They write together on one system, seen from the North and from the South."
+    fr: "Elles écrivent ensemble sur un même système, vu du Nord et vu du Sud."
   source: mies-1993
 
 - from: carolyn-merchant
@@ -517,8 +517,8 @@
   to: paul-ehrlich
   type: critiqued
   note:
-    en: "She shares his alarm about population but refuses sterilisation: women themselves must take control of births."
-    fr: "Elle partage son alarme démographique mais refuse la stérilisation : aux femmes de maîtriser elles-mêmes les naissances."
+    en: "She shares his alarm about population but refuses sterilisation, and wants women themselves to take control of births."
+    fr: "Elle partage son alarme démographique mais refuse la stérilisation, et veut que les femmes maîtrisent elles-mêmes les naissances."
   source: goldblum-2022
 
 - from: francoise-deaubonne
@@ -558,8 +558,8 @@
   to: bruno-latour
   type: dialogue
   note:
-    en: "Cosmopolitics: a word Stengers coins and Latour takes up."
-    fr: "Cosmopolitiques : un mot que Stengers forge et que Latour reprend."
+    en: "Stengers coins the word cosmopolitics, and Latour takes it up."
+    fr: "Stengers forge le mot cosmopolitiques, que Latour reprend."
   source: latour-1999
 
 - from: isabelle-stengers
@@ -567,7 +567,7 @@
   type: dialogue
   note:
     en: "Haraway thinks with Stengers about how to stay with the trouble rather than solve it from above."
-    fr: "Haraway pense avec Stengers la manière de rester avec le trouble plutôt que de le résoudre d'en haut."
+    fr: "Haraway cherche avec Stengers comment rester avec le trouble plutôt que de le résoudre d'en haut."
   source: haraway-2016
 
 - from: donna-haraway
@@ -615,8 +615,8 @@
   to: serge-latouche
   type: influenced
   note:
-    en: "Latouche takes the social imaginary from Castoriadis: growth must first be undone in the mind."
-    fr: "Latouche reprend à Castoriadis l'imaginaire social : la croissance doit d'abord être défaite dans les têtes."
+    en: "Latouche takes the social imaginary from Castoriadis, and argues that growth must first be undone in the mind."
+    fr: "Latouche reprend à Castoriadis l'imaginaire social et en tire que la croissance doit d'abord être défaite dans les têtes."
   source: latouche-2003
 
 - from: cornelius-castoriadis
@@ -666,15 +666,15 @@
   type: critiqued
   note:
     en: "Ostrom's fieldwork shows commons governed for centuries by their users, against Hardin's tragedy."
-    fr: "Les terrains d'Ostrom montrent des communs gouvernés pendant des siècles par leurs usagers, contre la tragédie de Hardin."
+    fr: "Les enquêtes de terrain d'Ostrom montrent des communs gouvernés pendant des siècles par leurs usagers, contre la tragédie de Hardin."
   source: ostrom-1990
 
 - from: barry-commoner
   to: paul-ehrlich
   type: critiqued
   note:
-    en: "Commoner blames post-war production technology, not population, for pollution: the start of a long public dispute."
-    fr: "Commoner impute la pollution aux techniques de production d'après-guerre et non à la population : début d'une longue querelle publique."
+    en: "Commoner blames pollution on post-war production technology, Ehrlich on population. A long public dispute begins."
+    fr: "Commoner impute la pollution aux techniques de production d'après-guerre, Ehrlich à la population. C'est le début d'une longue querelle publique."
   source: commoner-1971
 
 - from: philippe-descola
@@ -753,15 +753,15 @@
   status: to-verify
 
 # --- Counterpoints: market liberals and conservatives -----------------------
-- from: arthur-cecil-pigou
-  to: ronald-coase
+- from: ronald-coase
+  to: arthur-cecil-pigou
   type: critiqued
   note:
-    en: "Coase writes The Problem of Social Cost against the Pigouvian tax: harm is reciprocal, and bargaining can settle it."
-    fr: "Coase écrit The Problem of Social Cost contre la taxe pigouvienne : le dommage est réciproque, et la négociation peut le régler."
+    en: "In The Problem of Social Cost, Coase argues against the Pigouvian tax that harm is reciprocal and that bargaining can settle it."
+    fr: "Dans The Problem of Social Cost, Coase soutient contre la taxe pigouvienne que le dommage est réciproque et que la négociation peut le régler."
   source: coase-1960
-- from: paul-ehrlich
-  to: julian-simon
+- from: julian-simon
+  to: paul-ehrlich
   type: critiqued
   note:
     en: "Simon answers Ehrlich's population bomb point by point, and bets him that scarcity will fall."
@@ -774,15 +774,15 @@
     en: "Lomborg sets out to refute Simon's claims and ends by confirming most of them."
     fr: "Lomborg entreprend de réfuter les thèses de Simon et finit par en confirmer la plupart."
   source: lomborg-2001
-- from: donella-meadows
-  to: william-nordhaus
+- from: william-nordhaus
+  to: donella-meadows
   type: critiqued
   note:
     en: "Nordhaus reruns the world model of The Limits to Growth and argues that it leaves out prices and technical change."
     fr: "Nordhaus refait tourner le modèle mondial des Limites à la croissance et soutient qu'il ignore les prix et le progrès technique."
   source: w-nordhaus-1992
-- from: arne-naess
-  to: luc-ferry
+- from: luc-ferry
+  to: arne-naess
   type: critiqued
   note:
     en: "Ferry reads deep ecology as an anti-humanism and defends against it a democratic, human-centred ecology."
@@ -793,11 +793,11 @@
   type: influenced
   status: to-verify
   note:
-    en: "Free-market environmentalism builds on Coase: clear property rights let owners and users bargain over resources."
-    fr: "L'environnementalisme de marché s'appuie sur Coase : des droits de propriété clairs permettent aux propriétaires et aux usagers de négocier sur les ressources."
+    en: "Free-market environmentalism builds on Coase's idea that clear property rights let owners and users bargain over resources."
+    fr: "L'environnementalisme de marché reprend à Coase l'idée que des droits de propriété clairs permettent aux propriétaires et aux usagers de négocier sur les ressources."
   source: anderson-1991
-- from: hans-jonas
-  to: pascal-bruckner
+- from: pascal-bruckner
+  to: hans-jonas
   type: critiqued
   status: to-verify
   note:
@@ -883,8 +883,8 @@
     en: "The two main theorists of green democracy answer each other on the state and on deliberation."
     fr: "Les deux principaux théoriciens de la démocratie verte se répondent sur l'État et la délibération."
   source: dryzek-1997
-- from: arne-naess
-  to: andrew-dobson
+- from: andrew-dobson
+  to: arne-naess
   type: critiqued
   status: to-verify
   note:
@@ -900,19 +900,19 @@
     en: "Singer builds Animal Liberation on Bentham's question: can they suffer?"
     fr: "Singer bâtit La Libération animale sur la question de Bentham : peuvent-ils souffrir ?"
   source: singer-1975
-- from: peter-singer
-  to: tom-regan
+- from: tom-regan
+  to: peter-singer
   type: critiqued
   note:
-    en: "Regan rejects the utilitarian basis of animal liberation: rights, not sums of interests."
-    fr: "Regan rejette le fondement utilitariste de la libération animale : des droits, non des sommes d'intérêts."
+    en: "Regan rejects the utilitarian basis of animal liberation, the sum of interests, and puts rights in its place."
+    fr: "Regan rejette le fondement utilitariste de la libération animale, la somme des intérêts, et met des droits à la place."
   source: regan-1983
-- from: peter-singer
-  to: baird-callicott
+- from: baird-callicott
+  to: peter-singer
   type: critiqued
   note:
-    en: "For Callicott, animal liberation and the land ethic form a triangular affair: the land ethic values wholes, not suffering individuals."
-    fr: "Pour Callicott, libération animale et éthique de la terre forment une affaire triangulaire : l'éthique de la terre valorise les ensembles, non les individus qui souffrent."
+    en: "For Callicott, animal liberation and the land ethic form a triangular affair. The first values individuals who suffer, the second wholes."
+    fr: "Pour Callicott, libération animale et éthique de la terre forment une affaire triangulaire. La première valorise les individus qui souffrent, la seconde les ensembles."
   source: callicott-1989
 - from: tom-regan
   to: will-kymlicka
@@ -927,11 +927,11 @@
   type: dialogue
   status: to-verify
   note:
-    en: "Both ask how knowing animals is a relation in which both sides become."
-    fr: "Toutes deux demandent comment connaître les animaux est une relation où chacun devient."
+    en: "Both see knowing animals as a relation that changes both sides."
+    fr: "Toutes deux voient dans la connaissance des animaux une relation où chacun se transforme."
   source: despret-2012
-- from: peter-singer
-  to: elisabeth-de-fontenay
+- from: elisabeth-de-fontenay
+  to: peter-singer
   type: critiqued
   status: to-verify
   note:

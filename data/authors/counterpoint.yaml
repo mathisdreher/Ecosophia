@@ -14,8 +14,8 @@
   seeds:
     - seed: ecopragmatism
       text:
-        en: "Judge a technology by its measured effects on the climate, not by where it comes from."
-        fr: "Juger une technique à ses effets mesurés sur le climat, non à sa provenance."
+        en: "Judge a technology by its measured effects on the climate, wherever it comes from."
+        fr: "Juger une technique à ses effets mesurés sur le climat, d'où qu'elle vienne."
       source: brand-2009
   works:
     - {id: brand-1968, year: 1968, title: Whole Earth Catalog}
@@ -34,8 +34,8 @@
   seeds:
     - seed: death-of-environmentalism
       text:
-        en: "A politics of limits cannot win majorities: offer investment and prosperity instead."
-        fr: "Une politique des limites ne peut pas gagner de majorité : il faut proposer de l'investissement et de la prospérité."
+        en: "A politics of limits cannot win majorities, so environmentalists should offer investment and prosperity instead."
+        fr: "Une politique des limites ne peut pas gagner de majorité ; mieux vaut proposer de l'investissement et de la prospérité."
       source: nordhaus-2004
     - seed: decoupling
       text:
@@ -75,8 +75,8 @@
   seeds:
     - seed: ecomodernism
       text:
-        en: "Human prosperity and an ecologically vibrant planet are compatible, through technology and not through restraint."
-        fr: "La prospérité humaine et une planète écologiquement vivante sont compatibles, par la technique et non par la retenue."
+        en: "Technology makes human prosperity compatible with an ecologically vibrant planet, with no need for restraint."
+        fr: "La technique rend la prospérité humaine compatible avec une planète écologiquement vivante, sans qu'il faille se restreindre."
       source: nordhaus-2015
   works:
     - {id: shellenberger-2020, year: 2020, title: "Apocalypse Never: Why Environmental Alarmism Hurts Us All"}

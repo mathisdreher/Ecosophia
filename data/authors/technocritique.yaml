@@ -15,18 +15,18 @@
   seeds:
     - seed: technique
       text:
-        en: "Not machines but the search for the one most efficient means in every field of life."
-        fr: "Non pas les machines, mais la recherche du moyen le plus efficace dans tous les domaines de la vie."
+        en: "The search for the one most efficient means in every field of life. Machines are only a part of it."
+        fr: "La recherche du moyen le plus efficace dans tous les domaines de la vie. Les machines n'en sont qu'une partie."
       source: ellul-1954
     - seed: technological-system
       text:
-        en: "Techniques link up and call for one another: no one steers the whole."
-        fr: "Les techniques s'enchaînent et s'appellent l'une l'autre : personne ne pilote l'ensemble."
+        en: "Techniques link up and call for one another without anyone steering the whole."
+        fr: "Les techniques s'enchaînent et s'appellent l'une l'autre sans que personne ne pilote l'ensemble."
       source: ellul-1977
     - seed: technological-bluff
       text:
-        en: "Each technical fix is announced with its benefits and silent about the problems it will create."
-        fr: "Chaque solution technique est annoncée avec ses bienfaits, et tait les problèmes qu'elle créera."
+        en: "Each technical fix is announced with its benefits and no word of the problems it will create."
+        fr: "Chaque solution technique est annoncée avec ses bienfaits, sans un mot des problèmes qu'elle créera."
       source: ellul-1988
   works:
     - id: ellul-1935
@@ -98,8 +98,8 @@
       source: illich-1974
     - seed: vernacular
       text:
-        en: "What people make, grow and learn outside the market and the school is not a lesser economy."
-        fr: "Ce que les gens fabriquent, cultivent et apprennent hors du marché et de l'école n'est pas une économie mineure."
+        en: "What people make, grow and learn outside the market and the school, an economy in its own right."
+        fr: "Ce que les gens fabriquent, cultivent et apprennent hors du marché et de l'école, une économie à part entière."
       source: illich-1981
   works:
     - {id: illich-1971, year: 1971, title: Deschooling Society}
@@ -120,8 +120,8 @@
   place: {city: {en: Vienna, fr: Vienne}, country: {en: Austria, fr: Autriche}, lat: 48.21, lon: 16.37}
   wikidata: Q84352
   lede:
-    en: "Vienna-born French philosopher and journalist, a follower of Sartre and co-founder of Le Nouvel Observateur, where he signed Michel Bosquet. He makes ecology a critique of capitalist production: the question is not only how much is produced but who decides what."
-    fr: "Philosophe et journaliste français né à Vienne, disciple de Sartre et cofondateur du Nouvel Observateur, où il signe Michel Bosquet. Il fait de l'écologie une critique de la production capitaliste : la question n'est pas seulement combien l'on produit, mais qui décide de quoi."
+    en: "Vienna-born French philosopher and journalist, a follower of Sartre and co-founder of Le Nouvel Observateur, where he signed Michel Bosquet. He makes ecology a critique of capitalist production, and asks how much is produced but also who decides what."
+    fr: "Philosophe et journaliste français né à Vienne, disciple de Sartre et cofondateur du Nouvel Observateur, où il signe Michel Bosquet. Il fait de l'écologie une critique de la production capitaliste, et demande combien l'on produit, mais aussi qui décide de quoi."
   life:
     - text:
         en: "He was born Gerhart Hirsch in Vienna on 9 February 1923, to a Jewish father and a Catholic mother; in 1930 the family name became Horst. In 1939 he was sent to a boarding school in Switzerland, and in 1945 he graduated in chemical engineering in Lausanne."
@@ -221,13 +221,13 @@
   seeds:
     - seed: megamachine
       text:
-        en: "The first machine was made of people: armies of labourers under a command."
-        fr: "La première machine était faite d'humains : des armées de travailleurs sous un commandement."
+        en: "The first machine was made of people, armies of labourers under a command."
+        fr: "La première machine était faite d'humains, des armées de travailleurs sous un commandement."
       source: mumford-1967
     - seed: democratic-technics
       text:
-        en: "Two technologies have coexisted since the Neolithic: one dispersed and durable, one centralised and powerful."
-        fr: "Deux techniques coexistent depuis le néolithique : l'une dispersée et durable, l'autre centralisée et puissante."
+        en: "Two technologies have coexisted since the Neolithic, one dispersed and durable, the other centralised and powerful."
+        fr: "Deux techniques coexistent depuis le néolithique, l'une dispersée et durable, l'autre centralisée et puissante."
       source: mumford-1964
     - seed: neotechnic
       text:
@@ -256,8 +256,8 @@
   seeds:
     - seed: promethean-gap
       text:
-        en: "We can make far more than we can imagine, foresee or feel: our products have outgrown us."
-        fr: "Nous pouvons fabriquer bien plus que nous ne pouvons imaginer, prévoir ou ressentir : nos produits nous dépassent."
+        en: "Our products have outgrown us, as we can make far more than we can imagine, foresee or feel."
+        fr: "Nos produits nous dépassent, car nous pouvons fabriquer bien plus que nous ne pouvons imaginer, prévoir ou ressentir."
       source: anders-1956
   works:
     - {id: anders-1956, year: 1956, to: 1980, title: Die Antiquiertheit des Menschen, tr: {en: "The Obsolescence of Humankind", fr: "L'Obsolescence de l'homme"}}
@@ -273,13 +273,13 @@
   place: {city: {en: "Henry County, Kentucky", fr: "comté de Henry (Kentucky)"}, country: {en: United States, fr: États-Unis}, lat: 38.45, lon: -85.12}
   wikidata: Q533505
   lede:
-    en: "American farmer, poet, novelist and essayist who worked the same hillside farm in Kentucky from the 1960s until his death. He reads industrial agriculture as the undoing of land, rural communities and the skills that bound them together."
-    fr: "Agriculteur, poète, romancier et essayiste américain, qui a cultivé la même ferme à flanc de colline au Kentucky des années 1960 à sa mort. Il lit l'agriculture industrielle comme la ruine conjointe des terres, des communautés rurales et des savoir-faire qui les liaient."
+    en: "American farmer, poet, novelist and essayist who worked the same hillside farm in Kentucky from the 1960s until his death. He sees industrial agriculture as the undoing of land, rural communities and the skills that bound them together."
+    fr: "Agriculteur, poète, romancier et essayiste américain, qui a cultivé la même ferme à flanc de colline au Kentucky des années 1960 à sa mort. Il voit dans l'agriculture industrielle la ruine conjointe des terres, des communautés rurales et des savoir-faire qui les liaient."
   seeds:
     - seed: agrarianism
       text:
-        en: "How a people farms is how it lives: agriculture is a culture before it is an industry."
-        fr: "La manière dont un peuple cultive est la manière dont il vit : l'agriculture est une culture avant d'être une industrie."
+        en: "Agriculture is a culture before it is an industry, and how a people farms is how it lives."
+        fr: "L'agriculture est une culture avant d'être une industrie, et un peuple vit comme il cultive."
       source: berry-1977
   works:
     - {id: berry-1977, year: 1977, title: "The Unsettling of America: Culture and Agriculture"}

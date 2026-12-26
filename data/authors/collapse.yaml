@@ -10,13 +10,13 @@
   place: {city: {en: Florence, fr: Florence}, country: {en: Italy, fr: Italie}, lat: 43.77, lon: 11.25}
   wikidata: Q3547798
   lede:
-    en: "Italian chemist at Florence, a member of the Club of Rome. He defended The Limits to Growth against its critics, and named the Seneca effect: growth is slow, but ruin is rapid, because a system that exhausts its resources falls faster than it rose."
-    fr: "Chimiste italien à Florence, membre du Club de Rome. Il défend Les Limites à la croissance contre ses critiques et nomme l'effet Sénèque : la croissance est lente, mais la ruine est rapide, car un système qui épuise ses ressources tombe plus vite qu'il ne s'est élevé."
+    en: "Italian chemist at Florence, a member of the Club of Rome. He defended The Limits to Growth against its critics and named the Seneca effect, by which a system that grew slowly falls into ruin fast once it exhausts its resources."
+    fr: "Chimiste italien à Florence, membre du Club de Rome. Il défend Les Limites à la croissance contre ses critiques et nomme l'effet Sénèque, par lequel un système qui a grandi lentement tombe vite en ruine quand il épuise ses ressources."
   seeds:
     - seed: seneca-effect
       text:
-        en: "Decline is steeper than growth: a system that has drawn down its stocks loses them faster than it built them."
-        fr: "Le déclin est plus raide que la croissance : un système qui a puisé dans ses stocks les perd plus vite qu'il ne les a constitués."
+        en: "Decline is steeper than growth, because a system that has drawn down its stocks loses them faster than it built them."
+        fr: "Le déclin est plus raide que la croissance, car un système qui a puisé dans ses stocks les perd plus vite qu'il ne les a constitués."
       source: bardi-2017
   works:
     - {id: bardi-2011, year: 2011, title: The Limits to Growth Revisited}
@@ -32,8 +32,8 @@
   place: {country: {en: United States, fr: États-Unis}}
   wikidata: Q3134839
   lede:
-    en: "American archaeologist. The Collapse of Complex Societies explains the fall of Rome or the Maya by diminishing returns on complexity: each new layer of administration solves a problem at a higher cost, until simplification becomes the rational choice."
-    fr: "Archéologue américain. The Collapse of Complex Societies explique la chute de Rome ou des Mayas par les rendements décroissants de la complexité : chaque nouvelle couche d'administration résout un problème à un coût plus élevé, jusqu'à ce que la simplification devienne le choix rationnel."
+    en: "American archaeologist. The Collapse of Complex Societies explains the fall of Rome or the Maya by diminishing returns on complexity. Each new layer of administration solves a problem at a higher cost, until simplification becomes the rational choice."
+    fr: "Archéologue américain. The Collapse of Complex Societies explique la chute de Rome ou des Mayas par les rendements décroissants de la complexité. Chaque nouvelle couche d'administration résout un problème à un coût plus élevé, jusqu'à ce que la simplification devienne le choix rationnel."
   seeds:
     - seed: returns-on-complexity
       text:
@@ -52,13 +52,13 @@
   place: {city: {en: Boston, fr: Boston}, country: {en: United States, fr: États-Unis}, lat: 42.36, lon: -71.06}
   wikidata: Q205772
   lede:
-    en: "American geographer and physiologist. Collapse compares Easter Island, the Norse of Greenland and others, and argues that societies choose to fail or succeed: environmental damage, climate, neighbours, trade and above all their responses decide."
-    fr: "Géographe et physiologiste américain. Effondrement compare l'île de Pâques, les Scandinaves du Groenland et d'autres, et soutient que les sociétés choisissent d'échouer ou de réussir : dégâts environnementaux, climat, voisins, échanges et surtout leurs réponses en décident."
+    en: "American geographer and physiologist. Collapse compares Easter Island, the Norse of Greenland and others, and argues that societies choose to fail or succeed. Environmental damage, climate, neighbours and trade all count, and the way a society responds counts most."
+    fr: "Géographe et physiologiste américain. Effondrement compare l'île de Pâques, les Scandinaves du Groenland et d'autres, et soutient que les sociétés choisissent d'échouer ou de réussir. Dégâts environnementaux, climat, voisins et échanges comptent, et plus encore la façon dont chacune y répond."
   seeds:
     - seed: chosen-collapse
       text:
-        en: "Collapse is not fate: the decisive factor is how a society responds to the damage it does to its own environment."
-        fr: "L'effondrement n'est pas une fatalité : le facteur décisif est la façon dont une société répond aux dégâts qu'elle fait à son propre milieu."
+        en: "What decides whether a society collapses is how it responds to the damage it does to its own environment."
+        fr: "Ce qui décide de l'effondrement d'une société, c'est la façon dont elle répond aux dégâts qu'elle fait à son propre milieu."
       source: diamond-2005
   works:
     - {id: diamond-2005, year: 2005, title: "Collapse: How Societies Choose to Fail or Succeed"}
@@ -73,8 +73,8 @@
   place: {country: {en: United States, fr: États-Unis}}
   wikidata: Q1342829
   lede:
-    en: "American writer at the Post Carbon Institute. The Party's Over popularised peak oil: industrial civilisation was built on cheap fossil energy, and its decline forces a choice between competition for what remains and a planned power-down."
-    fr: "Essayiste américain du Post Carbon Institute. The Party's Over popularise le pic pétrolier : la civilisation industrielle s'est bâtie sur une énergie fossile bon marché, et son déclin oblige à choisir entre la lutte pour ce qui reste et une descente énergétique planifiée."
+    en: "American writer at the Post Carbon Institute. The Party's Over popularised peak oil. Industrial civilisation was built on cheap fossil energy, and as that energy declines it has to choose between competition for what remains and a planned power-down."
+    fr: "Essayiste américain du Post Carbon Institute. The Party's Over popularise le pic pétrolier. La civilisation industrielle s'est bâtie sur une énergie fossile bon marché, dont le déclin l'oblige à choisir entre la lutte pour ce qui reste et une descente énergétique planifiée."
   seeds:
     - seed: peak-oil
       text:
@@ -117,8 +117,8 @@
   seeds:
     - seed: deep-adaptation
       text:
-        en: "Prepare for likely collapse: keep what must be kept, let go of what cannot be, and restore what was lost."
-        fr: "Se préparer à un effondrement probable : garder ce qui doit l'être, renoncer à ce qui ne peut l'être, restaurer ce qui a été perdu."
+        en: "With collapse likely, keep what must be kept, let go of what cannot be, and restore what was lost."
+        fr: "L'effondrement étant probable, garder ce qui doit l'être, renoncer à ce qui ne peut l'être, restaurer ce qui a été perdu."
       source: bendell-2018
   works:
     - {id: bendell-2018, year: 2018, title: "Deep Adaptation: A Map for Navigating Climate Tragedy", kind: article}

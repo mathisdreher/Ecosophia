@@ -21,13 +21,13 @@
       source: latour-1999
     - seed: gaia
       text:
-        en: "Not a goddess nor a system: the name for an Earth that reacts to what we do to it."
-        fr: "Ni une déesse ni un système : le nom d'une Terre qui réagit à ce que nous lui faisons."
+        en: "The name for an Earth that reacts to what we do to it, without being a goddess or a system."
+        fr: "Le nom d'une Terre qui réagit à ce que nous lui faisons, sans être pour autant une déesse ni un système."
       source: latour-2015
     - seed: terrestrial
       text:
-        en: "Politics no longer runs from local to global but toward or away from the ground we depend on."
-        fr: "La politique ne va plus du local au global, mais vers le sol dont nous dépendons, ou loin de lui."
+        en: "Politics used to run from local to global; it now runs toward or away from the ground we depend on."
+        fr: "La politique allait du local au global ; elle va désormais vers le sol dont nous dépendons, ou s'en éloigne."
       source: latour-2017
   works:
     - {id: latour-1991, year: 1991, title: Nous n'avons jamais été modernes}
@@ -51,13 +51,13 @@
   place: {city: {en: Brussels, fr: Bruxelles}, country: {en: Belgium, fr: Belgique}, lat: 50.85, lon: 4.35}
   wikidata: Q444852
   lede:
-    en: "Belgian philosopher of science at the Université libre de Bruxelles, trained as a chemist and first known for her work with Ilya Prigogine. She names Gaia the one who intrudes: a touchy assemblage of forces, indifferent to our reasons, with which we must learn to compose."
-    fr: "Philosophe des sciences belge à l'Université libre de Bruxelles, chimiste de formation et d'abord connue pour ses travaux avec Ilya Prigogine. Elle nomme Gaïa celle qui fait intrusion : un agencement chatouilleux de forces, indifférent à nos raisons, avec lequel il faut apprendre à composer."
+    en: "Belgian philosopher of science at the Université libre de Bruxelles, trained as a chemist and first known for her work with Ilya Prigogine. For her, Gaia is the one who intrudes, a touchy assemblage of forces, indifferent to our reasons, with which we must learn to come to terms."
+    fr: "Philosophe des sciences belge à l'Université libre de Bruxelles, chimiste de formation et d'abord connue pour ses travaux avec Ilya Prigogine. Gaïa est chez elle celle qui fait intrusion, un agencement chatouilleux de forces, indifférent à nos raisons, avec lequel il faut apprendre à composer."
   seeds:
     - seed: intrusion-of-gaia
       text:
-        en: "Gaia does not ask to be saved or loved: she intrudes, and no one will make her go away."
-        fr: "Gaïa ne demande ni à être sauvée ni à être aimée : elle fait intrusion, et nul ne la fera partir."
+        en: "Gaia intrudes. She does not ask to be saved or loved, and no one will make her go away."
+        fr: "Gaïa fait intrusion. Elle ne demande ni à être sauvée ni à être aimée, et nul ne la fera partir."
       source: stengers-2009
     - seed: cosmopolitics
       text:
@@ -86,17 +86,17 @@
   wikidata: Q253407
   lede:
     en: "American biologist and historian of science, emerita at the University of California, Santa Cruz. From the cyborg to companion species she has taken apart the borders between organism, machine and animal, and she proposes to make kin across species on a damaged planet."
-    fr: "Biologiste et historienne des sciences américaine, professeure émérite à l'université de Californie à Santa Cruz. Du cyborg aux espèces compagnes, elle défait les frontières entre organisme, machine et animal, et propose de faire des parents entre espèces sur une planète abîmée."
+    fr: "Biologiste et historienne des sciences américaine, professeure émérite à l'université de Californie à Santa Cruz. Du cyborg aux espèces compagnes, elle défait les frontières entre organisme, machine et animal, et propose de nouer des parentés entre espèces sur une planète abîmée."
   seeds:
     - seed: situated-knowledges
       text:
-        en: "Objectivity is a view from somewhere: it gains by saying where it stands."
-        fr: "L'objectivité est une vue de quelque part : elle gagne à dire d'où elle regarde."
+        en: "Objectivity is a view from somewhere and gains by saying where it stands."
+        fr: "L'objectivité est une vue de quelque part et gagne à dire d'où elle regarde."
       source: haraway-1988
     - seed: companion-species
       text:
-        en: "Humans and dogs made each other: no species becomes itself alone."
-        fr: "Humains et chiens se sont faits mutuellement : aucune espèce ne devient elle-même toute seule."
+        en: "Humans and dogs made each other. No species becomes itself alone."
+        fr: "Humains et chiens se sont faits mutuellement, car aucune espèce ne devient elle-même toute seule."
       source: haraway-2003
     - seed: chthulucene
       text:
@@ -133,12 +133,12 @@
     - seed: friction
       text:
         en: "Global projects advance only by gripping local ground, and the grip changes them."
-        fr: "Les projets globaux n'avancent qu'en accrochant un terrain local, et cette accroche les transforme."
+        fr: "Les projets globaux n'avancent qu'en s'accrochant à un terrain local, et cette prise les transforme."
       source: tsing-2005
     - seed: salvage-accumulation
       text:
-        en: "Capital collects value made outside its control: foraged mushrooms become inventory."
-        fr: "Le capital récupère une valeur produite hors de son contrôle : des champignons cueillis deviennent un stock."
+        en: "Capital collects value made outside its control, as when foraged mushrooms become inventory."
+        fr: "Le capital récupère une valeur produite hors de son contrôle, comme lorsque des champignons cueillis deviennent un stock."
       source: tsing-2015
     - seed: plantationocene
       text:
@@ -160,8 +160,8 @@
   place: {city: {en: "Letchworth, England", fr: "Letchworth (Angleterre)"}, country: {en: United Kingdom, fr: Royaume-Uni}, lat: 51.98, lon: -0.23}
   wikidata: Q210898
   lede:
-    en: "English chemist and inventor of the electron capture detector, which made it possible to trace pesticides and CFCs in the air. With the biologist Lynn Margulis he proposed the Gaia hypothesis: life regulates the conditions that keep the Earth habitable. From 2004 he defended nuclear power as the fastest answer to global warming."
-    fr: "Chimiste anglais et inventeur du détecteur à capture d'électrons, qui a permis de tracer les pesticides et les CFC dans l'air. Avec la biologiste Lynn Margulis, il propose l'hypothèse Gaïa : la vie régule les conditions qui maintiennent la Terre habitable. À partir de 2004, il défend le nucléaire comme la réponse la plus rapide au réchauffement."
+    en: "English chemist and inventor of the electron capture detector, which made it possible to trace pesticides and CFCs in the air. With the biologist Lynn Margulis he proposed the Gaia hypothesis, that life regulates the conditions that keep the Earth habitable. From 2004 he defended nuclear power as the fastest answer to global warming."
+    fr: "Chimiste anglais et inventeur du détecteur à capture d'électrons, qui a permis de suivre la trace des pesticides et des CFC dans l'air. Avec la biologiste Lynn Margulis, il propose l'hypothèse Gaïa, selon laquelle la vie régule les conditions qui maintiennent la Terre habitable. À partir de 2004, il défend le nucléaire comme la réponse la plus rapide au réchauffement."
   seeds:
     - seed: gaia
       text:
@@ -170,8 +170,8 @@
       source: lovelock-1979
     - seed: sustainable-retreat
       text:
-        en: "It is too late for sustainable development: plan a retreat, with nuclear energy to power it."
-        fr: "Il est trop tard pour le développement durable : il faut organiser une retraite, alimentée par l'énergie nucléaire."
+        en: "Since it is too late for sustainable development, plan a retreat, with nuclear energy to power it."
+        fr: "Puisqu'il est trop tard pour le développement durable, il faut organiser une retraite, alimentée par l'énergie nucléaire."
       source: lovelock-2006
   works:
     - {id: lovelock-1979, year: 1979, title: "Gaia: A New Look at Life on Earth"}
@@ -192,8 +192,8 @@
   seeds:
     - seed: end-of-nature
       text:
-        en: "Once humans change the climate, no place on Earth is untouched: nature as a world apart from us has ended."
-        fr: "Dès lors que les humains changent le climat, aucun lieu sur Terre n'est intact : la nature comme monde à part a pris fin."
+        en: "Once humans change the climate, no place on Earth is untouched. Nature as a world apart from us has ended."
+        fr: "Dès lors que les humains changent le climat, aucun lieu sur Terre n'est intact, et la nature comme monde à part a pris fin."
       source: mckibben-1989
   works:
     - {id: mckibben-1989, year: 1989, title: The End of Nature}
@@ -213,8 +213,8 @@
   seeds:
     - seed: no-transition
       text:
-        en: "There has never been an energy transition: coal, oil and wood have grown together, each feeding the others."
-        fr: "Il n'y a jamais eu de transition énergétique : charbon, pétrole et bois ont crû ensemble, chacun alimentant les autres."
+        en: "There has never been an energy transition. Coal, oil and wood have grown together, each feeding the others."
+        fr: "Il n'y a jamais eu de transition énergétique. Charbon, pétrole et bois ont crû ensemble, chacun alimentant les autres."
       source: fressoz-2024
   works:
     - id: fressoz-2013
@@ -265,8 +265,8 @@
   seeds:
     - seed: collapsology
       text:
-        en: "The collapse of industrial civilisation is a possibility to be studied, not a fantasy to dismiss."
-        fr: "L'effondrement de la civilisation industrielle est une possibilité à étudier, non un fantasme à écarter."
+        en: "The collapse of industrial civilisation is a serious possibility and should be studied as one."
+        fr: "L'effondrement de la civilisation industrielle est une possibilité sérieuse, qu'il faut étudier comme telle."
       source: servigne-2015
   works:
     - id: servigne-2015
@@ -284,8 +284,8 @@
   place: {country: {en: France, fr: France}}
   wikidata: Q93725925
   lede:
-    en: "French philosopher at Sciences Po, trained with Philippe Descola. Abondance et liberté rereads modern political thought from the ground up: the freedoms of the moderns were built on the abundance of land, colonies and coal."
-    fr: "Philosophe français à Sciences Po, formé auprès de Philippe Descola. Abondance et liberté relit la pensée politique moderne depuis le sol : les libertés des modernes se sont construites sur l'abondance des terres, des colonies et du charbon."
+    en: "French philosopher at Sciences Po, trained with Philippe Descola. Abondance et liberté rereads modern political thought from the ground up, through the abundance of land, colonies and coal on which the freedoms of the moderns were built."
+    fr: "Philosophe français à Sciences Po, formé auprès de Philippe Descola. Abondance et liberté relit la pensée politique moderne depuis le sol, à partir de l'abondance des terres, des colonies et du charbon sur laquelle se sont construites les libertés des modernes."
   seeds:
     - seed: abundance-and-freedom
       text:
@@ -311,8 +311,8 @@
   seeds:
     - seed: brutalism
       text:
-        en: "Extraction now runs through bodies and the Earth alike: the same force breaks rock and breaks people."
-        fr: "L'extraction traverse désormais les corps comme la Terre : la même force casse la roche et casse les personnes."
+        en: "The same force of extraction now runs through bodies and the Earth, breaking rock and breaking people."
+        fr: "Une même force d'extraction traverse désormais les corps et la Terre, et casse la roche comme les personnes."
       source: mbembe-2020
   works:
     - {id: mbembe-2013, year: 2013, title: Critique de la raison nègre}

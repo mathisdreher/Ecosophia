@@ -6,24 +6,24 @@
   name: {en: Technocritique, fr: Technocritique}
   full: {en: Technocritique and eco-anarchism, fr: Technocritique et éco-anarchisme}
   summary:
-    en: "The oldest quarrel of the field: is the problem what we produce, or the tools that produce it? From Mumford's megamachine to Illich's convivial tools, these authors hold that past a certain scale technique stops serving its users and starts commanding them."
-    fr: "La plus ancienne querelle du champ : le problème tient-il à ce que l'on produit, ou aux outils qui le produisent ? De la mégamachine de Mumford aux outils conviviaux d'Illich, ces auteurs soutiennent qu'au-delà d'une certaine échelle la technique cesse de servir ses usagers et se met à les commander."
+    en: "The oldest quarrel of the field is whether the problem lies in what we produce or in the tools that produce it. From Mumford's megamachine to Illich's convivial tools, these authors hold that past a certain scale technique stops serving its users and starts commanding them."
+    fr: "La plus ancienne querelle du champ est de savoir si le problème vient de ce que l'on produit ou des outils qui le produisent. De la mégamachine de Mumford aux outils conviviaux d'Illich, ces auteurs soutiennent qu'au-delà d'une certaine échelle la technique cesse de servir ses usagers et se met à les commander."
 
 - id: degrowth
   token: branch-degrowth
   name: {en: Degrowth, fr: Décroissance}
   full: {en: Degrowth and bioeconomics, fr: Décroissance et bioéconomie}
   summary:
-    en: "Growth meets physical limits, and the wish for growth meets limits of meaning. Georgescu-Roegen supplies the thermodynamics, Latouche the slogan, Kallis and Hickel the research programme and its accounts between North and South."
-    fr: "La croissance bute sur des limites physiques, et le désir de croissance sur des limites de sens. Georgescu-Roegen apporte la thermodynamique, Latouche le mot d'ordre, Kallis et Hickel le programme de recherche et ses comptes entre Nord et Sud."
+    en: "Growth runs into physical limits, and wanting ever more of it stops making sense. Georgescu-Roegen supplies the thermodynamics and Latouche the slogan. Kallis and Hickel make it a research programme and draw up its accounts between North and South."
+    fr: "La croissance bute sur des limites physiques, et en vouloir toujours plus finit par perdre son sens. Georgescu-Roegen apporte la thermodynamique et Latouche le mot d'ordre. Kallis et Hickel en tirent un programme de recherche et dressent les comptes entre Nord et Sud."
 
 - id: social-ecology
   token: branch-social-ecology
   name: {en: Social ecology, fr: Écologie sociale}
   full: {en: Social ecology and libertarian municipalism, fr: Écologie sociale et municipalisme libertaire}
   summary:
-    en: "Ecological problems are social problems: the domination of nature follows from the domination of human by human. Bookchin's answer is political, the face-to-face democracy of the municipality, federated from below."
-    fr: "Les problèmes écologiques sont des problèmes sociaux : la domination de la nature découle de la domination de l'humain par l'humain. La réponse de Bookchin est politique, la démocratie directe de la commune, fédérée par le bas."
+    en: "Ecological problems are social problems, because the domination of nature follows from the domination of human by human. Bookchin's answer is political, the face-to-face democracy of municipalities federated from below."
+    fr: "Les problèmes écologiques sont des problèmes sociaux, car la domination de la nature découle de la domination de l'humain par l'humain. Bookchin y répond par la politique, avec la démocratie directe de communes fédérées par le bas."
 
 - id: ecosocialism
   token: branch-ecosocialism
@@ -46,16 +46,16 @@
   name: {en: Ecosophy, fr: Écosophie}
   full: {en: Ecosophy proper, fr: Écosophie proprement dite}
   summary:
-    en: "The project's own branch. Næss calls ecosophy a personal wisdom of ecological harmony; Guattari, without building on him, gives the word to the joint care of the environment, of social relations and of subjectivity; Morizot extends it to a diplomacy among living beings."
-    fr: "La branche propre du projet. Næss appelle écosophie une sagesse personnelle de l'harmonie écologique ; Guattari, sans s'appuyer sur lui, donne le mot au soin conjoint de l'environnement, des rapports sociaux et de la subjectivité ; Morizot le prolonge en une diplomatie entre vivants."
+    en: "The project's own branch. Næss calls ecosophy a personal wisdom of ecological harmony. Guattari, without building on him, uses the word for the joint care of the environment, of social relations and of subjectivity, and Morizot extends it to a diplomacy among living beings."
+    fr: "La branche du projet lui-même. Næss appelle écosophie une sagesse personnelle de l'harmonie écologique. Guattari, sans s'appuyer sur lui, désigne par ce mot le soin conjoint de l'environnement, des rapports sociaux et de la subjectivité, et Morizot le prolonge en une diplomatie entre vivants."
 
 - id: anthropocene
   token: branch-anthropocene
   name: {en: Anthropocene, fr: Anthropocène}
   full: {en: "Anthropocene, Gaia and new materialisms", fr: "Anthropocène, Gaïa et nouveaux matérialismes"}
   summary:
-    en: "What becomes of politics when the Earth answers back? From Lovelock's Gaia to Latour, Stengers, Haraway and Tsing, these authors drop the divide between nature and society and describe a planet made by the entanglement of humans and other beings."
-    fr: "Que devient la politique quand la Terre répond ? De la Gaïa de Lovelock à Latour, Stengers, Haraway et Tsing, ces auteurs abandonnent le partage entre nature et société et décrivent une planète faite de l'enchevêtrement des humains et des autres êtres."
+    en: "From Lovelock's Gaia to Latour, Stengers, Haraway and Tsing, these authors drop the divide between nature and society. They describe a planet made by the entanglement of humans and other beings, and ask what becomes of politics when the Earth answers back."
+    fr: "De la Gaïa de Lovelock à Latour, Stengers, Haraway et Tsing, ces auteurs abandonnent le partage entre nature et société. Ils décrivent une planète faite de l'enchevêtrement des humains et des autres êtres, et se demandent ce que devient la politique quand la Terre répond."
 
 - id: political-ecology
   token: branch-political-ecology
@@ -86,32 +86,32 @@
   name: {en: Queer ecology, fr: Écologie queer}
   full: {en: Queer ecology, fr: Écologie queer}
   summary:
-    en: "What counts as natural, and who decides? Queer ecology shows how ideas of nature have policed sexuality, and proposes ecologies that do without the norms of purity, family and reproduction."
-    fr: "Qu'est-ce qui passe pour naturel, et qui en décide ? L'écologie queer montre comment les idées de nature ont servi à policer la sexualité, et propose des écologies qui se passent des normes de pureté, de famille et de reproduction."
+    en: "Queer ecology asks what counts as natural, and who decides. It shows how ideas of nature have policed sexuality, and proposes ecologies that do without the norms of purity, family and reproduction."
+    fr: "L'écologie queer demande ce qui passe pour naturel, et qui en décide. Elle montre comment les idées de nature ont servi à faire la police de la sexualité, et propose des écologies qui se passent des normes de pureté, de famille et de reproduction."
 
 - id: democracy
   token: branch-democracy
   name: {en: Green democracy, fr: Démocratie verte}
   full: {en: Ecological democracy and green populism, fr: Démocratie écologique et populisme vert}
   summary:
-    en: "Who decides, and how is a majority built? Deliberative theorists ask which institutions can listen to ecosystems and to the future; Laclau and Mouffe answer that ecology must become a democratic conflict between adversaries, able to build a people rather than a consensus of experts."
-    fr: "Qui décide, et comment se construit une majorité ? Les théoriciens délibératifs cherchent quelles institutions peuvent écouter les écosystèmes et l'avenir ; Laclau et Mouffe répondent que l'écologie doit devenir un conflit démocratique entre adversaires, capable de construire un peuple plutôt qu'un consensus d'experts."
+    en: "Deliberative theorists ask who should decide, and which institutions can listen to ecosystems and to the future. Laclau and Mouffe answer with another question, how a majority is built. For them ecology must become a democratic conflict between adversaries, able to build a people rather than a consensus of experts."
+    fr: "Les théoriciens de la délibération cherchent qui doit décider, et quelles institutions peuvent écouter les écosystèmes et l'avenir. Laclau et Mouffe répondent par une autre question, celle de la majorité à construire. Pour eux, l'écologie doit devenir un conflit démocratique entre adversaires, capable de construire un peuple plutôt qu'un consensus d'experts."
 
 - id: collapse
   token: branch-collapse
   name: {en: Collapse, fr: Effondrement}
   full: {en: Collapse studies, peak oil and transition, fr: Collapsologie, pic pétrolier et transition}
   summary:
-    en: "From Hubbert's curve and The Limits to Growth: cheap energy is ending, complex societies fall faster than they rise, and the choice is between preparing, adapting and rebuilding locally, or suffering the descent. Critics call it fatalism; its authors call it lucidity."
-    fr: "Depuis la courbe de Hubbert et Les Limites à la croissance : l'énergie bon marché s'achève, les sociétés complexes tombent plus vite qu'elles ne s'élèvent, et le choix est entre se préparer, s'adapter et reconstruire localement, ou subir la descente. Ses critiques y voient du fatalisme ; ses auteurs, de la lucidité."
+    en: "This branch starts from Hubbert's curve and The Limits to Growth. It holds that cheap energy is ending and that complex societies fall faster than they rise. What is left is to prepare, adapt and rebuild locally, or to suffer the descent. Its critics see fatalism in this, its authors lucidity."
+    fr: "Cette branche part de la courbe de Hubbert et du rapport Les Limites à la croissance. Selon elle, l'énergie bon marché touche à sa fin et les sociétés complexes tombent plus vite qu'elles ne s'élèvent. Reste à se préparer, s'adapter et reconstruire localement, ou à subir la descente. Ses critiques y voient du fatalisme, ses auteurs de la lucidité."
 
 - id: animal
   token: branch-animal
   name: {en: Animal ethics, fr: Éthique animale}
   full: {en: Animal ethics and antispeciesism, fr: Éthique animale et antispécisme}
   summary:
-    en: "Can they suffer? From Bentham's question to Singer's speciesism and Regan's rights, then to Zoopolis and the French animal cause: animals as beings owed justice. Ecocentrists object that ethics must care for species and ecosystems, not only for individuals: the quarrel runs through the field."
-    fr: "Peuvent-ils souffrir ? De la question de Bentham au spécisme de Singer et aux droits de Regan, puis à Zoopolis et à la cause animale française : les animaux comme êtres à qui l'on doit justice. Les écocentristes objectent que l'éthique doit prendre soin des espèces et des écosystèmes, pas seulement des individus : la querelle traverse le champ."
+    en: "Can they suffer? From Bentham's question to Singer's speciesism and Regan's rights, then to Zoopolis and the French animal cause, these authors treat animals as beings owed justice. Ecocentrists object that ethics must also care for species and ecosystems, and the quarrel runs through the whole field."
+    fr: "Peuvent-ils souffrir ? De la question de Bentham au spécisme de Singer et aux droits de Regan, puis à Zoopolis et à la cause animale française, ces auteurs tiennent les animaux pour des êtres à qui l'on doit justice. Les écocentristes objectent que l'éthique doit aussi prendre soin des espèces et des écosystèmes, et la querelle traverse tout le champ."
 
 - id: counterpoint
   token: branch-counterpoint
@@ -119,8 +119,8 @@
   name: {en: Ecomodernists, fr: Écomodernistes}
   full: {en: "Counterpoints: ecomodernism and green growth", fr: "Contrepoints : écomodernisme et croissance verte"}
   summary:
-    en: "Not a branch of the field but its opponents from within environmentalism: ecomodernists hold that technology, cities and nuclear power can decouple prosperity from its footprint. They are grafted onto the tree because the field defines itself against them."
-    fr: "Non pas une branche du champ, mais ses contradicteurs venus de l'environnementalisme : les écomodernistes soutiennent que la technique, les villes et le nucléaire peuvent découpler la prospérité de son empreinte. Ils sont greffés sur l'arbre parce que le champ se définit contre eux."
+    en: "Ecomodernists come from within environmentalism, but they are the field's opponents. They hold that technology, cities and nuclear power can decouple prosperity from its footprint. They are grafted onto the tree because the field defines itself against them."
+    fr: "Les écomodernistes viennent de l'environnementalisme, mais ils contredisent le champ. Ils soutiennent que la technique, les villes et le nucléaire peuvent découpler la prospérité de son empreinte. On les a greffés sur l'arbre parce que le champ se définit contre eux."
 
 - id: market
   token: branch-market
@@ -128,8 +128,8 @@
   name: {en: Market liberals, fr: Libéraux}
   full: {en: "Counterpoints: market environmentalism and liberal critics", fr: "Contrepoints : environnementalisme de marché et critiques libéraux"}
   summary:
-    en: "Price nature rather than limit growth. From Pigou's tax and Coase's property rights to Nordhaus's carbon price, economists answer pollution with markets; Simon and Lomborg dispute the diagnosis of scarcity, and Ferry and Bruckner defend humanism and progress against political ecology itself."
-    fr: "Donner un prix à la nature plutôt que limiter la croissance. De la taxe de Pigou et des droits de propriété de Coase au prix du carbone de Nordhaus, des économistes répondent à la pollution par le marché ; Simon et Lomborg contestent le diagnostic de la rareté, et Ferry et Bruckner défendent l'humanisme et le progrès contre l'écologie politique elle-même."
+    en: "From Pigou's tax and Coase's property rights to Nordhaus's carbon price, economists answer pollution with markets, and would rather price nature than limit growth. Simon and Lomborg dispute the diagnosis of scarcity, and Ferry and Bruckner defend humanism and progress against political ecology itself."
+    fr: "De la taxe de Pigou et des droits de propriété de Coase au prix du carbone de Nordhaus, des économistes répondent à la pollution par le marché, et préfèrent donner un prix à la nature que limiter la croissance. Simon et Lomborg contestent le diagnostic de la rareté, et Ferry et Bruckner défendent l'humanisme et le progrès contre l'écologie politique elle-même."
 
 - id: conservative
   token: branch-conservative
@@ -138,4 +138,4 @@
   full: {en: "Counterpoints: conservative, traditionalist and religious ecology", fr: "Contrepoints : écologie conservatrice, traditionaliste et religieuse"}
   summary:
     en: "Conserve, as in conservative. Scruton grounds ecology in the love of home, Goldsmith in traditional societies, Laudato si' in creation, and the Nouvelle Droite of de Benoist in rooted peoples. They share the field's critique of the market and of technique, and reject its project of emancipation."
-    fr: "Conserver, comme dans conservateur. Scruton fonde l'écologie sur l'amour du chez-soi, Goldsmith sur les sociétés traditionnelles, Laudato si' sur la création, et la Nouvelle Droite de de Benoist sur les peuples enracinés. Ils partagent la critique du marché et de la technique que porte le champ, et rejettent son projet d'émancipation."
+    fr: "Conserver, comme dans conservateur. Scruton fonde l'écologie sur l'amour du chez-soi, Goldsmith sur les sociétés traditionnelles, Laudato si' sur la création, de Benoist et la Nouvelle Droite sur les peuples enracinés. Ils partagent avec le champ la critique du marché et de la technique, et rejettent son projet d'émancipation."

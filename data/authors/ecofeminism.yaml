@@ -11,8 +11,8 @@
   place: {city: {en: Paris, fr: Paris}, country: {en: France, fr: France}, lat: 48.857, lon: 2.352}
   wikidata: Q295009
   lede:
-    en: "French writer and activist, co-founder of the Mouvement de libération des femmes and of the Front homosexuel d'action révolutionnaire. Le Féminisme ou la mort coins the word écoféminisme: one patriarchal power has taken hold of women's fertility and of the fertility of the earth."
-    fr: "Écrivaine et militante française, cofondatrice du Mouvement de libération des femmes et du Front homosexuel d'action révolutionnaire. Le Féminisme ou la mort forge le mot écoféminisme : un même pouvoir patriarcal s'est emparé de la fécondité des femmes et de la fertilité de la terre."
+    en: "French writer and activist, co-founder of the Mouvement de libération des femmes and of the Front homosexuel d'action révolutionnaire. Le Féminisme ou la mort coins the word écoféminisme and describes one patriarchal power that has taken hold of women's fertility and of the fertility of the earth."
+    fr: "Écrivaine et militante française, cofondatrice du Mouvement de libération des femmes et du Front homosexuel d'action révolutionnaire. Le Féminisme ou la mort forge le mot écoféminisme et décrit un même pouvoir patriarcal, qui s'est emparé de la fécondité des femmes et de la fertilité de la terre."
   life:
     - text:
         en: "Born in Paris on 12 March 1920, she grew up in Toulouse. At thirteen she won a writing competition for young authors, and in 1947 her novel Comme un vol de gerfauts won a readers' prize. She went on to publish more than a hundred books: novels, biographies, poems, science fiction and essays."
@@ -75,8 +75,8 @@
   seeds:
     - seed: dualism
       text:
-        en: "A pair in which one side is defined as the lack of the other: reason and nature, mind and body."
-        fr: "Un couple dont un terme se définit comme le manque de l'autre : raison et nature, esprit et corps."
+        en: "A pair in which one side is defined as the lack of the other, as with reason and nature or mind and body."
+        fr: "Un couple dont un terme se définit comme le manque de l'autre, tels raison et nature ou esprit et corps."
       source: plumwood-1993
     - seed: mastery
       text:
@@ -113,8 +113,8 @@
       source: shiva-1988
     - seed: monocultures-of-the-mind
       text:
-        en: "Uniform fields begin as uniform knowledge: one science displaces many local ones."
-        fr: "Les champs uniformes commencent par un savoir uniforme : une science évince de nombreux savoirs locaux."
+        en: "Uniform fields begin with uniform knowledge, when one science displaces many local ones."
+        fr: "Les champs uniformes commencent par un savoir uniforme, quand une science évince de nombreux savoirs locaux."
       source: shiva-1993
     - seed: biopiracy
       text:
@@ -145,8 +145,8 @@
       source: merchant-1980
     - seed: partnership-ethic
       text:
-        en: "Neither domination nor submission: humans and nature as partners with needs on both sides."
-        fr: "Ni domination ni soumission : humains et nature comme partenaires, avec des besoins de part et d'autre."
+        en: "Humans and nature as partners, with needs on both sides, where neither dominates nor submits."
+        fr: "Humains et nature en partenaires, avec des besoins de part et d'autre, sans domination ni soumission."
       source: merchant-1996
   works:
     - {id: merchant-1980, year: 1980, title: "The Death of Nature: Women, Ecology and the Scientific Revolution"}
@@ -174,8 +174,8 @@
       source: mies-1986
     - seed: subsistence-perspective
       text:
-        en: "Organise the economy around the production of life, not the production of commodities."
-        fr: "Organiser l'économie autour de la production de la vie, non de la production de marchandises."
+        en: "Organise the economy around producing life rather than commodities."
+        fr: "Organiser l'économie autour de la production de la vie plutôt que des marchandises."
       source: mies-1999
   works:
     - {id: mies-1986, year: 1986, title: "Patriarchy and Accumulation on a World Scale: Women in the International Division of Labour"}
@@ -206,8 +206,8 @@
   seeds:
     - seed: trees-and-democracy
       text:
-        en: "Planting a tree is a political act: forests, water, women's livelihoods and democracy fail or hold together."
-        fr: "Planter un arbre est un acte politique : forêts, eau, subsistance des femmes et démocratie tiennent ou tombent ensemble."
+        en: "Planting a tree is a political act, since forests, water, women's livelihoods and democracy stand or fall together."
+        fr: "Planter un arbre est un acte politique, car forêts, eau, subsistance des femmes et démocratie tiennent ou tombent ensemble."
       source: maathai-2003
   works:
     - {id: maathai-2003, year: 2003, title: "The Green Belt Movement: Sharing the Approach and the Experience"}
@@ -228,8 +228,8 @@
   seeds:
     - seed: forces-of-reproduction
       text:
-        en: "Not the forces of production but the labour that reproduces life is the ground of an ecological politics."
-        fr: "Ce ne sont pas les forces productives mais le travail qui reproduit la vie qui fonde une politique écologique."
+        en: "Ecological politics rests on the labour that reproduces life, rather than on the forces of production."
+        fr: "Une politique écologique se fonde sur le travail qui reproduit la vie, plutôt que sur les forces productives."
       source: barca-2020
   works:
     - {id: barca-2020, year: 2020, title: "Forces of Reproduction: Notes for a Counter-Hegemonic Anthropocene"}
@@ -245,13 +245,13 @@
   place: {city: {en: Parma, fr: Parme}, country: {en: Italy, fr: Italie}, lat: 44.80, lon: 10.33}
   wikidata: Q597248
   lede:
-    en: "Italian-American philosopher and activist of the Wages for Housework campaign. Caliban and the Witch reads the witch hunts and the enclosures as one process: capitalism began by taking control of the land and of women's bodies."
-    fr: "Philosophe et militante italo-américaine de la campagne pour un salaire au travail ménager. Caliban et la sorcière lit les chasses aux sorcières et les enclosures comme un même processus : le capitalisme commence par s'emparer de la terre et du corps des femmes."
+    en: "Italian-American philosopher and activist of the Wages for Housework campaign. Caliban and the Witch treats the witch hunts and the enclosures as one process, through which early capitalism took control of the land and of women's bodies."
+    fr: "Philosophe et militante italo-américaine de la campagne pour un salaire au travail ménager. Caliban et la sorcière voit dans les chasses aux sorcières et les enclosures un même processus, par lequel le capitalisme naissant s'empare de la terre et du corps des femmes."
   seeds:
     - seed: enclosure-of-bodies
       text:
         en: "Primitive accumulation enclosed the commons and the bodies of women together, to make both into resources."
-        fr: "L'accumulation primitive a enclos ensemble les communs et le corps des femmes, pour faire de l'un et l'autre des ressources."
+        fr: "L'accumulation primitive a enclos ensemble les communs et le corps des femmes, pour en faire des ressources."
       source: federici-2004
   works:
     - {id: federici-2004, year: 2004, title: "Caliban and the Witch: Women, the Body and Primitive Accumulation"}
@@ -291,8 +291,8 @@
   seeds:
     - seed: life-at-the-centre
       text:
-        en: "Put the sustaining of life at the centre of the economy, instead of the accumulation that depends on it unseen."
-        fr: "Placer le soutien de la vie au centre de l'économie, au lieu de l'accumulation qui en dépend sans la voir."
+        en: "The sustaining of life comes first in the economy, ahead of the accumulation that depends on it unseen."
+        fr: "Dans l'économie, le soutien de la vie passe avant l'accumulation, qui en dépend sans le voir."
       source: herrero-2021
   works:
     - {id: herrero-2021, year: 2021, title: Ausencias y extravíos}

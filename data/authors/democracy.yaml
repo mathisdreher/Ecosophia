@@ -11,8 +11,8 @@
   place: {city: {en: Buenos Aires, fr: Buenos Aires}, country: {en: Argentina, fr: Argentine}, lat: -34.60, lon: -58.38}
   wikidata: Q454802
   lede:
-    en: "Argentine political theorist at Essex. He wrote little on ecology, but his theory of hegemony and of populism, how scattered demands become a people against an adversary, is the frame in which Mouffe and the green left now think the ecological question."
-    fr: "Théoricien politique argentin, à Essex. Il a peu écrit sur l'écologie, mais sa théorie de l'hégémonie et du populisme, la façon dont des demandes éparses deviennent un peuple face à un adversaire, est le cadre dans lequel Mouffe et la gauche verte pensent aujourd'hui la question écologique."
+    en: "Argentine political theorist at Essex. He wrote little on ecology. But his theory of hegemony and of populism, which explains how scattered demands become a people against an adversary, is the frame in which Mouffe and the green left now put the ecological question."
+    fr: "Théoricien politique argentin, à Essex. Il a peu écrit sur l'écologie. Mais sa théorie de l'hégémonie et du populisme, qui explique comment des demandes éparses deviennent un peuple face à un adversaire, est le cadre dans lequel Mouffe et la gauche verte posent aujourd'hui la question écologique."
   seeds:
     - seed: chain-of-equivalence
       text:
@@ -36,8 +36,8 @@
   place: {city: {en: Charleroi, fr: Charleroi}, country: {en: Belgium, fr: Belgique}, lat: 50.41, lon: 4.44}
   wikidata: Q236173
   lede:
-    en: "Belgian political theorist, co-author with Laclau of Hegemony and Socialist Strategy. Democracy lives on conflict between adversaries, not on consensus; she calls for a green democratic revolution that wins people through affects and a shared project rather than through expertise and guilt."
-    fr: "Théoricienne politique belge, coautrice avec Laclau d'Hégémonie et stratégie socialiste. La démocratie vit du conflit entre adversaires, non du consensus ; elle appelle à une révolution démocratique verte qui gagne les gens par les affects et un projet partagé plutôt que par l'expertise et la culpabilité."
+    en: "Belgian political theorist, co-author with Laclau of Hegemony and Socialist Strategy. For her, democracy lives on conflict between adversaries. She calls for a green democratic revolution that wins people through affects and a shared project rather than through expertise and guilt."
+    fr: "Théoricienne politique belge, coautrice avec Laclau d'Hégémonie et stratégie socialiste. Pour elle, la démocratie vit du conflit entre adversaires. Elle appelle à une révolution démocratique verte qui gagne les gens par les affects et un projet partagé plutôt que par l'expertise et la culpabilité."
   seeds:
     - seed: agonism
       text:
@@ -46,8 +46,8 @@
       source: mouffe-2005
     - seed: green-democratic-revolution
       text:
-        en: "Ecology wins when it speaks to protection and security as a democratic project, not as a technical fix or a call to sacrifice."
-        fr: "L'écologie gagne quand elle parle de protection et de sécurité comme d'un projet démocratique, non comme d'une solution technique ou d'un appel au sacrifice."
+        en: "Ecology wins when it drops the technical fixes and the calls to sacrifice, and makes protection and security a democratic project."
+        fr: "L'écologie gagne quand elle laisse les solutions techniques et les appels au sacrifice, et fait de la protection et de la sécurité un projet démocratique."
       source: mouffe-2022
   works:
     - {id: mouffe-2005, year: 2005, title: On the Political}
@@ -62,7 +62,7 @@
   wikidata: Q6230210
   lede:
     en: "Political theorist working in Australia, a founder of deliberative democracy. From Rational Ecology onwards he asks which institutions can learn from ecosystems, and maps the competing discourses through which societies argue about the Earth."
-    fr: "Théoricien politique, en Australie, l'un des fondateurs de la démocratie délibérative. Depuis Rational Ecology, il cherche quelles institutions peuvent apprendre des écosystèmes, et cartographie les discours rivaux par lesquels les sociétés débattent de la Terre."
+    fr: "Théoricien politique établi en Australie, l'un des fondateurs de la démocratie délibérative. Depuis Rational Ecology, il cherche quelles institutions peuvent apprendre des écosystèmes, et cartographie les discours rivaux par lesquels les sociétés débattent de la Terre."
   seeds:
     - seed: ecological-rationality
       text:
@@ -87,8 +87,8 @@
   seeds:
     - seed: ecological-citizenship
       text:
-        en: "Citizenship is owed not only to fellow nationals but to everyone one's ecological footprint reaches."
-        fr: "La citoyenneté ne se doit pas seulement aux concitoyens, mais à tous ceux qu'atteint notre empreinte écologique."
+        en: "The duties of a citizen extend to everyone their ecological footprint reaches, fellow national or not."
+        fr: "Les devoirs du citoyen s'étendent à tous ceux qu'atteint son empreinte écologique, compatriotes ou non."
       source: dobson-2003
   works:
     - {id: dobson-1990, year: 1990, title: Green Political Thought}

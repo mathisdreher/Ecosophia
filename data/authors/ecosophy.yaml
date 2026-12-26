@@ -60,7 +60,7 @@
     - seed: self-realisation
       text:
         en: "The self widens to include other beings, so caring for them needs no moral command."
-        fr: "Le soi s'élargit jusqu'à inclure les autres êtres : en prendre soin ne requiert plus de commandement moral."
+        fr: "Le soi s'élargit jusqu'à inclure les autres êtres, et en prendre soin ne demande plus de commandement moral."
       source: naess-1987
   quote:
     text: "To the ecological field-worker, the equal right to live and blossom is an intuitively clear and obvious value axiom."
@@ -86,7 +86,7 @@
   wikidata: Q352465
   lede:
     en: "French psychoanalyst and philosopher, long at the La Borde clinic and co-author with Gilles Deleuze. The Three Ecologies calls ecosophy the joint work on three registers: the environment, social relations and human subjectivity."
-    fr: "Psychanalyste et philosophe français, longtemps à la clinique de La Borde et coauteur de Gilles Deleuze. Les Trois Écologies appelle écosophie le travail conjoint sur trois registres : l'environnement, les rapports sociaux et la subjectivité humaine."
+    fr: "Psychanalyste et philosophe français, longtemps à la clinique de La Borde, qui a aussi écrit avec Gilles Deleuze. Les Trois Écologies appelle écosophie le travail conjoint sur trois registres : l'environnement, les rapports sociaux et la subjectivité humaine."
   seeds:
     - seed: three-ecologies
       text:
@@ -122,8 +122,8 @@
   seeds:
     - seed: diplomacy
       text:
-        en: "Neither war nor sanctuary: negotiate cohabitation with the wolf by learning its language."
-        fr: "Ni guerre ni sanctuaire : négocier la cohabitation avec le loup en apprenant sa langue."
+        en: "Negotiate cohabitation with the wolf by learning its language, instead of choosing between war and sanctuary."
+        fr: "Négocier la cohabitation avec le loup en apprenant sa langue, au lieu de choisir entre la guerre et le sanctuaire."
       source: morizot-2016
     - seed: crisis-of-sensibility
       text:
@@ -150,13 +150,13 @@
   place: {city: {en: "Concórdia, Santa Catarina", fr: "Concórdia (Santa Catarina)"}, country: {en: Brazil, fr: Brésil}, lat: -27.23, lon: -52.03}
   wikidata: Q379752
   lede:
-    en: "Brazilian theologian, a founder of liberation theology, silenced by the Vatican in 1985 and later a former Franciscan. In the 1990s he joined the cry of the poor to the cry of the Earth, a theme that later shaped the Church's own teaching on ecology."
+    en: "Brazilian theologian, a founder of liberation theology, silenced by the Vatican in 1985, who later left the Franciscan order. In the 1990s he joined the cry of the poor to the cry of the Earth, a theme that went on to shape the Church's own teaching on ecology."
     fr: "Théologien brésilien, l'un des fondateurs de la théologie de la libération, réduit au silence par le Vatican en 1985 puis sorti de l'ordre franciscain. Dans les années 1990, il joint le cri des pauvres au cri de la Terre, un thème qui marquera ensuite l'enseignement de l'Église sur l'écologie."
   seeds:
     - seed: cry-of-the-earth
       text:
-        en: "The same logic that exploits the poor plunders the Earth: liberation must answer both cries together."
-        fr: "La même logique qui exploite les pauvres pille la Terre : la libération doit répondre ensemble aux deux cris."
+        en: "The same logic that exploits the poor plunders the Earth, so liberation must answer both cries together."
+        fr: "La même logique qui exploite les pauvres pille la Terre, et la libération doit répondre aux deux cris à la fois."
       source: boff-1995
   works:
     - {id: boff-1995, year: 1995, title: "Ecologia: grito da Terra, grito dos pobres"}

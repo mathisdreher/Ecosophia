@@ -66,7 +66,7 @@
   wikidata: Q4854071
   lede:
     en: "British-born philosopher at Rice University, Houston. Ecology without Nature argues that the idea of Nature, set apart and admired from a distance, stands in the way of ecological thought; later books describe things such as global warming as hyperobjects, too vast in time and space to be seen whole."
-    fr: "Philosophe d'origine britannique à l'université Rice, à Houston. Ecology without Nature soutient que l'idée de Nature, mise à part et admirée de loin, fait obstacle à la pensée écologique ; des livres ultérieurs décrivent des choses comme le réchauffement global comme des hyperobjets, trop vastes dans le temps et l'espace pour être vus en entier."
+    fr: "Philosophe d'origine britannique à l'université Rice, à Houston. Ecology without Nature soutient que l'idée de Nature, mise à part et admirée de loin, fait obstacle à la pensée écologique ; des livres ultérieurs rangent des choses telles que le réchauffement global parmi les hyperobjets, trop vastes dans le temps et l'espace pour être vus en entier."
   seeds:
     - seed: ecology-without-nature
       text:
@@ -75,13 +75,13 @@
       source: morton-2007
     - seed: hyperobjects
       text:
-        en: "Global warming is real and nowhere in particular: we are inside it."
-        fr: "Le réchauffement global est réel et n'est nulle part en particulier : nous sommes dedans."
+        en: "Global warming is real but nowhere in particular, and we are inside it."
+        fr: "Le réchauffement global est réel sans être nulle part en particulier, et nous sommes dedans."
       source: morton-2013
     - seed: queer-ecology
       text:
-        en: "Evolution shows no fixed boundaries between species or sexes: ecology is queer already."
-        fr: "L'évolution ne montre aucune frontière fixe entre les espèces ni entre les sexes : l'écologie est déjà queer."
+        en: "Evolution shows no fixed boundaries between species or sexes, which makes ecology queer already."
+        fr: "L'évolution ne montre aucune frontière fixe entre les espèces ni entre les sexes, si bien que l'écologie est déjà queer."
       source: morton-2010b
   works:
     - {id: morton-2007, year: 2007, title: "Ecology without Nature: Rethinking Environmental Aesthetics"}

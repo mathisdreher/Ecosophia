@@ -10,8 +10,8 @@
   place: {city: {en: Melbourne, fr: Melbourne}, country: {en: Australia, fr: Australie}, lat: -37.81, lon: 144.96}
   wikidata: Q211539
   lede:
-    en: "Australian philosopher. Animal Liberation applies utilitarian equality to every being that can suffer and names speciesism, the prejudice that discounts the interests of other species. Ecocentrists answer that he cares for individuals, not for ecosystems."
-    fr: "Philosophe australien. La Libération animale applique l'égalité utilitariste à tout être capable de souffrir et nomme le spécisme, le préjugé qui néglige les intérêts des autres espèces. Les écocentristes lui répondent qu'il se soucie des individus, non des écosystèmes."
+    en: "Australian philosopher. Animal Liberation applies utilitarian equality to every being that can suffer and names speciesism, the prejudice that discounts the interests of other species. Ecocentrists object that he cares for individuals and forgets ecosystems."
+    fr: "Philosophe australien. La Libération animale applique l'égalité utilitariste à tout être capable de souffrir et nomme le spécisme, le préjugé qui néglige les intérêts des autres espèces. Les écocentristes lui reprochent de se soucier des individus et d'oublier les écosystèmes."
   seeds:
     - seed: speciesism
       text:
@@ -31,8 +31,8 @@
   place: {city: {en: Pittsburgh, fr: Pittsburgh}, country: {en: United States, fr: États-Unis}, lat: 40.44, lon: -79.99}
   wikidata: Q314146
   lede:
-    en: "American philosopher. Against Singer's utilitarianism, The Case for Animal Rights holds that every subject of a life has inherent value and rights that no sum of benefits can override: abolish, do not reform, the use of animals."
-    fr: "Philosophe américain. Contre l'utilitarisme de Singer, Les Droits des animaux soutient que tout sujet d'une vie a une valeur inhérente et des droits qu'aucune somme d'avantages ne peut outrepasser : abolir l'usage des animaux, non le réformer."
+    en: "American philosopher. Against Singer's utilitarianism, The Case for Animal Rights holds that every subject of a life has inherent value and rights that no sum of benefits can override. Reforming the use of animals is therefore not enough, and it has to be abolished."
+    fr: "Philosophe américain. Contre l'utilitarisme de Singer, Les Droits des animaux soutient que tout sujet d'une vie a une valeur inhérente et des droits qu'aucune somme d'avantages ne peut outrepasser. Réformer l'usage des animaux ne suffit donc pas, il faut l'abolir."
   seeds:
     - seed: subject-of-a-life
       text:
@@ -52,13 +52,13 @@
   place: {country: {en: United States, fr: États-Unis}}
   wikidata: Q1044179
   lede:
-    en: "American feminist writer. The Sexual Politics of Meat links the butchering of animals and the objectification of women: in both, a living being becomes an absent referent, a piece to be consumed."
-    fr: "Essayiste féministe américaine. La Politique sexuelle de la viande relie l'abattage des animaux et l'objectivation des femmes : dans les deux cas, un être vivant devient un référent absent, un morceau à consommer."
+    en: "American feminist writer. The Sexual Politics of Meat links the butchering of animals and the objectification of women. In both, a living being becomes an absent referent, a piece to be consumed."
+    fr: "Essayiste féministe américaine. La Politique sexuelle de la viande relie l'abattage des animaux et la réduction des femmes à des objets. Dans les deux cas, un être vivant devient un référent absent, un morceau à consommer."
   seeds:
     - seed: absent-referent
       text:
         en: "Meat hides the animal it was, as the language of consumption hides the women it objectifies."
-        fr: "La viande cache l'animal qu'elle était, comme le langage de la consommation cache les femmes qu'il objective."
+        fr: "La viande cache l'animal qu'elle était, comme le langage de la consommation cache les femmes qu'il traite en objets."
       source: adams-1990
   works:
     - {id: adams-1990, year: 1990, title: "The Sexual Politics of Meat: A Feminist-Vegetarian Critical Theory"}
@@ -72,13 +72,13 @@
   place: {city: {en: "London, Ontario", fr: "London (Ontario)"}, country: {en: Canada, fr: Canada}, lat: 42.98, lon: -81.25}
   wikidata: Q523005
   lede:
-    en: "Canadian political philosopher. With Sue Donaldson, Zoopolis moves animal ethics into political theory: domesticated animals as co-citizens, wild animals as sovereign communities, animals of the city as denizens."
-    fr: "Philosophe politique canadien. Avec Sue Donaldson, Zoopolis fait passer l'éthique animale dans la théorie politique : les animaux domestiques comme concitoyens, les animaux sauvages comme communautés souveraines, ceux des villes comme résidents."
+    en: "Canadian political philosopher. Zoopolis, written with Sue Donaldson, moves animal ethics into political theory. Domesticated animals become co-citizens, wild animals sovereign communities, and the animals of the city denizens."
+    fr: "Philosophe politique canadien. Zoopolis, écrit avec Sue Donaldson, fait entrer l'éthique animale dans la théorie politique. Les animaux domestiques y deviennent des concitoyens, les animaux sauvages des communautés souveraines, ceux des villes des résidents."
   seeds:
     - seed: animal-citizenship
       text:
-        en: "Animals are owed not only negative rights but political membership, which differs for domesticated, wild and liminal animals."
-        fr: "On ne doit pas aux animaux que des droits négatifs mais une appartenance politique, différente pour les animaux domestiques, sauvages et liminaires."
+        en: "Beyond negative rights, animals are owed a political membership, which differs for domesticated, wild and liminal animals."
+        fr: "Outre des droits négatifs, on doit aux animaux une appartenance politique, différente selon qu'ils sont domestiques, sauvages ou liminaires."
       source: kymlicka-2011
   works:
     - id: kymlicka-2011
@@ -96,13 +96,13 @@
   place: {country: {en: France, fr: France}}
   wikidata: Q2997292
   lede:
-    en: "French philosopher. Les Nourritures grounds ethics in what we live from, food, places and other beings; the Manifeste animaliste makes the animal cause a political and democratic project rather than a private morality."
-    fr: "Philosophe française. Les Nourritures fonde l'éthique sur ce dont nous vivons, la nourriture, les lieux, les autres êtres ; le Manifeste animaliste fait de la cause animale un projet politique et démocratique plutôt qu'une morale privée."
+    en: "French philosopher. Les Nourritures grounds ethics in what we live from, food, places and other beings; the Manifeste animaliste takes the animal cause out of private morality and makes it a political and democratic project."
+    fr: "Philosophe française. Les Nourritures fonde l'éthique sur ce dont nous vivons, la nourriture, les lieux, les autres êtres ; le Manifeste animaliste fait sortir la cause animale de la morale privée et en fait un projet politique et démocratique."
   seeds:
     - seed: animal-cause-politics
       text:
-        en: "The condition of animals is a test of justice that belongs in law and public policy, not only in personal choices."
-        fr: "La condition animale est une épreuve de justice qui relève du droit et des politiques publiques, pas seulement des choix personnels."
+        en: "The condition of animals puts our justice to the test, in law and public policy as well as in personal choices."
+        fr: "La condition animale met notre justice à l'épreuve, dans le droit et les politiques publiques comme dans les choix personnels."
       source: pelluchon-2017
   works:
     - {id: pelluchon-2015, year: 2015, title: "Les Nourritures : philosophie du corps politique"}
@@ -122,8 +122,8 @@
   seeds:
     - seed: silence-of-beasts
       text:
-        en: "Philosophy built the human by silencing the animal; justice begins by hearing that silence."
-        fr: "La philosophie a construit l'humain en faisant taire l'animal ; la justice commence par entendre ce silence."
+        en: "Philosophy built its idea of the human by silencing the animal; justice begins when we listen to that silence."
+        fr: "C'est en faisant taire l'animal que la philosophie a construit l'humain ; la justice commence quand on entend ce silence."
       source: fontenay-1998
   works:
     - {id: fontenay-1998, year: 1998, title: "Le Silence des bêtes : la philosophie à l'épreuve de l'animalité"}
@@ -138,12 +138,12 @@
   wikidata: Q3073947
   lede:
     en: "French philosopher. L'Humanité carnivore asks why humans keep eating animals when they no longer need to, and answers that eating meat is a cultural choice to affirm the human by sacrificing the animal."
-    fr: "Philosophe française. L'Humanité carnivore demande pourquoi les humains continuent de manger des animaux alors qu'ils n'en ont plus besoin, et répond que manger de la viande est un choix culturel pour affirmer l'humain en sacrifiant l'animal."
+    fr: "Philosophe française. L'Humanité carnivore demande pourquoi les humains continuent de manger des animaux alors qu'ils n'en ont plus besoin, et répond que c'est un choix culturel, qui affirme l'humain en sacrifiant l'animal."
   seeds:
     - seed: carnivorous-humanity
       text:
-        en: "Meat-eating is not a need but a ritual by which humanity defines itself against the animal."
-        fr: "Manger de la viande n'est pas un besoin mais un rite par lequel l'humanité se définit contre l'animal."
+        en: "People can do without meat; eating it is a ritual by which humanity defines itself against the animal."
+        fr: "On peut se passer de viande ; en manger est un rite par lequel l'humanité se définit contre l'animal."
       source: burgat-2017
   works:
     - {id: burgat-2017, year: 2017, title: L'Humanité carnivore}
@@ -163,8 +163,8 @@
   seeds:
     - seed: right-questions
       text:
-        en: "Animals become interesting when we ask them questions that interest them; knowing them is a relationship."
-        fr: "Les animaux deviennent intéressants quand on leur pose des questions qui les intéressent ; les connaître est une relation."
+        en: "Animals become interesting when we ask them questions that interest them, and it is through that relationship that we know them."
+        fr: "Les animaux deviennent intéressants quand on leur pose des questions qui les intéressent ; c'est dans cette relation qu'on les connaît."
       source: despret-2012
   works:
     - {id: despret-2012, year: 2012, title: "Que diraient les animaux, si… on leur posait les bonnes questions ?"}

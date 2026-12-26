@@ -9,13 +9,13 @@
   place: {city: {en: Martinique, fr: Martinique}, country: {en: France, fr: France}, lat: 14.64, lon: -61.02}
   wikidata: Q100145747
   lede:
-    en: "Martinican engineer and political scientist, researcher at the CNRS in Paris. He thinks the ecological crisis from the Caribbean: against an environmentalism that boards Noah's Ark and forgets who is left ashore, he sets the hold of the slave ship."
-    fr: "Ingénieur et politiste martiniquais, chercheur au CNRS à Paris. Il pense la crise écologique depuis la Caraïbe : à un environnementalisme qui embarque sur l'arche de Noé en oubliant qui reste à quai, il oppose la cale du navire négrier."
+    en: "Martinican engineer and political scientist, researcher at the CNRS in Paris. He looks at the ecological crisis from the Caribbean. To an environmentalism that boards Noah's Ark and forgets who is left ashore, he opposes the hold of the slave ship."
+    fr: "Ingénieur et politiste martiniquais, chercheur au CNRS à Paris. Il regarde la crise écologique depuis la Caraïbe. À un environnementalisme qui embarque sur l'arche de Noé en oubliant qui reste à quai, il oppose la cale du navire négrier."
   seeds:
     - seed: double-fracture
       text:
-        en: "Environmental thought and anticolonial thought have grown apart: each forgets what the other knows."
-        fr: "La pensée environnementale et la pensée anticoloniale ont grandi séparément : chacune oublie ce que l'autre sait."
+        en: "Environmental thought and anticolonial thought have grown apart, and each forgets what the other knows."
+        fr: "La pensée environnementale et la pensée anticoloniale ont grandi séparément, et chacune oublie ce que l'autre sait."
       source: ferdinand-2019
     - seed: colonial-inhabitation
       text:
@@ -51,8 +51,8 @@
       source: guha-1989b
     - seed: environmentalism-of-the-poor
       text:
-        en: "In India the environmental movement is a movement for livelihood: forests, water, grazing land."
-        fr: "En Inde, le mouvement écologiste est un mouvement pour les moyens de vivre : forêts, eau, pâturages."
+        en: "In India the environmental movement defends livelihoods, meaning the forests, water and grazing land that people live on."
+        fr: "En Inde, le mouvement écologiste défend des moyens de vivre, c'est-à-dire les forêts, l'eau et les pâturages."
       source: guha-1997
     - seed: omnivores
       text:
@@ -137,8 +137,8 @@
   seeds:
     - seed: buen-vivir
       text:
-        en: "Sumak kawsay, a good life in community and with nature, not a higher income."
-        fr: "Le sumak kawsay, une vie bonne en communauté et avec la nature, et non un revenu plus élevé."
+        en: "Sumak kawsay, a good life in community and with nature, which is something other than a higher income."
+        fr: "Le sumak kawsay, une vie bonne en communauté et avec la nature, autre chose qu'un revenu plus élevé."
       source: acosta-2012
   works:
     - {id: acosta-2012, year: 2012, title: "El buen vivir: Sumak Kawsay, una oportunidad para imaginar otros mundos"}
@@ -167,8 +167,8 @@
       source: kimmerer-2013
     - seed: gift-economy
       text:
-        en: "Wealth that circulates as a gift binds people and land; wealth that is stored divides them."
-        fr: "La richesse qui circule comme un don lie les gens et la terre ; la richesse que l'on stocke les sépare."
+        en: "Wealth that circulates as a gift binds people and land; once stored, it divides them."
+        fr: "La richesse qui circule comme un don lie les gens et la terre ; une fois stockée, elle les sépare."
       source: kimmerer-2024
   works:
     - {id: kimmerer-2013, year: 2013, title: "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants"}
@@ -184,7 +184,7 @@
   place: {city: {en: "Calcutta (now Kolkata)", fr: "Calcutta (aujourd'hui Kolkata)"}, country: {en: India, fr: Inde}, lat: 22.57, lon: 88.36}
   wikidata: Q336125
   lede:
-    en: "Indian novelist and essayist. The Great Derangement asks why modern fiction cannot tell climate change; The Nutmeg's Curse traces the crisis to the colonial conquest that treated land and its peoples as inert resources."
+    en: "Indian novelist and essayist. The Great Derangement asks why modern fiction cannot tell the story of climate change; The Nutmeg's Curse traces the crisis to the colonial conquest that treated land and its peoples as inert resources."
     fr: "Romancier et essayiste indien. Le Grand Dérangement demande pourquoi la fiction moderne ne sait pas raconter le changement climatique ; La Malédiction de la muscade fait remonter la crise à la conquête coloniale, qui traitait les terres et leurs peuples comme des ressources inertes."
   seeds:
     - seed: great-derangement
@@ -210,8 +210,8 @@
   place: {city: {en: Montevideo, fr: Montevideo}, country: {en: Uruguay, fr: Uruguay}, lat: -34.91, lon: -56.19}
   wikidata: Q42397087
   lede:
-    en: "Uruguayan analyst at the Latin American Centre of Social Ecology in Montevideo. He named neo-extractivism: the progressive governments of Latin America kept mining and oil at the centre of their economies and spent the proceeds on social programmes."
-    fr: "Analyste uruguayen au Centre latino-américain d'écologie sociale de Montevideo. Il nomme le néo-extractivisme : les gouvernements progressistes d'Amérique latine ont gardé les mines et le pétrole au centre de leurs économies et en ont dépensé les revenus en programmes sociaux."
+    en: "Uruguayan analyst at the Latin American Centre of Social Ecology in Montevideo. He gave the name neo-extractivism to the way progressive governments in Latin America kept mining and oil at the centre of their economies and spent the proceeds on social programmes."
+    fr: "Analyste uruguayen au Centre latino-américain d'écologie sociale de Montevideo. Il appelle néo-extractivisme la politique des gouvernements progressistes d'Amérique latine, qui ont gardé les mines et le pétrole au centre de leurs économies et en ont dépensé les revenus en programmes sociaux."
   seeds:
     - seed: extractivism
       text:
@@ -263,8 +263,8 @@
   seeds:
     - seed: environmental-racism
       text:
-        en: "Polluted neighbourhoods are produced by the whole history of where white residents could move, not only by where plants were sited."
-        fr: "Les quartiers pollués sont produits par toute l'histoire des lieux où les Blancs ont pu s'installer, et pas seulement par l'implantation des usines."
+        en: "Behind polluted neighbourhoods lies the whole history of where white residents could move, as well as the choice of where to put the plants."
+        fr: "Derrière les quartiers pollués, il y a l'implantation des usines, mais aussi toute l'histoire des lieux où les Blancs ont pu s'installer."
       source: pulido-2000
   works:
     - {id: pulido-2000, year: 2000, title: "Rethinking Environmental Racism: White Privilege and Urban Development in Southern California", kind: article, in: Annals of the Association of American Geographers, issue: "90 (1)"}
@@ -284,8 +284,8 @@
   seeds:
     - seed: trees-against-the-desert
       text:
-        en: "Saving the tree is saving the people: the fight against the desert is a fight against hunger and against imperialism."
-        fr: "Sauver l'arbre, c'est sauver le peuple : la lutte contre le désert est une lutte contre la faim et contre l'impérialisme."
+        en: "Saving the tree is saving the people, because the fight against the desert is a fight against hunger and against imperialism."
+        fr: "Lutter contre le désert, c'est lutter contre la faim et contre l'impérialisme ; sauver l'arbre, c'est sauver le peuple."
       source: sankara-1986
   works:
     - {id: sankara-1986, year: 1986, title: "Sauver l'arbre, l'environnement et la vie tout court", kind: talk, note: {en: "speech at the International Silva Conference, Paris", fr: "discours à la conférence internationale Silva, Paris"}}
@@ -305,8 +305,8 @@
   seeds:
     - seed: ecological-war
       text:
-        en: "Oil extraction waged an ecological war on the Ogoni: their land, water and air were taken without their consent or their share."
-        fr: "L'extraction pétrolière a mené une guerre écologique contre les Ogonis : leurs terres, leurs eaux et leur air leur ont été pris sans leur accord ni leur part."
+        en: "Oil extraction waged an ecological war on the Ogoni, taking their land, water and air without their consent and without giving them their share."
+        fr: "L'extraction pétrolière a mené une guerre écologique contre les Ogonis, en prenant leurs terres, leurs eaux et leur air sans leur accord et sans leur donner leur part."
       source: saro-wiwa-1992
   works:
     - {id: saro-wiwa-1992, year: 1992, title: "Genocide in Nigeria: The Ogoni Tragedy"}
@@ -325,8 +325,8 @@
   seeds:
     - seed: extractivism
       text:
-        en: "Africa is cooked twice: by the extraction of its oil and minerals, and by the warming that this extraction feeds."
-        fr: "L'Afrique est cuite deux fois : par l'extraction de son pétrole et de ses minerais, et par le réchauffement que cette extraction nourrit."
+        en: "Africa is cooked twice, by the extraction of its oil and minerals and then by the warming that this extraction feeds."
+        fr: "L'Afrique est cuite deux fois, par l'extraction de son pétrole et de ses minerais, puis par le réchauffement que cette extraction nourrit."
       source: bassey-2012
   works:
     - {id: bassey-2012, year: 2012, title: "To Cook a Continent: Destructive Extraction and the Climate Crisis in Africa"}
@@ -346,8 +346,8 @@
   seeds:
     - seed: afrotopia
       text:
-        en: "Africa does not have to catch up: it can define its own idea of a good life, which need not be growth."
-        fr: "L'Afrique n'a pas à rattraper : elle peut définir sa propre idée de la vie bonne, qui n'est pas forcément la croissance."
+        en: "Africa has no one to catch up with. It can define its own idea of a good life, which need not be growth."
+        fr: "L'Afrique n'a personne à rattraper. Elle peut définir sa propre idée de la vie bonne, qui n'est pas forcément la croissance."
       source: sarr-2016
   works:
     - {id: sarr-2016, year: 2016, title: Afrotopia}
@@ -382,7 +382,7 @@
   wikidata: Q1173446
   lede:
     en: "Yanomami shaman and spokesman, who led the campaign that won the demarcation of Yanomami territory in 1992. With the anthropologist Bruce Albert he wrote The Falling Sky, a shaman's account of the world and of the people of merchandise."
-    fr: "Chamane et porte-parole yanomami, qui a conduit la campagne obtenant la démarcation du territoire yanomami en 1992. Avec l'anthropologue Bruce Albert, il écrit La Chute du ciel, récit d'un chamane sur le monde et sur le peuple de la marchandise."
+    fr: "Chamane et porte-parole yanomami, qui a conduit la campagne grâce à laquelle le territoire yanomami a été démarqué en 1992. Avec l'anthropologue Bruce Albert, il écrit La Chute du ciel, récit d'un chamane sur le monde et sur le peuple de la marchandise."
   seeds:
     - seed: falling-sky
       text:
@@ -427,8 +427,8 @@
   wikidata: Q75223030
   portrait: false           # the generated drawing put a headscarf on her from her name alone; placeholder until a faithful one exists
   lede:
-    en: "French political scientist and activist, co-founder of the Front de mères, a union of parents in working-class neighbourhoods. Pour une écologie pirate argues that the banlieues are not outside ecology but a place from which to rethink it, against an ecology that polices them."
-    fr: "Politologue et militante française, cofondatrice du Front de mères, syndicat de parents des quartiers populaires. Pour une écologie pirate soutient que les banlieues ne sont pas hors de l'écologie mais un lieu d'où la repenser, contre une écologie qui les police."
+    en: "French political scientist and activist, co-founder of the Front de mères, a union of parents in working-class neighbourhoods. Pour une écologie pirate argues that the banlieues have their full place in ecology and can rethink it, against an ecology that polices them."
+    fr: "Politologue et militante française, cofondatrice du Front de mères, syndicat de parents des quartiers populaires. Pour une écologie pirate soutient que les banlieues ont toute leur place dans l'écologie et peuvent la repenser, contre une écologie qui les police."
   seeds:
     - seed: pirate-ecology
       text:

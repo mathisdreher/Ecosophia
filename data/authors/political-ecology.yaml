@@ -42,23 +42,23 @@
   place: {city: {en: Manizales, fr: Manizales}, country: {en: Colombia, fr: Colombie}, lat: 5.07, lon: -75.52}
   wikidata: Q4801729
   lede:
-    en: "Colombian anthropologist, emeritus at the University of North Carolina at Chapel Hill. Encountering Development reads development as a discourse that invented the Third World; his later work with Afro-Colombian movements of the Pacific coast defends a world where many worlds fit."
-    fr: "Anthropologue colombien, professeur émérite à l'université de Caroline du Nord à Chapel Hill. Encountering Development lit le développement comme un discours qui a inventé le tiers-monde ; ses travaux ultérieurs avec les mouvements afro-colombiens de la côte pacifique défendent un monde où tiennent plusieurs mondes."
+    en: "Colombian anthropologist, emeritus at the University of North Carolina at Chapel Hill. Encountering Development treats development as a discourse that invented the Third World; his later work with Afro-Colombian movements of the Pacific coast defends a world where many worlds fit."
+    fr: "Anthropologue colombien, professeur émérite à l'université de Caroline du Nord à Chapel Hill. Encountering Development analyse le développement comme un discours qui a inventé le tiers-monde ; ses travaux ultérieurs avec les mouvements afro-colombiens de la côte pacifique défendent un monde où tiennent plusieurs mondes."
   seeds:
     - seed: post-development
       text:
-        en: "Development is not a stage to reach but a way of seeing that made two thirds of the world deficient."
-        fr: "Le développement n'est pas une étape à atteindre, mais un regard qui a rendu déficients les deux tiers du monde."
+        en: "Development is a way of seeing that made two thirds of the world deficient, and it is a mistake to take it for a stage to reach."
+        fr: "Le développement est un regard qui a rendu déficients les deux tiers du monde, et qu'on a tort de prendre pour une étape à atteindre."
       source: escobar-1995
     - seed: territories-of-difference
       text:
-        en: "A territory is not land with resources: it is the place where a people makes its world."
-        fr: "Un territoire n'est pas une terre dotée de ressources : c'est le lieu où un peuple fait son monde."
+        en: "More than land with resources, a territory is the place where a people makes its world."
+        fr: "Plus qu'une terre dotée de ressources, un territoire est le lieu où un peuple fait son monde."
       source: escobar-2008
     - seed: pluriverse
       text:
-        en: "Not one world with many cultures, but many worlds that design can help to coexist."
-        fr: "Non pas un monde et plusieurs cultures, mais plusieurs mondes que le design peut aider à faire coexister."
+        en: "Many worlds that design can help to coexist, instead of one world with many cultures."
+        fr: "Plusieurs mondes que le design peut aider à faire coexister, au lieu d'un seul monde aux cultures multiples."
       source: escobar-2018
   works:
     - {id: escobar-1995, year: 1995, title: "Encountering Development: The Making and Unmaking of the Third World"}
@@ -85,8 +85,8 @@
       source: descola-2005
     - seed: four-ontologies
       text:
-        en: "Animism, totemism, analogism and naturalism: four ways of sorting what resembles us from what does not."
-        fr: "Animisme, totémisme, analogisme et naturalisme : quatre manières de répartir ce qui nous ressemble et ce qui en diffère."
+        en: "Animism, totemism, analogism and naturalism are four ways of sorting what resembles us from what does not."
+        fr: "Animisme, totémisme, analogisme et naturalisme sont quatre manières de répartir ce qui nous ressemble et ce qui diffère de nous."
       source: descola-2005
   works:
     - {id: descola-1986, year: 1986, title: "La Nature domestique : symbolisme et praxis dans l'écologie des Achuar"}
@@ -106,7 +106,7 @@
     - seed: apolitical-ecology
       text:
         en: "To blame scarcity or overpopulation for degradation is already a political claim, one that hides who gains."
-        fr: "Imputer la dégradation à la rareté ou à la surpopulation est déjà une thèse politique, qui masque qui en profite."
+        fr: "Imputer la dégradation à la rareté ou à la surpopulation est déjà une thèse politique, et elle masque ceux qui y gagnent."
       source: robbins-2004
     - seed: hatchet-and-seed
       text:
@@ -127,7 +127,7 @@
   wikidata: Q51237954
   lede:
     en: "Peruvian anthropologist, professor at the University of California, Davis. From long conversations with two Quechua men near Cuzco, she shows mountains entering Andean politics as earth-beings, and asks what politics becomes when it must include them."
-    fr: "Anthropologue péruvienne, professeure à l'université de Californie à Davis. À partir de longues conversations avec deux hommes quechuas près de Cuzco, elle montre des montagnes entrer dans la politique andine comme êtres-terre, et demande ce que devient la politique quand elle doit les inclure."
+    fr: "Anthropologue péruvienne, professeure à l'université de Californie à Davis. À partir de longues conversations avec deux hommes quechuas près de Cuzco, elle montre comment des montagnes entrent dans la politique andine en tant qu'êtres-terre, et demande ce que devient la politique quand elle doit les inclure."
   seeds:
     - seed: earth-beings
       text:
@@ -221,8 +221,8 @@
   seeds:
     - seed: environmentalism-of-the-poor
       text:
-        en: "Defending the forest was first defending the livelihood of those who live from it, not a cause imported from outside."
-        fr: "Défendre la forêt, c'était d'abord défendre la subsistance de ceux qui en vivent, et non une cause importée du dehors."
+        en: "Defending the forest was first defending the livelihood of those who live from it, and no one had to import the cause from outside."
+        fr: "Défendre la forêt, c'était d'abord défendre la subsistance de ceux qui en vivent, et personne n'a eu à importer cette cause du dehors."
       source: mendes-1989
   works:
     - {id: mendes-1989, year: 1989, title: "Fight for the Forest: Chico Mendes in His Own Words", note: {en: "interviews with Tony Gross", fr: "entretiens avec Tony Gross"}}
@@ -237,13 +237,13 @@
   place: {city: {en: Rio de Janeiro, fr: Rio de Janeiro}, country: {en: Brazil, fr: Brésil}, lat: -22.91, lon: -43.17}
   wikidata: Q3048398
   lede:
-    en: "Brazilian anthropologist at the National Museum in Rio de Janeiro. His Amerindian perspectivism reverses the modern scheme: one shared culture, the human, and many natures, as each kind of being sees itself as a person."
-    fr: "Anthropologue brésilien du Musée national de Rio de Janeiro. Son perspectivisme amérindien renverse le schéma moderne : une seule culture partagée, l'humaine, et de multiples natures, chaque espèce d'êtres se voyant elle-même comme une personne."
+    en: "Brazilian anthropologist at the National Museum in Rio de Janeiro. His Amerindian perspectivism reverses the modern scheme, with one shared culture, the human, and many natures, as each kind of being sees itself as a person."
+    fr: "Anthropologue brésilien du Musée national de Rio de Janeiro. Son perspectivisme amérindien renverse le schéma moderne, avec une seule culture partagée, l'humaine, et de multiples natures, chaque espèce d'êtres se voyant elle-même comme une personne."
   seeds:
     - seed: perspectivism
       text:
-        en: "Every kind of being sees itself as human and the others as animals or spirits: one culture, many natures."
-        fr: "Chaque espèce d'êtres se voit comme humaine et voit les autres comme des animaux ou des esprits : une seule culture, plusieurs natures."
+        en: "Every kind of being sees itself as human and the others as animals or spirits, which gives one culture and many natures."
+        fr: "Chaque espèce d'êtres se voit comme humaine et voit les autres comme des animaux ou des esprits, ce qui donne une seule culture et plusieurs natures."
       source: viveiros-2009
   works:
     - {id: viveiros-2009, year: 2009, title: Métaphysiques cannibales}
@@ -262,13 +262,13 @@
   place: {city: {en: Mexico City, fr: Mexico}, country: {en: Mexico, fr: Mexique}, lat: 19.43, lon: -99.13}
   wikidata: Q16242500
   lede:
-    en: "Mexican environmental sociologist at the National Autonomous University of Mexico, a founder of Latin American political ecology. He argues that the crisis is one of knowledge: economic rationality has to give way to an environmental rationality rooted in places and cultures."
-    fr: "Sociologue mexicain de l'environnement à l'université nationale autonome du Mexique, l'un des fondateurs de l'écologie politique latino-américaine. Il soutient que la crise est une crise du savoir : la rationalité économique doit céder la place à une rationalité environnementale ancrée dans les lieux et les cultures."
+    en: "Mexican environmental sociologist at the National Autonomous University of Mexico, a founder of Latin American political ecology. For him the crisis is one of knowledge, and economic rationality has to give way to an environmental rationality rooted in places and cultures."
+    fr: "Sociologue mexicain de l'environnement à l'université nationale autonome du Mexique, l'un des fondateurs de l'écologie politique latino-américaine. Pour lui, la crise est une crise du savoir, et la rationalité économique doit céder la place à une rationalité environnementale ancrée dans les lieux et les cultures."
   seeds:
     - seed: environmental-rationality
       text:
-        en: "The ecological crisis is a crisis of knowledge: the economy cannot think the conditions of life it destroys."
-        fr: "La crise écologique est une crise du savoir : l'économie ne peut pas penser les conditions de la vie qu'elle détruit."
+        en: "The ecological crisis is a crisis of knowledge, because the economy cannot conceive of the conditions of life it destroys."
+        fr: "La crise écologique est une crise du savoir, parce que l'économie ne sait pas concevoir les conditions de la vie qu'elle détruit."
       source: leff-1998
   works:
     - {id: leff-1998, year: 1998, title: "Saber ambiental: sustentabilidad, racionalidad, complejidad, poder"}

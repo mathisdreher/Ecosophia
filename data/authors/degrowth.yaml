@@ -47,18 +47,18 @@
   seeds:
     - seed: entropy
       text:
-        en: "Production does not create matter or energy: it degrades them, and the degradation cannot be undone."
-        fr: "La production ne crée ni matière ni énergie : elle les dégrade, et cette dégradation est sans retour."
+        en: "To produce is to degrade matter and energy we did not create, and the degradation cannot be undone."
+        fr: "Produire, c'est dégrader une matière et une énergie qu'on n'a pas créées, et cette dégradation est sans retour."
       source: georgescu-roegen-1971
     - seed: bioeconomics
       text:
-        en: "Economics is a chapter of biology: a species that lives on a stock it cannot renew."
-        fr: "L'économie est un chapitre de la biologie : une espèce qui vit d'un stock qu'elle ne peut renouveler."
+        en: "Economics is a chapter of biology, the one about a species that lives on a stock it cannot renew."
+        fr: "L'économie est un chapitre de la biologie, celui d'une espèce qui vit d'un stock qu'elle ne peut renouveler."
       source: georgescu-roegen-1975
     - seed: degrowth
       text:
-        en: "His essays appear in French in 1979 as Demain la décroissance: the title gives a movement its name."
-        fr: "Ses essais paraissent en français en 1979 sous le titre Demain la décroissance : le titre donne son nom à un mouvement."
+        en: "His essays appear in French in 1979 as Demain la décroissance, a title that gives a movement its name."
+        fr: "Ses essais paraissent en français en 1979 sous le titre Demain la décroissance, qui donne son nom à un mouvement."
       source: georgescu-roegen-1979
   works:
     - {id: georgescu-roegen-1971, year: 1971, title: The Entropy Law and the Economic Process}
@@ -81,13 +81,13 @@
   seeds:
     - seed: degrowth
       text:
-        en: "Not negative growth but a way out of the religion of growth: a society of frugal abundance."
-        fr: "Non pas une croissance négative, mais une sortie de la religion de la croissance : une société d'abondance frugale."
+        en: "A way out of the religion of growth, towards a society of frugal abundance. It should not be confused with negative growth."
+        fr: "Une sortie de la religion de la croissance, vers une société d'abondance frugale. À ne pas confondre avec une croissance négative."
       source: latouche-2006
     - seed: decolonising-the-imaginary
       text:
         en: "Before changing the economy, undo the belief that more is always better."
-        fr: "Avant de changer l'économie, défaire la croyance que plus vaut toujours mieux."
+        fr: "Avant de changer l'économie, se défaire de l'idée que plus, c'est toujours mieux."
       source: latouche-2003
     - seed: eight-rs
       text:
@@ -112,17 +112,17 @@
   wikidata: Q57198391
   lede:
     en: "Greek ecological economist, ICREA professor at the Autonomous University of Barcelona. He turned degrowth from a slogan into a research programme and argues that limits are something a society chooses to set for itself."
-    fr: "Économiste écologique grec, professeur ICREA à l'université autonome de Barcelone. Il fait de la décroissance, d'abord mot d'ordre, un programme de recherche, et soutient que les limites sont ce qu'une société choisit de se fixer."
+    fr: "Économiste écologique grec, professeur ICREA à l'université autonome de Barcelone. Avec lui, la décroissance passe du mot d'ordre au programme de recherche. Il soutient que c'est à une société de choisir les limites qu'elle se fixe."
   seeds:
     - seed: degrowth
       text:
-        en: "An equitable downscaling of production and consumption that raises well-being: a hypothesis to be tested."
-        fr: "Une réduction équitable de la production et de la consommation qui accroît le bien-être : une hypothèse à mettre à l'épreuve."
+        en: "The hypothesis, to be put to the test, that an equitable downscaling of production and consumption raises well-being."
+        fr: "L'hypothèse, à mettre à l'épreuve, qu'une réduction équitable de la production et de la consommation accroît le bien-être."
       source: kallis-2014
     - seed: self-limitation
       text:
-        en: "Limits are not imposed by nature: free people set them, as the Greeks set limits to wealth."
-        fr: "Les limites ne sont pas imposées par la nature : des gens libres se les donnent, comme les Grecs en donnaient à la richesse."
+        en: "Free people set their own limits, as the Greeks set limits to wealth. Nature does not impose them."
+        fr: "Des gens libres se donnent leurs limites, comme les Grecs en donnaient à la richesse. La nature ne les impose pas."
       source: kallis-2019
   works:
     - id: kallis-2014
@@ -188,8 +188,8 @@
   place: {city: {en: "Constantinople (now Istanbul)", fr: "Constantinople (aujourd'hui Istanbul)"}, country: {en: Turkey, fr: Turquie}, lat: 41.01, lon: 28.98}
   wikidata: Q158030
   lede:
-    en: "Greek-French philosopher, economist and psychoanalyst, co-founder of the review Socialisme ou Barbarie. He held that every society creates its own meanings, and that unlimited growth is one of them: an imaginary, not a law of nature, which a free society can unmake."
-    fr: "Philosophe, économiste et psychanalyste gréco-français, cofondateur de la revue Socialisme ou Barbarie. Pour lui, chaque société crée ses propres significations, et la croissance illimitée en est une : un imaginaire et non une loi de la nature, qu'une société libre peut défaire."
+    en: "Greek-French philosopher, economist and psychoanalyst, co-founder of the review Socialisme ou Barbarie. He held that every society creates its own meanings. Unlimited growth is one of them, an imaginary that a free society can unmake."
+    fr: "Philosophe, économiste et psychanalyste gréco-français, cofondateur de la revue Socialisme ou Barbarie. Pour lui, chaque société crée ses propres significations. La croissance illimitée en est une, un imaginaire qu'une société libre peut défaire."
   seeds:
     - seed: social-imaginary
       text:
@@ -198,8 +198,8 @@
       source: castoriadis-1975
     - seed: autonomy
       text:
-        en: "Ecology is political: it asks a society to set its own limits instead of receiving them from the economy."
-        fr: "L'écologie est politique : elle demande à une société de se donner ses propres limites au lieu de les recevoir de l'économie."
+        en: "Ecology is political because it asks a society to set its own limits instead of receiving them from the economy."
+        fr: "L'écologie est politique parce qu'elle demande à une société de se donner ses propres limites au lieu de les recevoir de l'économie."
       source: castoriadis-1981
   works:
     - {id: castoriadis-1975, year: 1975, title: L'Institution imaginaire de la société, tr: {en: "The Imaginary Institution of Society, 1987"}}
@@ -225,8 +225,8 @@
   seeds:
     - seed: end-of-development
       text:
-        en: "Development is not a stage every country passes through but a system that cannot be generalised to all."
-        fr: "Le développement n'est pas une étape que chaque pays franchit, mais un système qui ne peut pas être étendu à tous."
+        en: "Development is a system that cannot be extended to every country, so it cannot be a stage they all pass through."
+        fr: "Le développement est un système qu'on ne peut pas étendre à tous les pays. Il ne saurait donc être une étape que chacun franchit."
       source: partant-1982
   works:
     - {id: partant-1982, year: 1982, title: "La Fin du développement : naissance d'une alternative ?"}
@@ -240,8 +240,8 @@
   place: {country: {en: United Kingdom, fr: Royaume-Uni}}
   wikidata: Q37424557
   lede:
-    en: "British economist, formerly at Oxfam. Doughnut Economics replaces the curve of growth with a ring: a social floor no one should fall below and an ecological ceiling of planetary boundaries. She calls herself agnostic about growth rather than for degrowth."
-    fr: "Économiste britannique, passée par Oxfam. La Théorie du donut remplace la courbe de croissance par un anneau : un plancher social sous lequel personne ne doit tomber et un plafond écologique fait des limites planétaires. Elle se dit agnostique sur la croissance plutôt que décroissante."
+    en: "British economist, formerly at Oxfam. Doughnut Economics replaces the curve of growth with a ring, between a social floor no one should fall below and an ecological ceiling of planetary boundaries. She calls herself agnostic about growth rather than for degrowth."
+    fr: "Économiste britannique, passée par Oxfam. La Théorie du donut remplace la courbe de croissance par un anneau, entre un plancher social sous lequel personne ne doit tomber et un plafond écologique fait des limites planétaires. Elle se dit agnostique sur la croissance plutôt que décroissante."
   seeds:
     - seed: doughnut
       text:
@@ -286,8 +286,8 @@
   seeds:
     - seed: energy-descent
       text:
-        en: "The end of cheap oil will break global capitalism: the question is how the descent is shared."
-        fr: "La fin du pétrole bon marché brisera le capitalisme mondial : la question est de savoir comment la descente sera partagée."
+        en: "The end of cheap oil will break global capitalism. The question is how the descent is shared."
+        fr: "La fin du pétrole bon marché brisera le capitalisme mondial ; reste à savoir comment la descente sera partagée."
       source: fernandez-duran-2011
   works:
     - {id: fernandez-duran-2011, year: 2011, title: "La quiebra del capitalismo global: 2000-2030"}
