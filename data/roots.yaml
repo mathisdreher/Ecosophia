@@ -4,8 +4,8 @@
   name: {en: Physiocrats, fr: Physiocrates}
   marker: {year: 1758, text: {en: Tableau économique, fr: Tableau économique}}
   summary:
-    en: "In eighteenth-century France, the first economists hold that wealth comes from the land and circulates like blood."
-    fr: "Dans la France du XVIIIe siècle, les premiers économistes tiennent que la richesse vient de la terre et circule comme le sang."
+    en: "In eighteenth-century France, the first economists hold that wealth comes from the land and goes round the country; one of them, Mirabeau, compares it to blood."
+    fr: "Dans la France du XVIIIe siècle, les premiers économistes tiennent que la richesse vient de la terre et circule dans le pays ; l'un d'eux, Mirabeau, la compare au sang."
 
 - id: naturalists
   name: {en: Naturalists, fr: Naturalistes}

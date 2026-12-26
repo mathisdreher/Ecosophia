@@ -12,6 +12,30 @@
   lede:
     en: "American forester and wildlife ecologist. A Sand County Almanac, published a year after his death, extends ethics from the human community to soils, waters, plants and animals."
     fr: "Forestier et écologue américain. L'Almanach d'un comté des sables, paru un an après sa mort, étend l'éthique de la communauté humaine aux sols, aux eaux, aux plantes et aux animaux."
+  life:
+    - text:
+        en: "He was born on 11 January 1887 in Burlington, Iowa, above the Mississippi. In 1909 he took his master's degree at the Yale Forest School and joined the Forest Service in Arizona. That September he and a ranger shot two wolves; in the letter he wrote home the same week, the great sorrow is a lost pipe, and the wolves get part of a sentence."
+        fr: "Il naît le 11 janvier 1887 à Burlington, dans l'Iowa, au-dessus du Mississippi. En 1909, diplômé de l'école forestière de Yale, il entre au Service des forêts, en Arizona. En septembre, un garde et lui abattent deux loups ; dans la lettre qu'il écrit chez lui la même semaine, le grand chagrin est une pipe perdue, et les loups n'ont droit qu'à un bout de phrase."
+      sources: [wilderness-net-leopold, flader-2012]
+    - text:
+        en: "For years he worked for the killing of wolves and pumas, to leave more deer for hunters; in 1920 he still wanted the last wolf in New Mexico caught. In 1922 he proposed to keep part of the Gila forest without roads, and in 1924 it became the first area managed as wilderness. His view of predators changed slowly, over several decades, and he went on hunting all his life."
+        fr: "Pendant des années, il milite pour l'élimination des loups et des pumas, afin de laisser plus de cerfs aux chasseurs ; en 1920, il veut encore la capture du dernier loup du Nouveau-Mexique. En 1922, il propose de garder sans routes une partie de la forêt de la Gila, qui devient en 1924 la première zone gérée comme espace sauvage. Son regard sur les prédateurs change lentement, en plusieurs décennies, et il chassera toute sa vie."
+      sources: [rolston-2015, flader-2012, wilderness-net-leopold]
+    - text:
+        en: "In 1924 he moved to Madison, Wisconsin. In 1933 he published Game Management, and the university gave him a new chair in the subject. In 1935 he helped found the Wilderness Society and bought a worn-out farm by the Wisconsin River, where his family planted trees around a former chicken coop, the Shack. Oxford University Press accepted his essays on 14 April 1948; he died a week later, on 21 April, fighting a grass fire at a neighbour's. The book came out in 1949."
+        fr: "En 1924, il s'installe à Madison, dans le Wisconsin. En 1933, il publie Game Management, et l'université lui confie une nouvelle chaire de gestion du gibier. En 1935, il participe à la fondation de la Wilderness Society et achète, au bord de la rivière Wisconsin, une ferme épuisée où sa famille plante des arbres autour d'un ancien poulailler, « the Shack ». Oxford University Press accepte ses essais le 14 avril 1948 ; il meurt une semaine plus tard, le 21 avril, en combattant un feu d'herbe chez un voisin. Le livre paraît en 1949."
+      source: wilderness-net-leopold
+  read:
+    work: leopold-1949
+    text:
+      en: "The book follows a year on the farm month by month, then travels to other places, and ends with essays that draw the lesson. One of them, “Thinking Like a Mountain”, returns to the wolf of 1909: without wolves the deer eat the slope bare, and only the mountain lives long enough to count the cost. The last essay gives the lesson its name: “The land ethic simply enlarges the boundaries of the community to include soils, waters, plants, and animals, or collectively: the land.” Tom Regan, who defends the rights of each animal, called an ethic that puts the community first “environmental fascism”; J. Baird Callicott, who took up Leopold's, later held that single members count too. The story of the deer was doubted as well: it left the textbooks at the end of the twentieth century, until a study of the ages of aspens on the Kaibab plateau, in 2006, supported heavy browsing in the 1920s, with some uncertainty left."
+      fr: "Le livre suit une année à la ferme, mois par mois, puis part vers d'autres lieux et s'achève sur des essais qui en tirent la leçon. L'un d'eux, « Thinking Like a Mountain », revient au loup de 1909 : sans loups, les cerfs mettent le versant à nu, et seule la montagne vit assez longtemps pour en mesurer le prix. Le dernier essai donne son nom à cette leçon : l'éthique de la terre élargit la communauté aux sols, aux eaux, aux plantes et aux animaux. Tom Regan, qui défend les droits de chaque animal, a parlé de fascisme environnemental à propos d'une morale qui fait passer la communauté d'abord ; J. Baird Callicott, qui a repris celle de Leopold, a ensuite soutenu que chaque membre compte aussi. L'histoire des cerfs a été contestée à son tour : elle avait quitté les manuels à la fin du XXe siècle, avant qu'une étude de l'âge des trembles du plateau de Kaibab, en 2006, n'aille dans le sens d'un broutage intense dans les années 1920, avec une part d'incertitude."
+    sources: [brennan-lo-2021, regan-1983, binkley-2006]
+  today:
+    text:
+      en: "Where the wolf is gone, someone else has to hold back the deer: hunters shoot them, and in Flanders the advice for young trees is a fence at least 1.80 metres high. In 2025 a single wolf broke into pastures seventeen times in Wuustwezel, near Antwerp, and one sheep farmer ended up with a fence of the same height. The same year the European Union moved the species from strict protection to protection: a country may now allow some hunting, as long as the wolves stay in good condition. Flanders adopted the change in November 2026 and still allows no hunting. Whether a few wolves can hold deer back where people hunt, build and drive, ecologists aren't sure. Leopold wrote about American mountains; the fences, and who pays for them, are our question."
+      fr: "Là où le loup a disparu, quelqu'un d'autre doit contenir les cerfs et les chevreuils : des chasseurs en abattent et, en Flandre, on conseille d'entourer les jeunes arbres d'une clôture d'au moins 1,80 mètre. En 2025, une seule louve est entrée dix-sept fois dans des pâtures à Wuustwezel, près d'Anvers, et un éleveur de moutons a fini par monter une clôture de la même hauteur. La même année, l'Union européenne a fait passer l'espèce de la protection stricte à la protection : un pays peut désormais autoriser une certaine chasse, tant que les loups restent en bon état de conservation. La Flandre a adopté ce changement en novembre 2026 et n'autorise toujours pas la chasse. Quelques loups peuvent-ils contenir les cerfs là où l'on chasse, construit et roule ? Les écologues n'en sont pas sûrs. Leopold parlait de montagnes américaines ; les clôtures, et qui les paie, sont notre question."
+    sources: [anb-2022, vrt-2026-emma, eu-2025-1237, anb-2025, belga-2026, kuijper-2016]
   seeds:
     - seed: land-ethic
       text:
@@ -20,8 +44,8 @@
       source: leopold-1949
     - seed: thinking-like-a-mountain
       text:
-        en: "Kill the wolves and the deer strip the slope: only the mountain has lived long enough to know."
-        fr: "Tuez les loups, et les cerfs dénudent le versant : seule la montagne a vécu assez longtemps pour le savoir."
+        en: "Kill the wolves, and the deer may strip the slope: only the mountain has lived long enough to judge a wolf."
+        fr: "Tuez les loups, et les cerfs risquent de dénuder le versant : seule la montagne a vécu assez longtemps pour juger un loup."
       source: leopold-1949
     - seed: biotic-community
       text:
@@ -32,7 +56,7 @@
     text: "A thing is right when it tends to preserve the integrity, stability, and beauty of the biotic community."
     lang: en
     source: leopold-1949
-    pages: "The Land Ethic"
+    pages: "The Land Ethic, pp. 224-225"
     gloss: {fr: "Une chose est juste lorsqu'elle tend à préserver l'intégrité, la stabilité et la beauté de la communauté biotique."}
   works:
     - {id: leopold-1933, year: 1933, title: Game Management}

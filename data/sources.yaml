@@ -486,3 +486,692 @@
   title: "Per capita CO₂ emissions"
   in: "ourworldindata.org"
   url: https://ourworldindata.org/grapher/co-emissions-per-capita
+
+- id: flader-2012
+  by: {en: "Susan L. Flader", fr: "Susan L. Flader"}
+  short: "Flader"
+  year: 2012
+  kind: article
+  title: "Searching for Aldo Leopold's Green Fire"
+  in: "Forest History Today, Fall 2012"
+  url: https://foresthistory.org/wp-content/uploads/2016/12/2012-Fall_Flader_AldoLeopold-green-fire.pdf
+
+- id: rolston-2015
+  by: {en: "Holmes Rolston III", fr: "Holmes Rolston III"}
+  short: "Rolston"
+  year: 2015
+  kind: article
+  title: "Rediscovering and Rethinking Leopold's Green Fire"
+  in: "Environmental Ethics 37"
+  url: https://mountainscholar.org/bitstream/10217/178142/1/FACF_Rolston_Rediscovering-RethinkingGreenFire.pdf
+
+- id: wilderness-net-leopold
+  by: {en: "Wilderness Connect, University of Montana", fr: "Wilderness Connect, université du Montana"}
+  short: "Wilderness Connect"
+  year: 2026
+  kind: article
+  title: "Aldo Leopold, with a chronology"
+  in: "wilderness.net, read in December 2026"
+  url: https://wilderness.net/learn-about-wilderness/people/aldo-leopold.php
+
+- id: binkley-2006
+  by: {en: "Dan Binkley, Margaret Moore, William Romme, Peter Brown", fr: "Dan Binkley, Margaret Moore, William Romme, Peter Brown"}
+  short: "Binkley et al."
+  year: 2006
+  kind: article
+  title: "Was Aldo Leopold Right about the Kaibab Deer Herd?"
+  in: "Ecosystems 9"
+  url: https://doi.org/10.1007/s10021-005-0100-z
+
+- id: brennan-lo-2021
+  by: {en: "Andrew Brennan, Norva Y. S. Lo", fr: "Andrew Brennan, Norva Y. S. Lo"}
+  short: "Brennan, Lo"
+  year: 2021
+  kind: article
+  title: "Environmental Ethics"
+  in: "Stanford Encyclopedia of Philosophy"
+  url: https://plato.stanford.edu/entries/ethics-environmental/
+
+- id: kuijper-2016
+  by: {en: "Dries Kuijper et al.", fr: "Dries Kuijper et al."}
+  short: "Kuijper et al."
+  year: 2016
+  kind: article
+  title: "Paws without claws? Ecological effects of large carnivores in anthropogenic landscapes"
+  in: "Proceedings of the Royal Society B 283"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5095381
+
+- id: anb-2022
+  by: {en: "Agency for Nature and Forests, Flanders", fr: "Agence flamande de la nature et des forêts"}
+  short: "Natuur en Bos"
+  year: 2022
+  kind: report
+  title: "(Samen)leven met reeën"
+  in: leaflet
+  url: https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reeen.pdf
+
+- id: anb-2025
+  by: {en: "Agency for Nature and Forests, Flanders", fr: "Agence flamande de la nature et des forêts"}
+  short: "Natuur en Bos"
+  year: 2025
+  kind: report
+  title: "Q&A, Actualiteit wolf en pony"
+  in: "4 September 2025"
+  url: https://natuurenbos.be/sites/default/files/2025-09/Q%26A_Actualiteit_wolf_Limburg_20250909_V2.0.pdf
+
+- id: vrt-2026-emma
+  by: {en: "VRT NWS", fr: "VRT NWS"}
+  short: "VRT NWS"
+  year: 2026
+  kind: article
+  title: "“Emma verdeelt onze gemeenschap”: Wuustwezel worstelt met wolvin, die vorig jaar 17 keer toesloeg"
+  in: "30 April 2026"
+  url: https://www.vrt.be/vrtnws/nl/2026/04/30/wolvin-emma-wuustwezel-hoogste-aantal-schadegevallen-vlaanderen/
+
+- id: eu-2025-1237
+  by: {en: "European Parliament and Council", fr: "Parlement européen et Conseil"}
+  short: "European Union"
+  year: 2025
+  kind: report
+  title: "Directive (EU) 2025/1237 on the protection status of the wolf"
+  in: "Official Journal of the European Union"
+  url: https://eur-lex.europa.eu/eli/dir/2025/1237/oj
+
+- id: belga-2026
+  by: {en: "Belga", fr: "Belga"}
+  short: "Belga"
+  year: 2026
+  kind: article
+  title: "La Flandre transpose la directive qui abaisse le statut de protection du loup"
+  in: "La DH, 27 November 2026"
+  url: https://www.dhnet.be/dernieres-depeches/2026/11/27/la-flandre-transpose-la-directive-qui-abaisse-le-statut-de-protection-du-loup-FQOQIJNLQVAYRHZ5MU6NDZK4D4/
+
+- id: oncken-1888
+  by: {en: "August Oncken (ed.)", fr: "Auguste Oncken (éd.)"}
+  short: "Oncken"
+  year: 1888
+  kind: book
+  title: "Œuvres économiques et philosophiques de F. Quesnay, with the eulogies and the memoirs of his contemporaries"
+  url: https://archive.org/details/oeuvresconomiq00ques
+
+- id: monroe-1923
+  by: {en: "Arthur Eli Monroe (ed.)", fr: "Arthur Eli Monroe (éd.)"}
+  short: "Monroe"
+  year: 1923
+  kind: book
+  title: "Early Economic Thought (Quesnay, Tableau économique, pp. 336-348)"
+  url: https://www.marxists.org/reference/subject/economics/quesnay/1759/tableau.htm
+
+- id: mirabeau-1763
+  by: {en: "Marquis de Mirabeau, with François Quesnay", fr: "Marquis de Mirabeau, avec François Quesnay"}
+  short: "Mirabeau"
+  year: 1763
+  kind: book
+  title: "Philosophie rurale"
+  url: https://archive.org/details/philosophieruralmira
+
+- id: smith-1776
+  by: {en: "Adam Smith", fr: "Adam Smith"}
+  short: "Smith"
+  year: 1776
+  kind: book
+  title: "The Wealth of Nations, book IV, chapter IX"
+  url: https://www.gutenberg.org/ebooks/3300
+
+- id: kaplan-1982
+  by: {en: "Steven L. Kaplan", fr: "Steven L. Kaplan"}
+  short: "Kaplan"
+  year: 1982
+  kind: article
+  title: "The Famine Plot Persuasion in Eighteenth-Century France"
+  in: "Transactions of the American Philosophical Society 72(3)"
+  url: https://www.jstor.org/stable/1006370
+
+- id: kohli-2001
+  by: {en: "Martin C. Kohli", fr: "Martin C. Kohli"}
+  short: "Kohli"
+  year: 2001
+  kind: article
+  title: "The Leontief-BLS partnership: a new framework for measurement"
+  in: "Monthly Labor Review, June 2001"
+  url: https://www.bls.gov/opub/mlr/2001/06/art3full.pdf
+
+- id: ribeiro-cantarino-2016
+  by: {en: "Fernando Ribeiro, Nelson Mendes Cantarino", fr: "Fernando Ribeiro, Nelson Mendes Cantarino"}
+  short: "Ribeiro, Cantarino"
+  year: 2016
+  kind: article
+  title: "From Physiology to Political Economy: Quesnay's Intellectual Itinerary towards the Tableau Économique"
+  in: "Brazilian Journal of Political Economy 36(2)"
+  url: https://periodicos.fgv.br/bjpe/article/view/95176
+
+- id: muller-2024
+  by: {en: "Leonardo André Paes Müller", fr: "Leonardo André Paes Müller"}
+  short: "Müller"
+  year: 2024
+  kind: article
+  title: "Economia política como medicina. A demonstração anatômica fisiocrata na Filosofia Rural"
+  in: "Estudos Econômicos 54(1)"
+  url: https://revistas.usp.br/ee/article/download/214261/203511/700689
+
+- id: eurostat-agri-2026
+  by: {en: "Eurostat", fr: "Eurostat"}
+  short: "Eurostat"
+  year: 2026
+  kind: article
+  title: "Key figures on food chain – agriculture's value added"
+  in: "Eurostat news, 23 February 2026"
+  url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260223-1
+
+- id: eurostat-jobs-2026
+  by: {en: "Eurostat", fr: "Eurostat"}
+  short: "Eurostat"
+  year: 2026
+  kind: report
+  title: "Employment by main industry, national accounts (nama_10_a10_e)"
+  in: "data for 2024, updated on 18 December 2026"
+  url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10_e/default/table
+
+- id: nobel-ostrom-bio
+  by: {en: "Elinor Ostrom", fr: "Elinor Ostrom"}
+  short: "Ostrom"
+  year: 2009
+  kind: article
+  title: "Elinor Ostrom: Biographical"
+  in: "nobelprize.org"
+  url: https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/biographical/
+
+- id: nobel-2009-ostrom
+  by: {en: "Nobel Prize", fr: "Prix Nobel"}
+  short: "Nobel Prize"
+  year: 2009
+  kind: article
+  title: "Elinor Ostrom: Facts"
+  in: "nobelprize.org"
+  url: https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/
+
+- id: nobel-women
+  by: {en: "Nobel Prize", fr: "Prix Nobel"}
+  short: "Nobel Prize"
+  year: 2026
+  kind: article
+  title: "Nobel Prize awarded women"
+  in: "nobelprize.org"
+  url: https://www.nobelprize.org/prizes/lists/nobel-prize-awarded-women/
+
+- id: peris-2015
+  by: {en: "Tomás Peris-Albentosa", fr: "Tomás Peris-Albentosa"}
+  short: "Peris-Albentosa"
+  year: 2015
+  kind: article
+  title: "Las huertas valencianas: la necesaria actualización de los postulados de Maass, Glick y Ostrom"
+  in: "Agricultura, Sociedad y Desarrollo 12(3), pp. 349-383"
+  url: https://www.redalyc.org/pdf/3605/360543277005.pdf
+
+- id: garrido-2011
+  by: {en: "Samuel Garrido", fr: "Samuel Garrido"}
+  short: "Garrido"
+  year: 2011
+  kind: article
+  title: "Las instituciones de riego en la España del este. Una reflexión a la luz de la obra de Elinor Ostrom"
+  in: "Historia Agraria 53, pp. 13-42"
+  url: https://ideas.repec.org/a/seh/journl/y2011i53maprilp13-42.html
+
+- id: isere-2026
+  by: {en: "Prefecture of Isère", fr: "Préfecture de l'Isère"}
+  short: "Prefecture of Isère"
+  year: 2026
+  kind: report
+  title: "Arrêté n° 38-2026-08-20-00004 relatif à la situation de sécheresse du territoire isérois"
+  in: "20 August 2026"
+  url: https://www.saintpierredechartreuse.fr/uploads/6222/ap-n38-2026-08-20-00004.pdf
+
+- id: mapa-2026
+  by: {en: "Spanish Ministry of Agriculture", fr: "Ministère espagnol de l'Agriculture"}
+  short: "Spanish Ministry of Agriculture"
+  year: 2026
+  kind: article
+  title: "El Ministerio de Agricultura, Pesca y Alimentación invierte 5,2 millones de euros en los trabajos de recuperación de las acequias del Tribunal de las Aguas de Valencia"
+  in: "press release, 17 February 2026"
+  url: https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-02-17-seaa-b-garc-a-tribunal-de-las-aguas-dana-.pdf
+
+- id: simon-vita
+  by: {en: "Julian L. Simon", fr: "Julian L. Simon"}
+  short: "Simon"
+  year: 1998
+  kind: article
+  title: "Curriculum Vitae"
+  in: "juliansimon.com"
+  url: https://www.juliansimon.com/vita.html
+
+- id: simon-bet-1995
+  by: {en: "Julian L. Simon", fr: "Julian L. Simon"}
+  short: "Simon"
+  year: 1995
+  kind: article
+  title: "Betting All Human Welfare Will Improve"
+  in: "juliansimon.com"
+  url: https://www.juliansimon.com/writings/Articles/EHRLICH6.txt
+
+- id: regis-1997
+  by: {en: "Ed Regis", fr: "Ed Regis"}
+  short: "Regis"
+  year: 1997
+  kind: article
+  title: "The Doomslayer"
+  in: "Wired 5.02, February 1997"
+  url: https://www.wired.com/1997/02/the-doomslayer-2/
+
+- id: wattenberg-1998
+  by: {en: "Ben Wattenberg", fr: "Ben Wattenberg"}
+  short: "Wattenberg"
+  year: 1998
+  kind: article
+  title: "Malthus, Watch Out"
+  in: "The Wall Street Journal, 11 February 1998, reprinted on juliansimon.com"
+  url: https://www.juliansimon.com/appreciation.html
+
+- id: daly-1982
+  by: {en: "Herman E. Daly", fr: "Herman E. Daly"}
+  short: "Daly"
+  year: 1982
+  kind: article
+  title: "Review of The Ultimate Resource"
+  in: "Bulletin of the Atomic Scientists, January 1982, reprinted at the end of a reply by David McDonagh"
+  url: https://la-articles.org.uk/replytodaly.htm
+
+- id: ehrlich-schneider-1995
+  by: {en: "Paul Ehrlich, Stephen Schneider", fr: "Paul Ehrlich, Stephen Schneider"}
+  short: "Ehrlich, Schneider"
+  year: 1995
+  kind: article
+  title: "Fifteen trends offered as a bet"
+  in: "reproduced by Bryan Caplan, Econlib"
+  url: https://www.econlib.org/?p=10319
+
+- id: kiel-2010
+  by: {en: "Katherine Kiel, Victor Matheson, Kevin Golembiewski", fr: "Katherine Kiel, Victor Matheson, Kevin Golembiewski"}
+  short: "Kiel et al."
+  year: 2010
+  kind: article
+  title: "Luck or skill? An examination of the Ehrlich-Simon bet"
+  in: "Ecological Economics 69(7)"
+  url: https://doi.org/10.1016/j.ecolecon.2010.03.007
+
+- id: pooley-2020
+  by: {en: "Gale Pooley, Marian Tupy", fr: "Gale Pooley, Marian Tupy"}
+  short: "Pooley, Tupy"
+  year: 2020
+  kind: article
+  title: "Luck or insight? The Simon-Ehrlich bet re-examined"
+  in: "Economic Affairs 40(2)"
+  url: https://ideas.repec.org/a/bla/ecaffa/v40y2020i2p277-280.html
+
+- id: emmett-2022
+  by: {en: "Ross B. Emmett, Jesse Grabowski", fr: "Ross B. Emmett, Jesse Grabowski"}
+  short: "Emmett, Grabowski"
+  year: 2022
+  kind: article
+  title: "The Long View of “The Bet”"
+  in: "Arizona State University, note on their article in Ecological Economics 193"
+  url: https://csel.asu.edu/research/publications/January-2022-research-note
+
+- id: ritchie-2025
+  by: {en: "Hannah Ritchie", fr: "Hannah Ritchie"}
+  short: "Ritchie"
+  year: 2025
+  kind: article
+  title: "Who would have won the Simon-Ehrlich bet over different decades, and what do long-term prices tell us about resource scarcity?"
+  in: "Our World in Data, 6 January 2025"
+  url: https://ourworldindata.org/simon-ehrlich-bet
+
+- id: desrochers-2021
+  by: {en: "Pierre Desrochers, Vincent Geloso, Joanna Szurmak", fr: "Pierre Desrochers, Vincent Geloso, Joanna Szurmak"}
+  short: "Desrochers et al."
+  year: 2021
+  kind: article
+  title: "Care to Wager Again? An Appraisal of Paul Ehrlich's Counterbet Offer to Julian Simon"
+  in: "Social Science Quarterly 102(2)"
+  url: https://ideas.repec.org/a/bla/socsci/v102y2021i2p786-807.html
+
+- id: worldbank-life
+  by: {en: "World Bank", fr: "Banque mondiale"}
+  short: "World Bank"
+  year: 2026
+  kind: article
+  title: "Life expectancy at birth, total (years), World"
+  in: "World Development Indicators, read in December 2026"
+  url: https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+
+- id: gistemp-v4
+  by: {en: "NASA Goddard Institute for Space Studies", fr: "NASA, Goddard Institute for Space Studies"}
+  short: "NASA GISS"
+  year: 2026
+  kind: article
+  title: "GISS Surface Temperature Analysis (GISTEMP v4)"
+  in: "read in December 2026"
+  url: https://data.giss.nasa.gov/gistemp/
+
+- id: ec-ets-2005
+  by: {en: "European Commission", fr: "Commission européenne"}
+  short: "European Commission"
+  year: 2026
+  kind: article
+  title: "Development of EU ETS (2005-2020)"
+  in: "climate.ec.europa.eu, read in December 2026"
+  url: https://climate.ec.europa.eu/areas-action/carbon-markets/eu-emissions-trading-system-eu-ets/development-eu-ets-2005-2020_en
+
+- id: despret-2004
+  by: {en: "Vinciane Despret", fr: "Vinciane Despret"}
+  short: "Despret"
+  year: 2004
+  kind: article
+  title: "Biographie Vinciane Despret"
+  in: "autobiographical note for the publisher Elèuthera, 15 April 2004"
+  url: https://eleuthera.it/files/materiali/Biographie%20Vinciane%20Despret.pdf
+
+- id: villette-2007
+  by: {en: "La Villette", fr: "La Villette"}
+  short: "La Villette"
+  year: 2007
+  kind: article
+  title: "Bêtes et hommes"
+  in: "presentation of the exhibition, 11 September 2007 to 20 January 2008, on the site of the Fondation Droit Animal"
+  url: https://www.fondation-droit-animal.org/documents/LFDA_Expo_betes_et_hommes.pdf
+
+- id: academie-despret
+  by: {en: "Académie française", fr: "Académie française"}
+  short: "Académie française"
+  year: 2021
+  kind: article
+  title: "Vinciane Despret"
+  in: "academie-francaise.fr, Grand Prix Moron 2021"
+  url: https://www.academie-francaise.fr/vinciane-despret
+
+- id: pompidou-despret
+  by: {en: "Centre Pompidou", fr: "Centre Pompidou"}
+  short: "Centre Pompidou"
+  year: 2021
+  kind: article
+  title: "Vinciane Despret, une philosophe chez les bêtes"
+  in: "Magazine du Centre Pompidou"
+  url: https://www.centrepompidou.fr/fr/magazine/article/vinciane-despret-une-philosophe-chez-les-betes
+
+- id: mcconnell-2022
+  by: {en: "Anne McConnell", fr: "Anne McConnell"}
+  short: "McConnell"
+  year: 2022
+  kind: article
+  title: "A Is for Anecdotes, Amateurs, and Anomalies: Vinciane Despret's Case for Exceptional Interspecies Relations"
+  in: "Humanities 11(1), 20"
+  url: https://www.mdpi.com/2076-0787/11/1/20
+
+- id: anderson-2016
+  by: {en: "Ellie Anderson", fr: "Ellie Anderson"}
+  short: "Anderson"
+  year: 2016
+  kind: article
+  title: "A Parrot Might Talk Back"
+  in: "Postmodern Culture 26(2)"
+  url: https://pomoculture.org/?p=9507
+
+- id: alberts-2019
+  by: {en: "Susan C. Alberts", fr: "Susan C. Alberts"}
+  short: "Alberts"
+  year: 2019
+  kind: article
+  title: "Social influences on survival and reproduction: Insights from a long-term study of wild baboons"
+  in: "Journal of Animal Ecology 88(1), pp. 47-66"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6340732
+
+- id: amboseli-nd
+  by: {en: "Amboseli Baboon Research Project", fr: "Amboseli Baboon Research Project"}
+  short: "Amboseli Baboon Research Project"
+  year: 2026
+  kind: article
+  title: "Social lives"
+  in: "University of Notre Dame, read on 26 December 2026"
+  url: https://amboselibaboons.nd.edu/about-baboons/baboon-social-life/
+
+- id: mech-1999
+  by: {en: "L. David Mech", fr: "L. David Mech"}
+  short: "Mech"
+  year: 1999
+  kind: article
+  title: "Alpha status, dominance, and division of labor in wolf packs"
+  in: "Canadian Journal of Zoology 77(8), pp. 1196-1203"
+  url: https://pubs.usgs.gov/publication/1001725
+
+- id: dogstrust
+  by: {en: "Dogs Trust", fr: "Dogs Trust"}
+  short: "Dogs Trust"
+  year: 2026
+  kind: article
+  title: "Dominance theory"
+  in: "dogstrust.org.uk, read on 26 December 2026"
+  url: https://www.dogstrust.org.uk/dog-advice/training/techniques/dominance-theory
+
+- id: mouffe-2000
+  by: {en: "Chantal Mouffe", fr: "Chantal Mouffe"}
+  short: "Mouffe"
+  year: 2000
+  kind: report
+  title: "Deliberative Democracy or Agonistic Pluralism"
+  in: "Institute for Advanced Studies, Vienna, Political Science Series 72"
+  url: https://irihs.ihs.ac.at/id/eprint/1312/
+
+- id: mouffe-2023
+  by: {en: "Chantal Mouffe", fr: "Chantal Mouffe"}
+  short: "Mouffe"
+  year: 2023
+  kind: article
+  title: "La gauche face au nouveau régime climatique"
+  in: "Le Grand Continent, 3 November 2023"
+  url: https://legrandcontinent.eu/fr/2023/11/03/la-gauche-face-au-nouveau-regime-climatique/
+
+- id: kuleuven-2019
+  by: {en: "KU Leuven", fr: "KU Leuven"}
+  short: "KU Leuven"
+  year: 2019
+  kind: article
+  title: "Chantal Mouffe, defiant political thinker: “Don't simply dismiss populism”"
+  in: "KU Leuven News"
+  url: https://nieuws.kuleuven.be/en/content/2019/patronsaintsday-chantal-mouffe
+
+- id: machin-2022
+  by: {en: "Amanda Machin", fr: "Amanda Machin"}
+  short: "Machin"
+  year: 2022
+  kind: article
+  title: "Chantal Mouffe: “The climate movement must be politicised”"
+  in: "Democracy in Action, University of Agder, 28 October 2022"
+  url: https://democracy.uia.no/mouffe-interview-green-democratic-revolution/
+
+- id: albin-michel-2023
+  by: {en: "Albin Michel", fr: "Albin Michel"}
+  short: "Albin Michel"
+  year: 2023
+  kind: article
+  title: "La Révolution démocratique verte"
+  in: "publisher's page"
+  url: https://www.albin-michel.fr/la-revolution-democratique-verte-9782226478559
+
+- id: selk-2026
+  by: {en: "Veith Selk", fr: "Veith Selk"}
+  short: "Selk"
+  year: 2026
+  kind: article
+  title: "Less Is More. A Response to Chantal Mouffe"
+  in: "Journal of Political Sociology 4(1), pp. 144-151"
+  url: https://doi.org/10.54195/jps.26297
+
+- id: rozenburg-2026
+  by: {en: "Max P. Rozenburg and Philipp Degens", fr: "Max P. Rozenburg et Philipp Degens"}
+  short: "Rozenburg and Degens"
+  year: 2026
+  kind: article
+  title: "The Limits of Populism in the Face of Planetary Boundaries: A Response to Mouffe"
+  in: "Journal of Political Sociology 4(1), pp. 135-143"
+  url: https://doi.org/10.54195/jps.24488
+
+- id: eurobarometer-2025
+  by: {en: "European Commission", fr: "Commission européenne"}
+  short: "European Commission"
+  year: 2025
+  kind: report
+  title: "Climate change, Special Eurobarometer 565"
+  in: "question QD10, pp. 80-81"
+  url: https://climate.ec.europa.eu/citizens-stakeholders/citizen-support-climate-action_en
+
+- id: agence-europe-2026
+  by: {en: "Agence Europe", fr: "Agence Europe"}
+  short: "Agence Europe"
+  year: 2026
+  kind: article
+  title: "Poland, Hungary, Czech Republic and Slovakia call for postponement of ETS2 launch until 2030"
+  in: "bulletin 13989/14, November 2026"
+  url: https://agenceurope.eu/en/bulletin/article/13989/14/poland-hungary-czech-republic-and-slovakia-call-for-postponement-of-ets2-launch-until-2030
+
+- id: euronews-four-2026
+  by: {en: "Euronews", fr: "Euronews"}
+  short: "Euronews"
+  year: 2026
+  kind: article
+  title: "Visegrad leaders demand delay to ETS2, piling pressure on EU's carbon market"
+  in: "24 November 2026"
+  url: https://euronews.com/2026/11/24/visegrad-leaders-demand-delay-to-ets2-piling-pressure-on-eus-carbon-market
+
+- id: euronews-eight-2026
+  by: {en: "Euronews", fr: "Euronews"}
+  short: "Euronews"
+  year: 2026
+  kind: article
+  title: "Eight EU countries join forces to defend carbon market against calls for delay"
+  in: "23 November 2026"
+  url: https://www.euronews.com/2026/11/23/eight-eu-countries-join-forces-to-defend-carbon-market-against-calls-for-delay
+
+- id: brand-bio
+  by: {en: "Stewart Brand", fr: "Stewart Brand"}
+  short: "Brand"
+  year: 2013
+  kind: article
+  title: "Bio"
+  in: "sb.longnow.org, updated May 2013"
+  url: https://sb.longnow.org/SB_homepage/Bio.html
+
+- id: brand-1976
+  by: {en: "Stewart Brand", fr: "Stewart Brand"}
+  short: "Brand"
+  year: 1976
+  kind: chapter
+  title: "“Whole earth” origin"
+  in: "written in 1976 for The Sixties, edited by Lynda Obst and Rolling Stone; author's site"
+  url: https://sb.longnow.org/SB_homepage/WholeEarth_buton.html
+
+- id: brand-2010
+  by: {en: "Stewart Brand", fr: "Stewart Brand"}
+  short: "Brand"
+  year: 2010
+  kind: chapter
+  title: "Afterword"
+  in: "Whole Earth Discipline, paperback, Penguin; online edition"
+  url: https://discipline.longnow.org/DISCIPLINE_footnotes/Afterword.html
+
+- id: kabil-2018
+  by: {en: "Ahmed Kabil", fr: "Ahmed Kabil"}
+  short: "Kabil"
+  year: 2018
+  kind: article
+  title: "Seeing the Whole Earth From Space Changed Everything"
+  in: "The Long Now Foundation, 29 May 2018"
+  url: https://longnow.org/ideas/whole-earth-overview-effect/
+
+- id: longnow-2026
+  by: {en: "The Long Now Foundation", fr: "The Long Now Foundation"}
+  short: "Long Now"
+  year: 2026
+  kind: article
+  title: "The Essential Art of Civilization"
+  in: "extract from Maintenance: Of Everything, Part One, Stripe Press"
+  url: https://longnow.org/ideas/the-essential-art-of-civilization/
+
+- id: lovins-2009
+  by: {en: "Amory B. Lovins", fr: "Amory B. Lovins"}
+  short: "Lovins"
+  year: 2009
+  kind: report
+  title: "Four Nuclear Myths: A commentary on Stewart Brand’s Whole Earth Discipline and on similar writings"
+  in: "Rocky Mountain Institute, 13 October 2009"
+  url: https://rmi.org/wp-content/uploads/2017/05/2009-09_FourNuclearMyths.pdf
+
+- id: monbiot-2010
+  by: {en: "George Monbiot, Stewart Brand", fr: "George Monbiot, Stewart Brand"}
+  short: "Monbiot, Brand"
+  year: 2010
+  kind: article
+  title: "Correspondence with Stewart Brand"
+  in: "monbiot.com, November 2010"
+  url: https://www.monbiot.com/2010/11/06/correspondence-with-stewart-brand/
+
+- id: hayes-2009
+  by: {en: "Denis Hayes", fr: "Denis Hayes"}
+  short: "Hayes"
+  year: 2009
+  kind: article
+  title: "An Environmental Provocateur"
+  in: "Stanford Social Innovation Review 8(1)"
+  url: https://ssir.org/books/reviews/entry/whole_earth_discipline_stewart_brand
+
+- id: tercek-2013
+  by: {en: "Mark Tercek, Stewart Brand", fr: "Mark Tercek, Stewart Brand"}
+  short: "Tercek, Brand"
+  year: 2013
+  kind: article
+  title: "Dialogues on the Environment: Q&A with Stewart Brand"
+  in: "marktercek.com, April 2013"
+  url: https://marktercek.com/dialogues-on-environment/stewart-brand/
+
+- id: reason-2026
+  by: {en: "Nick Gillespie, Stewart Brand", fr: "Nick Gillespie, Stewart Brand"}
+  short: "Gillespie, Brand"
+  year: 2026
+  kind: article
+  title: "Stewart Brand on Fixing Stuff, Modern Environmentalism, and the Nuclear Future"
+  in: "Reason, 16 May 2026"
+  url: https://reason.com/2026/05/16/a-new-center-of-balance/
+
+- id: ccomptes-2020
+  by: {en: "French Court of Audit", fr: "Cour des comptes"}
+  short: "Cour des comptes"
+  year: 2020
+  kind: report
+  title: "La filière EPR"
+  in: "July 2020"
+  url: https://www.ccomptes.fr/fr/documents/52261
+
+- id: edf-2024
+  by: {en: "EDF", fr: "EDF"}
+  short: "EDF"
+  year: 2024
+  kind: article
+  title: "Update on the Flamanville EPR: the reactor produces its first electrons on the national electricity grid"
+  in: "press release, 21 December 2024"
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/update-on-the-flamanville-epr-the-reactor-produces-its-first-electrons-on-the-national-electricity-grid
+
+- id: ise-2024
+  by: {en: "Fraunhofer ISE", fr: "Fraunhofer ISE"}
+  short: "Fraunhofer ISE"
+  year: 2024
+  kind: article
+  title: "Public Electricity Generation 2023: Renewable Energies Cover the Majority of German Electricity Consumption for the First Time"
+  in: "press release, January 2024"
+  url: https://www.ise.fraunhofer.de/en/press-media/press-releases/2024/public-electricity-generation-2023-renewable-energies-cover-the-majority-of-german-electricity-consumption-for-the-first-time.html
+
+- id: ise-2026
+  by: {en: "Fraunhofer ISE", fr: "Fraunhofer ISE"}
+  short: "Fraunhofer ISE"
+  year: 2026
+  kind: article
+  title: "German Public Electricity Generation in 2025: Wind and Solar Power Take the Lead"
+  in: "press release, January 2026"
+  url: https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/german-public-electricity-generation-in-2025-wind-and-solar-power-take-the-lead.html

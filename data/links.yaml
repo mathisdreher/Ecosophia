@@ -590,8 +590,8 @@
   to: stewart-brand
   type: influenced
   note:
-    en: "Brand takes from Lovelock both the image of a self-regulating Earth and the case for nuclear power."
-    fr: "Brand reprend à Lovelock à la fois l'image d'une Terre autorégulée et le plaidoyer pour le nucléaire."
+    en: "Brand takes from Lovelock the image of a self-regulating Earth and much of his alarm about the climate; Lovelock had argued for nuclear power to him long before he agreed."
+    fr: "Brand reprend à Lovelock l'image d'une Terre autorégulée et une bonne part de son inquiétude pour le climat ; Lovelock lui vantait le nucléaire bien avant qu'il ne s'y rallie."
   source: brand-2009
 
 - from: bruno-latour
@@ -665,8 +665,8 @@
   to: garrett-hardin
   type: critiqued
   note:
-    en: "Ostrom's fieldwork shows commons governed for centuries by their users, against Hardin's tragedy."
-    fr: "Les terrains d'Ostrom montrent des communs gouvernés pendant des siècles par leurs usagers, contre la tragédie de Hardin."
+    en: "The cases Ostrom gathers show commons governed for centuries by their users. Hardin's tragedy happens, she answers, where people cannot talk to each other, agree on rules and check that they are kept."
+    fr: "Les cas que réunit Ostrom montrent des communs gouvernés pendant des siècles par leurs usagers. La tragédie de Hardin se produit, répond-elle, là où les gens ne peuvent ni se parler, ni s'accorder sur des règles, ni vérifier qu'elles sont suivies."
   source: ostrom-1990
 
 - from: barry-commoner
@@ -764,8 +764,8 @@
   to: julian-simon
   type: critiqued
   note:
-    en: "Simon answers Ehrlich's population bomb point by point, and bets him that scarcity will fall."
-    fr: "Simon répond point par point à la bombe démographique d'Ehrlich, et parie avec lui que la rareté reculera."
+    en: "Simon writes against the alarm that Ehrlich raised over population, and bets him that raw materials will become cheaper."
+    fr: "Simon écrit contre l'alarme lancée par Ehrlich sur la population, et parie avec lui que les matières premières deviendront moins chères."
   source: simon-1981
 - from: julian-simon
   to: bjorn-lomborg
@@ -925,10 +925,9 @@
 - from: donna-haraway
   to: vinciane-despret
   type: dialogue
-  status: to-verify
   note:
-    en: "Both ask how knowing animals is a relation in which both sides become."
-    fr: "Toutes deux demandent comment connaître les animaux est une relation où chacun devient."
+    en: "Haraway reminds her, writes Despret, that words and ways of telling are never innocent. Both ask how knowing animals is a relation that changes both sides."
+    fr: "Haraway rappelle à Despret, qui le dit dans son livre, que les mots et les façons de raconter ne sont jamais innocents. Toutes deux demandent comment connaître les animaux est une relation qui transforme chacun."
   source: despret-2012
 - from: peter-singer
   to: elisabeth-de-fontenay
