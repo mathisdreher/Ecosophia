@@ -1616,3 +1616,228 @@
   title: "European Electricity Review 2026"
   in: "Ember, January 2026"
   url: https://ember-energy.org/latest-insights/european-electricity-review-2026/2025-at-a-glance/
+
+- id: tainter-2003
+  by: {en: "Joseph Tainter, T. F. H. Allen, Amanda Little, Thomas Hoekstra", fr: "Joseph Tainter, T. F. H. Allen, Amanda Little, Thomas Hoekstra"}
+  short: "Tainter et al."
+  year: 2003
+  kind: article
+  title: "Resource Transitions and Energy Gain: Contexts of Organization"
+  in: "Conservation Ecology 7(3)"
+  url: https://www.ecologyandsociety.org/vol7/iss3/art4/print.pdf
+
+- id: tainter-2006
+  by: {en: "Joseph Tainter", fr: "Joseph Tainter"}
+  short: "Tainter"
+  year: 2006
+  kind: article
+  title: "Social complexity and sustainability"
+  in: "Ecological Complexity 3"
+  url: https://research.fs.usda.gov/treesearch/61158
+
+- id: usu-2007
+  by: {en: "Utah State University", fr: "Université d'État de l'Utah"}
+  short: "Utah State University"
+  year: 2007
+  kind: article
+  title: "Historian, Anthropologist Named New Environment and Society Department Head"
+  in: "Utah State Today"
+  url: https://www.usu.edu/today/story/historian-anthropologist-named-new-environment-and-society-department-head
+
+- id: wp-fall-of-rome
+  by: {en: "Wikipedia", fr: "Wikipédia"}
+  short: "Wikipedia"
+  year: 2026
+  kind: article
+  title: "Historiography of the fall of the Western Roman Empire"
+  in: "read in December 2026"
+  url: https://en.wikipedia.org/wiki/Historiography_of_the_fall_of_the_Western_Roman_Empire
+
+- id: jones-1964
+  by: {en: "A. H. M. Jones", fr: "A. H. M. Jones"}
+  short: "Jones"
+  year: 1964
+  kind: book
+  title: "The Later Roman Empire, 284-602"
+  in: "Oxford, Blackwell (quoted in The New York Review of Books, 30 September 1965)"
+  url: https://www.nybooks.com/articles/1965/09/30/the-fall-of-rome/
+
+- id: butcher-2015
+  by: {en: "Kevin Butcher", fr: "Kevin Butcher"}
+  short: "Butcher"
+  year: 2015
+  kind: chapter
+  title: "Debasement and the decline of Rome"
+  in: "Studies in Ancient Coinage in Honour of Andrew Burnett, London, Spink"
+  url: https://warwick.ac.uk/classics/staff/butcher/debasement_and_decline.pdf
+
+- id: butcher-ponting-2011
+  by: {en: "Kevin Butcher, Matthew Ponting", fr: "Kevin Butcher, Matthew Ponting"}
+  short: "Butcher, Ponting"
+  year: 2011
+  kind: chapter
+  title: "The Denarius in the First Century"
+  in: "Proceedings of the XIVth International Numismatic Congress, Glasgow 2009"
+  url: https://warwick.ac.uk/fac/arts/classics/intranets/staff/butcher/butcher_ponting_complete.pdf
+
+- id: cosentino-2023
+  by: {en: "Salvatore Cosentino", fr: "Salvatore Cosentino"}
+  short: "Cosentino"
+  year: 2023
+  kind: article
+  title: "Oikoi stratiōtikoi. Open Questions on Land and Military Service in Byzantium (c. 7th–10th centuries)"
+  in: "Millennium 20"
+  url: https://doi.org/10.1515/mill-2023-0013
+
+- id: marussi-2022
+  by: {en: "Giovanna Marussi et al.", fr: "Giovanna Marussi et al."}
+  short: "Marussi et al."
+  year: 2022
+  kind: article
+  title: "A Multi-Analytical Approach on Silver-Copper Coins of the Roman Empire to Elucidate the Economy of the 3rd Century A.D."
+  in: "Molecules 27"
+  url: https://doi.org/10.3390/molecules27206903
+
+- id: directive-2019-904
+  by: {en: "European Parliament and Council", fr: "Parlement européen et Conseil"}
+  short: "European Union"
+  year: 2019
+  kind: report
+  title: "Directive (EU) 2019/904 on the reduction of the impact of certain plastic products on the environment"
+  in: "Official Journal of the European Union"
+  url: https://eur-lex.europa.eu/eli/dir/2019/904/oj
+
+- id: foster-cv
+  by: {en: "John Bellamy Foster", fr: "John Bellamy Foster"}
+  short: "Foster"
+  year: 2026
+  kind: article
+  title: "Curriculum Vitae"
+  in: "johnbellamyfoster.org"
+  url: https://johnbellamyfoster.org/curriculum-vitae/
+
+- id: mr-foster
+  by: {en: "Monthly Review Press", fr: "Monthly Review Press"}
+  short: "Monthly Review Press"
+  year: 2026
+  kind: article
+  title: "Marx's Ecology"
+  in: "monthlyreview.org"
+  url: https://monthlyreview.org/9781583670125/
+
+- id: notable-foster
+  by: {en: "Notable People Project", fr: "Notable People Project"}
+  short: "Notable People Project"
+  year: 2026
+  kind: article
+  title: "John Bellamy Foster"
+  in: "notablepeopleproject.org"
+  url: https://notablepeopleproject.org/john_bellamy_foster
+
+- id: marx-1894
+  by: {en: "Karl Marx", fr: "Karl Marx"}
+  short: "Marx"
+  year: 1894
+  kind: book
+  title: {en: "Capital, volume 3, chapter 47", fr: "Le Capital, livre III, chapitre 47"}
+  in: "edited by Friedrich Engels"
+  url: https://www.marxists.org/archive/marx/works/1894-c3/ch47.htm
+
+- id: schneider-mcmichael-2010
+  by: {en: "Mindi Schneider and Philip McMichael", fr: "Mindi Schneider et Philip McMichael"}
+  short: "Schneider and McMichael"
+  year: 2010
+  kind: article
+  title: "Deepening, and repairing, the metabolic rift"
+  in: "The Journal of Peasant Studies 37(3), pp. 461-484"
+  url: https://doi.org/10.1080/03066150.2010.494371
+
+- id: moore-2017
+  by: {en: "Jason W. Moore", fr: "Jason W. Moore"}
+  short: "Moore"
+  year: 2017
+  kind: article
+  title: "Metabolic rift or metabolic shift? Dialectics, nature, and the world-historical method"
+  in: "Theory and Society 46, pp. 285-318"
+  url: https://doi.org/10.1007/s11186-017-9290-6
+
+- id: bnf-foster-2024
+  by: {en: "Bibliothèque nationale de France", fr: "Bibliothèque nationale de France"}
+  short: "BnF"
+  year: 2024
+  kind: article
+  title: "Marx écologiste, John Bellamy Foster"
+  in: "Catalogue général"
+  url: https://catalogue.bnf.fr/ark:/12148/cb47590142c
+
+- id: scrreen-2023
+  by: {en: "SCRREEN2 project", fr: "Projet SCRREEN2"}
+  short: "SCRREEN2"
+  year: 2023
+  kind: report
+  title: "Factsheet: phosphate rock and phosphorus"
+  in: "EU Horizon 2020 programme"
+  url: https://scrreen.eu/wp-content/uploads/2024/01/SCRREEN2_factsheets_PHOSPHATE-update2.pdf
+
+- id: esculier-barles-2019
+  by: {en: "Fabien Esculier and Sabine Barles", fr: "Fabien Esculier et Sabine Barles"}
+  short: "Esculier and Barles"
+  year: 2019
+  kind: chapter
+  title: "Past and Future Trajectories of Human Excreta Management Systems: Paris in the Nineteenth to Twenty-First Centuries"
+  in: "The Seine River Basin, Springer"
+  url: https://doi.org/10.1007/698_2019_407
+
+- id: bafu-boues
+  by: {en: "Swiss Federal Office for the Environment", fr: "Office fédéral de l'environnement (Suisse)"}
+  short: "Swiss Federal Office for the Environment"
+  year: 2026
+  kind: article
+  title: "Klärschlamm"
+  in: "bafu.admin.ch"
+  url: https://www.bafu.admin.ch/de/klaerschlamm
+
+- id: uba-2025
+  by: {en: "German Environment Agency", fr: "Agence allemande de l'environnement"}
+  short: "German Environment Agency"
+  year: 2025
+  kind: article
+  title: "Phosphorrückgewinnung aus Klärschlamm auf Abwassergebühr umlegbar"
+  in: "umweltbundesamt.de, 8 October 2025"
+  url: https://www.umweltbundesamt.de/themen/phosphorrueckgewinnung-aus-klaerschlamm-auf
+
+- id: cleanthinking-2026
+  by: {en: "Martin Jendrischik", fr: "Martin Jendrischik"}
+  short: "Jendrischik"
+  year: 2026
+  kind: article
+  title: "Betreiber großer Kläranlagen müssen ab 2029 Phosphor zurückgewinnen"
+  in: "cleanthinking.de, 4 November 2026"
+  url: https://www.cleanthinking.de/phosphor-recycling/
+
+- id: bwb-2014
+  by: {en: "Berliner Wasserbetriebe", fr: "Berliner Wasserbetriebe"}
+  short: "Berliner Wasserbetriebe"
+  year: 2014
+  kind: article
+  title: "Nachhaltig gärtnern mit Berliner Pflanze"
+  in: "press release, 10 April 2014"
+  url: https://www.bwb.de/de/pressemitteilungen-2010-2014_14073.php
+
+- id: berlin-2013
+  by: {en: "Senate of Berlin", fr: "Sénat de Berlin"}
+  short: "Senate of Berlin"
+  year: 2013
+  kind: report
+  title: "Klärschlammentsorgung: Anfallmengen und Entsorgung"
+  in: "berlin.de, figures for 2013"
+  url: https://www.berlin.de/sen/uvk/umwelt/kreislaufwirtschaft/service/gewerbetreibende/klaerschlamm/anfallmengen-und-entsorgung/
+
+- id: dwa-bayern-2026
+  by: {en: "DWA, Bavarian branch", fr: "DWA, section de Bavière"}
+  short: "DWA"
+  year: 2026
+  kind: article
+  title: "Themenschwerpunkt Phosphorrückgewinnung"
+  in: "dwa-bayern.de"
+  url: https://www.dwa-bayern.de/de/themenschwerpunkt-phosphorrueckgewinnung.html
