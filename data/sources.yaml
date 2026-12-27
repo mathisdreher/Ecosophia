@@ -319,6 +319,48 @@
   title: "Infringements package, September 2026"
   url: https://ec.europa.eu/commission/presscorner/detail/en/inf_26_1834
 
+- id: cso-2026
+  by: {en: "Central Statistics Office, Ireland", fr: "Central Statistics Office, Irlande"}
+  short: CSO
+  year: 2026
+  kind: report
+  title: "Data Centres Metered Electricity Consumption 2025"
+  url: https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/
+
+- id: paris-2025
+  by: {en: "City of Paris", fr: "Ville de Paris"}
+  short: City of Paris
+  year: 2025
+  kind: report
+  title: "Votation du 23 mars : piétonniser et végétaliser 500 nouvelles rues"
+  url: https://www.paris.fr/pages/nouvelle-votation-rendez-vous-aux-urnes-le-23-mars-2025-29900
+
+- id: be-7bis-2024
+  by: {en: "Belgium", fr: "Belgique"}
+  short: Constitution of Belgium
+  year: 2024
+  kind: report
+  title: "Constitution, article 7bis, revision of 15 May 2024"
+  url: https://constituteproject.org/constitution/Belgium_2025
+
+- id: ree-2026
+  by: {en: "Red Eléctrica, before the Spanish Congress", fr: "Red Eléctrica, devant le Congrès espagnol"}
+  short: Red Eléctrica
+  year: 2026
+  kind: article
+  title: "Red Eléctrica cifra en 783 millones el coste de la operación reforzada tras el apagón"
+  in: "elDiario.es, 14 September 2026"
+  url: https://www.eldiario.es/economia/red-electrica-cifra-783-millones-coste-operacion-reforzada-apagon_1_13509297.html
+
+- id: miteco-2025
+  by: {en: "Spanish Ministry for the Ecological Transition", fr: "Ministère espagnol de la Transition écologique"}
+  short: MITECO
+  year: 2025
+  kind: report
+  title: "El Gobierno aumenta la resiliencia de la red de transporte de energía eléctrica"
+  in: "8 July 2025"
+  url: https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/julio/el-gobierno-aumenta-la-resiliencia-de-la-red-de-transporte-de-en.html
+
 - id: autonomy-2023
   by: {en: "Autonomy", fr: "Autonomy"}
   short: Autonomy

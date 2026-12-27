@@ -43,9 +43,9 @@
     sources: [oap-naess]
   today:
     text:
-      en: "Is an electric car good for the planet? Næss would call that a shallow question: useful, and not enough. The deep one asks why we need to drive so much. The same goes for a data centre: before asking whether it can run on wind, one can ask what it is for, and who was consulted. Ramachandra Guha's objection belongs beside it. Answering American deep ecology in 1989, he recalled that tiger reserves in India had displaced villages. When nature is put first, who pays?"
-      fr: "Une voiture électrique est-elle bonne pour la planète ? Næss parlerait d'une question superficielle : utile, mais insuffisante. La question profonde demande pourquoi il nous faut tant rouler. Il en va de même d'un centre de données : avant de savoir s'il peut fonctionner au vent, on peut demander à quoi il sert, et qui a été consulté. L'objection de Ramachandra Guha a sa place à côté. Répondant en 1989 à l'écologie profonde américaine, il rappelait que les réserves de tigres avaient déplacé des villages en Inde. Quand la nature passe d'abord, qui paie ?"
-    sources: [naess-1973, guha-1989b]
+      en: "Is an electric car good for the planet? Næss would call that a shallow question: useful, and not enough. The deep one asks why we need to drive so much. The same goes for a data centre. In Ireland they took 23% of the electricity in 2025, from 5% ten years earlier: before asking whether the next one can run on wind, one can ask what it is for, and who was consulted. Ramachandra Guha's objection belongs beside it. Answering American deep ecology in 1989, he recalled that tiger reserves in India had displaced villages. When nature is put first, who pays?"
+      fr: "Une voiture électrique est-elle bonne pour la planète ? Næss parlerait d'une question superficielle : utile, mais insuffisante. La question profonde demande pourquoi il nous faut tant rouler. Il en va de même d'un centre de données. En Irlande, ils ont pris 23 % de l'électricité en 2025, contre 5 % dix ans plus tôt : avant de savoir si le prochain peut fonctionner au vent, on peut demander à quoi il sert, et qui a été consulté. L'objection de Ramachandra Guha a sa place à côté. Répondant en 1989 à l'écologie profonde américaine, il rappelait que les réserves de tigres avaient déplacé des villages en Inde. Quand la nature passe d'abord, qui paie ?"
+    sources: [naess-1973, guha-1989b, cso-2026]
   seeds:
     - seed: deep-ecology
       text:
