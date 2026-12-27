@@ -277,6 +277,48 @@
   in: "RIVM, 16 March 2026"
   url: https://www.rivm.nl/en/news/worms-are-important-source-of-pfas-in-home-produced-eggs
 
+- id: service-public-2026
+  by: {en: "Service Public", fr: "Service Public"}
+  short: Service Public
+  year: 2026
+  kind: article
+  title: "Infertilité : un courriel envoyé pour sensibiliser les femmes et les hommes de 29 ans"
+  in: "17 November 2026"
+  url: https://www.service-public.gouv.fr/particuliers/actualites/A19138
+
+- id: franceinfo-2026
+  by: {en: "Anne Le Gall, franceinfo", fr: "Anne Le Gall, franceinfo"}
+  short: franceinfo
+  year: 2026
+  kind: article
+  title: "Le courrier sur la fertilité est envoyé à partir de lundi à tous les Français de 29 ans"
+  in: "franceinfo, 16 November 2026"
+  url: https://www.franceinfo.fr/sante/le-courrier-sur-la-fertilite-est-envoye-a-tous-les-francais-de-29-ans-pour-les-informer-sur-la-sante-reproductive_8284199.html
+
+- id: unfpa-2025
+  by: {en: "United Nations Population Fund", fr: "Fonds des Nations unies pour la population"}
+  short: UNFPA
+  year: 2025
+  kind: report
+  title: "The Real Fertility Crisis: State of World Population 2025"
+  url: https://www.unfpa.org/swp2025
+
+- id: eu-2024-1799
+  by: {en: "European Union", fr: "Union européenne"}
+  short: European Union
+  year: 2024
+  kind: report
+  title: "Directive (EU) 2024/1799 on common rules promoting the repair of goods"
+  url: https://eur-lex.europa.eu/eli/dir/2024/1799/oj
+
+- id: ec-infringements-2026
+  by: {en: "European Commission", fr: "Commission européenne"}
+  short: European Commission
+  year: 2026
+  kind: report
+  title: "Infringements package, September 2026"
+  url: https://ec.europa.eu/commission/presscorner/detail/en/inf_26_1834
+
 - id: autonomy-2023
   by: {en: "Autonomy", fr: "Autonomy"}
   short: Autonomy
